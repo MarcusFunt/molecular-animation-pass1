@@ -1,0 +1,7 @@
+# Chignolin continuity investigation
+
+This technical investigation compares the 151 prepared source frames in the existing folding draft. It is not a scientific or visual approval. The input identity and per-pair results are recorded in [folding-continuity-investigation.json](folding-continuity-investigation.json).
+
+The original reference-aligned playback has 21 adjacent pairs with a maximum C-alpha displacement over the provisional 4 Å screen; the largest is 7.26 Å. When each consecutive pair is independently rigidly fitted for diagnostic purposes, nine pairs still exceed 4 Å and the largest residual is 6.50 Å. This suggests that changing reference-frame alignment would reduce some warnings but would not eliminate the underlying changes between these saved simulation samples. Pairwise fitting here changes neither the draft nor its source timing.
+
+The next review should inspect the flagged pairs in consecutive playback, compare intramolecular distance changes and the raw trajectory, and decide whether a slower display, a different supported interval, or clearly labeled display interpolation is appropriate. Any interpolated display must be screened for C-alpha geometry and distinguished from sampled simulation coordinates. The prior sparse interpolation produced an approximately 1.4 Å C-alpha separation, so it is not an acceptable replacement as it stands. Scientific and visual decisions remain separately unreviewed.

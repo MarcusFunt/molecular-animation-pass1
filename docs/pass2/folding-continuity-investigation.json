@@ -1,0 +1,1513 @@
+{
+  "schema_version": 1,
+  "prepared_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
+  "method": "Compare consecutive reference-aligned C-alpha positions before and after independent rigid Kabsch fit; measure changes in all intramolecular C-alpha distances. Pairwise fits are diagnostic only and do not alter the shot.",
+  "warning_threshold_angstrom": 4.0,
+  "reference_aligned_warning_count": 21,
+  "pairwise_fit_warning_count": 9,
+  "max_reference_aligned_angstrom": 7.264554941033788,
+  "max_pairwise_fit_angstrom": 6.501398866933156,
+  "pairs": [
+    {
+      "source_frames": [
+        0,
+        1
+      ],
+      "reference_aligned_max_angstrom": 2.715614602128626,
+      "pairwise_fit_max_angstrom": 2.3095369332985918,
+      "pairwise_fit_rmsd_angstrom": 1.5526522888927126,
+      "max_internal_distance_change_angstrom": 1.6813093421441216
+    },
+    {
+      "source_frames": [
+        1,
+        2
+      ],
+      "reference_aligned_max_angstrom": 2.5350475835745256,
+      "pairwise_fit_max_angstrom": 2.111026263393729,
+      "pairwise_fit_rmsd_angstrom": 1.2679012786997996,
+      "max_internal_distance_change_angstrom": 1.5248425845879279
+    },
+    {
+      "source_frames": [
+        2,
+        3
+      ],
+      "reference_aligned_max_angstrom": 2.479000201798053,
+      "pairwise_fit_max_angstrom": 2.2897195759008784,
+      "pairwise_fit_rmsd_angstrom": 1.4902046415440837,
+      "max_internal_distance_change_angstrom": 3.207490692404477
+    },
+    {
+      "source_frames": [
+        3,
+        4
+      ],
+      "reference_aligned_max_angstrom": 2.9765918792164423,
+      "pairwise_fit_max_angstrom": 2.3662652995117104,
+      "pairwise_fit_rmsd_angstrom": 1.7046134392755097,
+      "max_internal_distance_change_angstrom": 2.0699227257361663
+    },
+    {
+      "source_frames": [
+        4,
+        5
+      ],
+      "reference_aligned_max_angstrom": 4.639664109412799,
+      "pairwise_fit_max_angstrom": 4.282451229463942,
+      "pairwise_fit_rmsd_angstrom": 2.5906188313166334,
+      "max_internal_distance_change_angstrom": 3.78976349959461
+    },
+    {
+      "source_frames": [
+        5,
+        6
+      ],
+      "reference_aligned_max_angstrom": 4.5117697423501735,
+      "pairwise_fit_max_angstrom": 4.2534099809523935,
+      "pairwise_fit_rmsd_angstrom": 2.0996441881501293,
+      "max_internal_distance_change_angstrom": 7.0153162192351814
+    },
+    {
+      "source_frames": [
+        6,
+        7
+      ],
+      "reference_aligned_max_angstrom": 2.7460017713913767,
+      "pairwise_fit_max_angstrom": 2.785828175877864,
+      "pairwise_fit_rmsd_angstrom": 1.2586828087235236,
+      "max_internal_distance_change_angstrom": 3.1507115179670686
+    },
+    {
+      "source_frames": [
+        7,
+        8
+      ],
+      "reference_aligned_max_angstrom": 3.0598036456097955,
+      "pairwise_fit_max_angstrom": 2.819486792361295,
+      "pairwise_fit_rmsd_angstrom": 1.6583398900095194,
+      "max_internal_distance_change_angstrom": 1.7420020447631988
+    },
+    {
+      "source_frames": [
+        8,
+        9
+      ],
+      "reference_aligned_max_angstrom": 1.8783602821622298,
+      "pairwise_fit_max_angstrom": 2.041210865722004,
+      "pairwise_fit_rmsd_angstrom": 1.2659823162508625,
+      "max_internal_distance_change_angstrom": 1.7371174160815226
+    },
+    {
+      "source_frames": [
+        9,
+        10
+      ],
+      "reference_aligned_max_angstrom": 4.129965831702087,
+      "pairwise_fit_max_angstrom": 3.983633356199086,
+      "pairwise_fit_rmsd_angstrom": 2.6202977612089025,
+      "max_internal_distance_change_angstrom": 7.631284689159653
+    },
+    {
+      "source_frames": [
+        10,
+        11
+      ],
+      "reference_aligned_max_angstrom": 4.112084626160742,
+      "pairwise_fit_max_angstrom": 3.974014727836602,
+      "pairwise_fit_rmsd_angstrom": 1.9495265630990801,
+      "max_internal_distance_change_angstrom": 5.862725714030951
+    },
+    {
+      "source_frames": [
+        11,
+        12
+      ],
+      "reference_aligned_max_angstrom": 6.094236704978289,
+      "pairwise_fit_max_angstrom": 6.501398866933156,
+      "pairwise_fit_rmsd_angstrom": 2.8353648568301426,
+      "max_internal_distance_change_angstrom": 8.964631534595377
+    },
+    {
+      "source_frames": [
+        12,
+        13
+      ],
+      "reference_aligned_max_angstrom": 4.0896586968438555,
+      "pairwise_fit_max_angstrom": 2.922590928343877,
+      "pairwise_fit_rmsd_angstrom": 1.6222454426010366,
+      "max_internal_distance_change_angstrom": 3.829577592779369
+    },
+    {
+      "source_frames": [
+        13,
+        14
+      ],
+      "reference_aligned_max_angstrom": 3.5248371553222766,
+      "pairwise_fit_max_angstrom": 2.394758993187439,
+      "pairwise_fit_rmsd_angstrom": 1.5659991433894958,
+      "max_internal_distance_change_angstrom": 3.407149315958023
+    },
+    {
+      "source_frames": [
+        14,
+        15
+      ],
+      "reference_aligned_max_angstrom": 3.3934569481880748,
+      "pairwise_fit_max_angstrom": 2.518171585201728,
+      "pairwise_fit_rmsd_angstrom": 1.766292809231016,
+      "max_internal_distance_change_angstrom": 2.6547974705332322
+    },
+    {
+      "source_frames": [
+        15,
+        16
+      ],
+      "reference_aligned_max_angstrom": 3.3902707540268033,
+      "pairwise_fit_max_angstrom": 3.7370126657973364,
+      "pairwise_fit_rmsd_angstrom": 2.06788305333878,
+      "max_internal_distance_change_angstrom": 5.511133497091254
+    },
+    {
+      "source_frames": [
+        16,
+        17
+      ],
+      "reference_aligned_max_angstrom": 3.029758547404695,
+      "pairwise_fit_max_angstrom": 3.5434942725388887,
+      "pairwise_fit_rmsd_angstrom": 1.818250823069056,
+      "max_internal_distance_change_angstrom": 4.193125011717914
+    },
+    {
+      "source_frames": [
+        17,
+        18
+      ],
+      "reference_aligned_max_angstrom": 1.228521632047516,
+      "pairwise_fit_max_angstrom": 1.0819886827162497,
+      "pairwise_fit_rmsd_angstrom": 0.8070001824585177,
+      "max_internal_distance_change_angstrom": 1.6062797903780588
+    },
+    {
+      "source_frames": [
+        18,
+        19
+      ],
+      "reference_aligned_max_angstrom": 3.6813225412881563,
+      "pairwise_fit_max_angstrom": 3.410793186929976,
+      "pairwise_fit_rmsd_angstrom": 1.9569902992031494,
+      "max_internal_distance_change_angstrom": 2.2848182308802585
+    },
+    {
+      "source_frames": [
+        19,
+        20
+      ],
+      "reference_aligned_max_angstrom": 2.536216123900489,
+      "pairwise_fit_max_angstrom": 1.80617533335811,
+      "pairwise_fit_rmsd_angstrom": 1.104732257339198,
+      "max_internal_distance_change_angstrom": 2.7728251606549357
+    },
+    {
+      "source_frames": [
+        20,
+        21
+      ],
+      "reference_aligned_max_angstrom": 3.738025675872638,
+      "pairwise_fit_max_angstrom": 3.721997820290589,
+      "pairwise_fit_rmsd_angstrom": 1.9795014687638934,
+      "max_internal_distance_change_angstrom": 5.488299617461397
+    },
+    {
+      "source_frames": [
+        21,
+        22
+      ],
+      "reference_aligned_max_angstrom": 2.781517873016188,
+      "pairwise_fit_max_angstrom": 2.3955890274879446,
+      "pairwise_fit_rmsd_angstrom": 1.3327180263200986,
+      "max_internal_distance_change_angstrom": 1.4986347109129525
+    },
+    {
+      "source_frames": [
+        22,
+        23
+      ],
+      "reference_aligned_max_angstrom": 2.8263602095816855,
+      "pairwise_fit_max_angstrom": 2.737614710973133,
+      "pairwise_fit_rmsd_angstrom": 1.7301229935026199,
+      "max_internal_distance_change_angstrom": 4.414151180838852
+    },
+    {
+      "source_frames": [
+        23,
+        24
+      ],
+      "reference_aligned_max_angstrom": 2.8997912937229042,
+      "pairwise_fit_max_angstrom": 2.9975068098161164,
+      "pairwise_fit_rmsd_angstrom": 1.734920672460225,
+      "max_internal_distance_change_angstrom": 2.5629144449151937
+    },
+    {
+      "source_frames": [
+        24,
+        25
+      ],
+      "reference_aligned_max_angstrom": 1.5069293255527547,
+      "pairwise_fit_max_angstrom": 1.431751886842938,
+      "pairwise_fit_rmsd_angstrom": 0.9397339283668285,
+      "max_internal_distance_change_angstrom": 1.4830182036368154
+    },
+    {
+      "source_frames": [
+        25,
+        26
+      ],
+      "reference_aligned_max_angstrom": 1.9918371346607724,
+      "pairwise_fit_max_angstrom": 1.4898675811654642,
+      "pairwise_fit_rmsd_angstrom": 0.8549406756823303,
+      "max_internal_distance_change_angstrom": 1.728584670551502
+    },
+    {
+      "source_frames": [
+        26,
+        27
+      ],
+      "reference_aligned_max_angstrom": 2.5686863522170995,
+      "pairwise_fit_max_angstrom": 2.085707220532895,
+      "pairwise_fit_rmsd_angstrom": 1.731732197402183,
+      "max_internal_distance_change_angstrom": 3.24405349003435
+    },
+    {
+      "source_frames": [
+        27,
+        28
+      ],
+      "reference_aligned_max_angstrom": 1.3382928363025979,
+      "pairwise_fit_max_angstrom": 1.1645423702066613,
+      "pairwise_fit_rmsd_angstrom": 0.6247431426737974,
+      "max_internal_distance_change_angstrom": 1.7100167721832733
+    },
+    {
+      "source_frames": [
+        28,
+        29
+      ],
+      "reference_aligned_max_angstrom": 3.2952856415863105,
+      "pairwise_fit_max_angstrom": 2.962745921894305,
+      "pairwise_fit_rmsd_angstrom": 1.6993435999950608,
+      "max_internal_distance_change_angstrom": 2.6373024630461472
+    },
+    {
+      "source_frames": [
+        29,
+        30
+      ],
+      "reference_aligned_max_angstrom": 2.8774418403363495,
+      "pairwise_fit_max_angstrom": 2.6389334313470885,
+      "pairwise_fit_rmsd_angstrom": 1.774964669883382,
+      "max_internal_distance_change_angstrom": 2.4669816657638
+    },
+    {
+      "source_frames": [
+        30,
+        31
+      ],
+      "reference_aligned_max_angstrom": 3.2413168927462457,
+      "pairwise_fit_max_angstrom": 3.36653299675377,
+      "pairwise_fit_rmsd_angstrom": 1.8547477980539528,
+      "max_internal_distance_change_angstrom": 5.67191600565439
+    },
+    {
+      "source_frames": [
+        31,
+        32
+      ],
+      "reference_aligned_max_angstrom": 3.4337944877000353,
+      "pairwise_fit_max_angstrom": 3.280132250670663,
+      "pairwise_fit_rmsd_angstrom": 1.7746558885279002,
+      "max_internal_distance_change_angstrom": 4.522909778226142
+    },
+    {
+      "source_frames": [
+        32,
+        33
+      ],
+      "reference_aligned_max_angstrom": 4.073656984850755,
+      "pairwise_fit_max_angstrom": 4.0986142060457675,
+      "pairwise_fit_rmsd_angstrom": 2.306697333538476,
+      "max_internal_distance_change_angstrom": 3.34437691647031
+    },
+    {
+      "source_frames": [
+        33,
+        34
+      ],
+      "reference_aligned_max_angstrom": 3.9640479306029213,
+      "pairwise_fit_max_angstrom": 3.2944057511990246,
+      "pairwise_fit_rmsd_angstrom": 1.8808719385647752,
+      "max_internal_distance_change_angstrom": 1.4875018937348692
+    },
+    {
+      "source_frames": [
+        34,
+        35
+      ],
+      "reference_aligned_max_angstrom": 4.107242040268911,
+      "pairwise_fit_max_angstrom": 2.5963135835096183,
+      "pairwise_fit_rmsd_angstrom": 1.4716673029497749,
+      "max_internal_distance_change_angstrom": 3.552336791951749
+    },
+    {
+      "source_frames": [
+        35,
+        36
+      ],
+      "reference_aligned_max_angstrom": 4.866627777297697,
+      "pairwise_fit_max_angstrom": 4.698452589439227,
+      "pairwise_fit_rmsd_angstrom": 2.31753226381801,
+      "max_internal_distance_change_angstrom": 7.573597492719816
+    },
+    {
+      "source_frames": [
+        36,
+        37
+      ],
+      "reference_aligned_max_angstrom": 4.371541710224838,
+      "pairwise_fit_max_angstrom": 4.224958380267272,
+      "pairwise_fit_rmsd_angstrom": 2.0608255202011794,
+      "max_internal_distance_change_angstrom": 6.972505265424928
+    },
+    {
+      "source_frames": [
+        37,
+        38
+      ],
+      "reference_aligned_max_angstrom": 1.8931661783106746,
+      "pairwise_fit_max_angstrom": 1.6953146669206776,
+      "pairwise_fit_rmsd_angstrom": 1.2582272907487686,
+      "max_internal_distance_change_angstrom": 2.702709109885543
+    },
+    {
+      "source_frames": [
+        38,
+        39
+      ],
+      "reference_aligned_max_angstrom": 2.0409839036412105,
+      "pairwise_fit_max_angstrom": 2.046861298115934,
+      "pairwise_fit_rmsd_angstrom": 1.2098450070398519,
+      "max_internal_distance_change_angstrom": 2.7446190953581713
+    },
+    {
+      "source_frames": [
+        39,
+        40
+      ],
+      "reference_aligned_max_angstrom": 1.5889900254655114,
+      "pairwise_fit_max_angstrom": 1.501540444127112,
+      "pairwise_fit_rmsd_angstrom": 0.8048278011144381,
+      "max_internal_distance_change_angstrom": 1.4203645846995503
+    },
+    {
+      "source_frames": [
+        40,
+        41
+      ],
+      "reference_aligned_max_angstrom": 1.7458951452891693,
+      "pairwise_fit_max_angstrom": 1.8425778035568343,
+      "pairwise_fit_rmsd_angstrom": 1.2051499607680365,
+      "max_internal_distance_change_angstrom": 2.0791126261908968
+    },
+    {
+      "source_frames": [
+        41,
+        42
+      ],
+      "reference_aligned_max_angstrom": 2.2427881756598986,
+      "pairwise_fit_max_angstrom": 2.1109092922447346,
+      "pairwise_fit_rmsd_angstrom": 1.2528911330163879,
+      "max_internal_distance_change_angstrom": 3.0971541554532998
+    },
+    {
+      "source_frames": [
+        42,
+        43
+      ],
+      "reference_aligned_max_angstrom": 1.6646592546499681,
+      "pairwise_fit_max_angstrom": 1.4348083046757467,
+      "pairwise_fit_rmsd_angstrom": 0.832019352392611,
+      "max_internal_distance_change_angstrom": 1.80954897964705
+    },
+    {
+      "source_frames": [
+        43,
+        44
+      ],
+      "reference_aligned_max_angstrom": 3.406700516738169,
+      "pairwise_fit_max_angstrom": 2.98122771205954,
+      "pairwise_fit_rmsd_angstrom": 1.4791495392389735,
+      "max_internal_distance_change_angstrom": 4.157615648644105
+    },
+    {
+      "source_frames": [
+        44,
+        45
+      ],
+      "reference_aligned_max_angstrom": 2.000279652988919,
+      "pairwise_fit_max_angstrom": 1.3886097590625721,
+      "pairwise_fit_rmsd_angstrom": 0.7544462142726156,
+      "max_internal_distance_change_angstrom": 1.6908156314826943
+    },
+    {
+      "source_frames": [
+        45,
+        46
+      ],
+      "reference_aligned_max_angstrom": 2.7464548536324065,
+      "pairwise_fit_max_angstrom": 2.2872055784118785,
+      "pairwise_fit_rmsd_angstrom": 1.541521308869262,
+      "max_internal_distance_change_angstrom": 3.3233225310232886
+    },
+    {
+      "source_frames": [
+        46,
+        47
+      ],
+      "reference_aligned_max_angstrom": 1.576468789755611,
+      "pairwise_fit_max_angstrom": 1.405560648820476,
+      "pairwise_fit_rmsd_angstrom": 0.9577063585850251,
+      "max_internal_distance_change_angstrom": 2.555343682851391
+    },
+    {
+      "source_frames": [
+        47,
+        48
+      ],
+      "reference_aligned_max_angstrom": 1.7075297715560145,
+      "pairwise_fit_max_angstrom": 1.2934097772210587,
+      "pairwise_fit_rmsd_angstrom": 0.5703180483531571,
+      "max_internal_distance_change_angstrom": 1.2300156155938833
+    },
+    {
+      "source_frames": [
+        48,
+        49
+      ],
+      "reference_aligned_max_angstrom": 1.9297637008750474,
+      "pairwise_fit_max_angstrom": 1.4892261926394093,
+      "pairwise_fit_rmsd_angstrom": 0.71646195641135,
+      "max_internal_distance_change_angstrom": 2.0798276647948875
+    },
+    {
+      "source_frames": [
+        49,
+        50
+      ],
+      "reference_aligned_max_angstrom": 1.992491094419128,
+      "pairwise_fit_max_angstrom": 2.069001291867712,
+      "pairwise_fit_rmsd_angstrom": 1.298205691482647,
+      "max_internal_distance_change_angstrom": 2.1533506045817816
+    },
+    {
+      "source_frames": [
+        50,
+        51
+      ],
+      "reference_aligned_max_angstrom": 2.8224588858537323,
+      "pairwise_fit_max_angstrom": 3.047521333629619,
+      "pairwise_fit_rmsd_angstrom": 1.8748541951684088,
+      "max_internal_distance_change_angstrom": 5.129300043842244
+    },
+    {
+      "source_frames": [
+        51,
+        52
+      ],
+      "reference_aligned_max_angstrom": 1.4251872965678354,
+      "pairwise_fit_max_angstrom": 1.1671648732738495,
+      "pairwise_fit_rmsd_angstrom": 0.7891028768658896,
+      "max_internal_distance_change_angstrom": 1.6367362947517297
+    },
+    {
+      "source_frames": [
+        52,
+        53
+      ],
+      "reference_aligned_max_angstrom": 0.836417382857496,
+      "pairwise_fit_max_angstrom": 0.7246192369682367,
+      "pairwise_fit_rmsd_angstrom": 0.4830578425647864,
+      "max_internal_distance_change_angstrom": 1.1263097859953657
+    },
+    {
+      "source_frames": [
+        53,
+        54
+      ],
+      "reference_aligned_max_angstrom": 2.9718768564770923,
+      "pairwise_fit_max_angstrom": 2.4427691743288107,
+      "pairwise_fit_rmsd_angstrom": 1.1795568025580159,
+      "max_internal_distance_change_angstrom": 2.5804187075836644
+    },
+    {
+      "source_frames": [
+        54,
+        55
+      ],
+      "reference_aligned_max_angstrom": 1.9990077334210032,
+      "pairwise_fit_max_angstrom": 2.0240236950297943,
+      "pairwise_fit_rmsd_angstrom": 1.0877051414953396,
+      "max_internal_distance_change_angstrom": 2.5689220240397566
+    },
+    {
+      "source_frames": [
+        55,
+        56
+      ],
+      "reference_aligned_max_angstrom": 3.1342747396556296,
+      "pairwise_fit_max_angstrom": 3.0294752862366283,
+      "pairwise_fit_rmsd_angstrom": 1.4345500160535296,
+      "max_internal_distance_change_angstrom": 3.514240127731057
+    },
+    {
+      "source_frames": [
+        56,
+        57
+      ],
+      "reference_aligned_max_angstrom": 2.4776046898323183,
+      "pairwise_fit_max_angstrom": 1.6768879624277413,
+      "pairwise_fit_rmsd_angstrom": 0.8709877570566358,
+      "max_internal_distance_change_angstrom": 2.0037315932495794
+    },
+    {
+      "source_frames": [
+        57,
+        58
+      ],
+      "reference_aligned_max_angstrom": 3.7564519705717476,
+      "pairwise_fit_max_angstrom": 3.3691051180074747,
+      "pairwise_fit_rmsd_angstrom": 1.9864132983063028,
+      "max_internal_distance_change_angstrom": 3.685952350804504
+    },
+    {
+      "source_frames": [
+        58,
+        59
+      ],
+      "reference_aligned_max_angstrom": 1.3651127647725472,
+      "pairwise_fit_max_angstrom": 1.0405299031197122,
+      "pairwise_fit_rmsd_angstrom": 0.5703180828597744,
+      "max_internal_distance_change_angstrom": 1.5676654254667817
+    },
+    {
+      "source_frames": [
+        59,
+        60
+      ],
+      "reference_aligned_max_angstrom": 0.8228299230139686,
+      "pairwise_fit_max_angstrom": 0.7470365681130714,
+      "pairwise_fit_rmsd_angstrom": 0.5466219287915588,
+      "max_internal_distance_change_angstrom": 1.2368449617121033
+    },
+    {
+      "source_frames": [
+        60,
+        61
+      ],
+      "reference_aligned_max_angstrom": 0.8969091921937199,
+      "pairwise_fit_max_angstrom": 0.7564061927968169,
+      "pairwise_fit_rmsd_angstrom": 0.4838769088952176,
+      "max_internal_distance_change_angstrom": 1.0495180501103132
+    },
+    {
+      "source_frames": [
+        61,
+        62
+      ],
+      "reference_aligned_max_angstrom": 1.3867101182320098,
+      "pairwise_fit_max_angstrom": 1.3552861233311508,
+      "pairwise_fit_rmsd_angstrom": 0.8458458113292386,
+      "max_internal_distance_change_angstrom": 1.8673676979445784
+    },
+    {
+      "source_frames": [
+        62,
+        63
+      ],
+      "reference_aligned_max_angstrom": 0.9821004447643609,
+      "pairwise_fit_max_angstrom": 0.9539091097629967,
+      "pairwise_fit_rmsd_angstrom": 0.6418419525208887,
+      "max_internal_distance_change_angstrom": 1.2891750635673187
+    },
+    {
+      "source_frames": [
+        63,
+        64
+      ],
+      "reference_aligned_max_angstrom": 2.3393641709782513,
+      "pairwise_fit_max_angstrom": 2.4074213381643683,
+      "pairwise_fit_rmsd_angstrom": 1.3078696319312568,
+      "max_internal_distance_change_angstrom": 2.946527820835115
+    },
+    {
+      "source_frames": [
+        64,
+        65
+      ],
+      "reference_aligned_max_angstrom": 5.614893332266354,
+      "pairwise_fit_max_angstrom": 5.851713769811734,
+      "pairwise_fit_rmsd_angstrom": 2.517427275634157,
+      "max_internal_distance_change_angstrom": 7.966650857325739
+    },
+    {
+      "source_frames": [
+        65,
+        66
+      ],
+      "reference_aligned_max_angstrom": 4.010386099309299,
+      "pairwise_fit_max_angstrom": 3.9235186092844567,
+      "pairwise_fit_rmsd_angstrom": 2.0855517616913275,
+      "max_internal_distance_change_angstrom": 4.907038985961913
+    },
+    {
+      "source_frames": [
+        66,
+        67
+      ],
+      "reference_aligned_max_angstrom": 7.264554941033788,
+      "pairwise_fit_max_angstrom": 5.869515578974338,
+      "pairwise_fit_rmsd_angstrom": 2.5714285881928283,
+      "max_internal_distance_change_angstrom": 6.779924722866064
+    },
+    {
+      "source_frames": [
+        67,
+        68
+      ],
+      "reference_aligned_max_angstrom": 3.485770547032497,
+      "pairwise_fit_max_angstrom": 2.6004339662191915,
+      "pairwise_fit_rmsd_angstrom": 1.9182505509654262,
+      "max_internal_distance_change_angstrom": 2.8882751373220934
+    },
+    {
+      "source_frames": [
+        68,
+        69
+      ],
+      "reference_aligned_max_angstrom": 1.3268303416913847,
+      "pairwise_fit_max_angstrom": 1.463988564176109,
+      "pairwise_fit_rmsd_angstrom": 0.8866088280752313,
+      "max_internal_distance_change_angstrom": 1.316120012210261
+    },
+    {
+      "source_frames": [
+        69,
+        70
+      ],
+      "reference_aligned_max_angstrom": 6.245976137484917,
+      "pairwise_fit_max_angstrom": 5.957366552134813,
+      "pairwise_fit_rmsd_angstrom": 3.1487204728529554,
+      "max_internal_distance_change_angstrom": 7.980902365982345
+    },
+    {
+      "source_frames": [
+        70,
+        71
+      ],
+      "reference_aligned_max_angstrom": 2.7117375625241236,
+      "pairwise_fit_max_angstrom": 2.9466785321264237,
+      "pairwise_fit_rmsd_angstrom": 1.4324933666237922,
+      "max_internal_distance_change_angstrom": 4.40942013935144
+    },
+    {
+      "source_frames": [
+        71,
+        72
+      ],
+      "reference_aligned_max_angstrom": 3.301070230512441,
+      "pairwise_fit_max_angstrom": 3.722906939556123,
+      "pairwise_fit_rmsd_angstrom": 1.8310809957562024,
+      "max_internal_distance_change_angstrom": 4.13274706499579
+    },
+    {
+      "source_frames": [
+        72,
+        73
+      ],
+      "reference_aligned_max_angstrom": 1.3085252692058644,
+      "pairwise_fit_max_angstrom": 1.1645851724484009,
+      "pairwise_fit_rmsd_angstrom": 0.7456156140951421,
+      "max_internal_distance_change_angstrom": 1.1643050568263096
+    },
+    {
+      "source_frames": [
+        73,
+        74
+      ],
+      "reference_aligned_max_angstrom": 2.263981656376765,
+      "pairwise_fit_max_angstrom": 1.983831669296101,
+      "pairwise_fit_rmsd_angstrom": 1.5116910435332456,
+      "max_internal_distance_change_angstrom": 3.137811129497859
+    },
+    {
+      "source_frames": [
+        74,
+        75
+      ],
+      "reference_aligned_max_angstrom": 4.617997674465601,
+      "pairwise_fit_max_angstrom": 3.852614774373723,
+      "pairwise_fit_rmsd_angstrom": 2.221489981917455,
+      "max_internal_distance_change_angstrom": 3.5060374761052984
+    },
+    {
+      "source_frames": [
+        75,
+        76
+      ],
+      "reference_aligned_max_angstrom": 3.8418349635415003,
+      "pairwise_fit_max_angstrom": 3.107418764787751,
+      "pairwise_fit_rmsd_angstrom": 2.069781186703205,
+      "max_internal_distance_change_angstrom": 3.01837558663426
+    },
+    {
+      "source_frames": [
+        76,
+        77
+      ],
+      "reference_aligned_max_angstrom": 1.9431116120720826,
+      "pairwise_fit_max_angstrom": 1.7299541354504147,
+      "pairwise_fit_rmsd_angstrom": 1.1684209098421365,
+      "max_internal_distance_change_angstrom": 1.402446395257913
+    },
+    {
+      "source_frames": [
+        77,
+        78
+      ],
+      "reference_aligned_max_angstrom": 1.740857586945459,
+      "pairwise_fit_max_angstrom": 1.6616438563961824,
+      "pairwise_fit_rmsd_angstrom": 1.0733798192335764,
+      "max_internal_distance_change_angstrom": 1.4711066982864516
+    },
+    {
+      "source_frames": [
+        78,
+        79
+      ],
+      "reference_aligned_max_angstrom": 4.393812528432056,
+      "pairwise_fit_max_angstrom": 3.696178557576414,
+      "pairwise_fit_rmsd_angstrom": 1.927055531202519,
+      "max_internal_distance_change_angstrom": 3.687016844086564
+    },
+    {
+      "source_frames": [
+        79,
+        80
+      ],
+      "reference_aligned_max_angstrom": 4.604613526607159,
+      "pairwise_fit_max_angstrom": 3.9968723410816236,
+      "pairwise_fit_rmsd_angstrom": 2.4922208532560903,
+      "max_internal_distance_change_angstrom": 2.6413768207255437
+    },
+    {
+      "source_frames": [
+        80,
+        81
+      ],
+      "reference_aligned_max_angstrom": 4.760129437844996,
+      "pairwise_fit_max_angstrom": 2.859985643602181,
+      "pairwise_fit_rmsd_angstrom": 1.8301110333930213,
+      "max_internal_distance_change_angstrom": 3.0411908778472085
+    },
+    {
+      "source_frames": [
+        81,
+        82
+      ],
+      "reference_aligned_max_angstrom": 4.361338459054806,
+      "pairwise_fit_max_angstrom": 3.577365086684711,
+      "pairwise_fit_rmsd_angstrom": 2.5087535330247093,
+      "max_internal_distance_change_angstrom": 3.829577706880663
+    },
+    {
+      "source_frames": [
+        82,
+        83
+      ],
+      "reference_aligned_max_angstrom": 2.2491700014637237,
+      "pairwise_fit_max_angstrom": 2.3352756275366766,
+      "pairwise_fit_rmsd_angstrom": 1.4934108215506974,
+      "max_internal_distance_change_angstrom": 2.0608084738877803
+    },
+    {
+      "source_frames": [
+        83,
+        84
+      ],
+      "reference_aligned_max_angstrom": 4.284894430641967,
+      "pairwise_fit_max_angstrom": 3.6061549064444156,
+      "pairwise_fit_rmsd_angstrom": 2.4551092665048175,
+      "max_internal_distance_change_angstrom": 4.919026116354431
+    },
+    {
+      "source_frames": [
+        84,
+        85
+      ],
+      "reference_aligned_max_angstrom": 2.5311922917028347,
+      "pairwise_fit_max_angstrom": 2.492961537138324,
+      "pairwise_fit_rmsd_angstrom": 1.5402346661879023,
+      "max_internal_distance_change_angstrom": 3.425268518192178
+    },
+    {
+      "source_frames": [
+        85,
+        86
+      ],
+      "reference_aligned_max_angstrom": 1.9491448532875968,
+      "pairwise_fit_max_angstrom": 2.0684834480491907,
+      "pairwise_fit_rmsd_angstrom": 1.266509058748543,
+      "max_internal_distance_change_angstrom": 3.210986753380567
+    },
+    {
+      "source_frames": [
+        86,
+        87
+      ],
+      "reference_aligned_max_angstrom": 1.3514383986919498,
+      "pairwise_fit_max_angstrom": 1.16764538822999,
+      "pairwise_fit_rmsd_angstrom": 0.8344401901006968,
+      "max_internal_distance_change_angstrom": 1.8770035677150716
+    },
+    {
+      "source_frames": [
+        87,
+        88
+      ],
+      "reference_aligned_max_angstrom": 1.8952706857035415,
+      "pairwise_fit_max_angstrom": 1.6250421963686787,
+      "pairwise_fit_rmsd_angstrom": 1.2373789962684665,
+      "max_internal_distance_change_angstrom": 2.2025786479853835
+    },
+    {
+      "source_frames": [
+        88,
+        89
+      ],
+      "reference_aligned_max_angstrom": 1.4832342100580165,
+      "pairwise_fit_max_angstrom": 1.3614574241000477,
+      "pairwise_fit_rmsd_angstrom": 0.6076321748064796,
+      "max_internal_distance_change_angstrom": 1.3726408381477277
+    },
+    {
+      "source_frames": [
+        89,
+        90
+      ],
+      "reference_aligned_max_angstrom": 1.609206154599796,
+      "pairwise_fit_max_angstrom": 1.3813111467826527,
+      "pairwise_fit_rmsd_angstrom": 1.0378914965311057,
+      "max_internal_distance_change_angstrom": 1.8515098030818713
+    },
+    {
+      "source_frames": [
+        90,
+        91
+      ],
+      "reference_aligned_max_angstrom": 2.982710447792862,
+      "pairwise_fit_max_angstrom": 2.090048324987894,
+      "pairwise_fit_rmsd_angstrom": 1.369531396649396,
+      "max_internal_distance_change_angstrom": 2.743891904141396
+    },
+    {
+      "source_frames": [
+        91,
+        92
+      ],
+      "reference_aligned_max_angstrom": 2.957164294402496,
+      "pairwise_fit_max_angstrom": 1.7179673117938852,
+      "pairwise_fit_rmsd_angstrom": 0.9955094359587233,
+      "max_internal_distance_change_angstrom": 2.4033217235322173
+    },
+    {
+      "source_frames": [
+        92,
+        93
+      ],
+      "reference_aligned_max_angstrom": 1.0209829343975838,
+      "pairwise_fit_max_angstrom": 0.6326587403379362,
+      "pairwise_fit_rmsd_angstrom": 0.3991468769884432,
+      "max_internal_distance_change_angstrom": 0.7149089317972752
+    },
+    {
+      "source_frames": [
+        93,
+        94
+      ],
+      "reference_aligned_max_angstrom": 1.2045674524360024,
+      "pairwise_fit_max_angstrom": 0.9069443058286834,
+      "pairwise_fit_rmsd_angstrom": 0.7118113201472877,
+      "max_internal_distance_change_angstrom": 1.0977970769922436
+    },
+    {
+      "source_frames": [
+        94,
+        95
+      ],
+      "reference_aligned_max_angstrom": 2.303751084742544,
+      "pairwise_fit_max_angstrom": 2.1597547209910246,
+      "pairwise_fit_rmsd_angstrom": 1.676961888388382,
+      "max_internal_distance_change_angstrom": 2.8806585787606487
+    },
+    {
+      "source_frames": [
+        95,
+        96
+      ],
+      "reference_aligned_max_angstrom": 4.180181433049089,
+      "pairwise_fit_max_angstrom": 3.294434756460894,
+      "pairwise_fit_rmsd_angstrom": 1.7630647878855408,
+      "max_internal_distance_change_angstrom": 3.8281597165084893
+    },
+    {
+      "source_frames": [
+        96,
+        97
+      ],
+      "reference_aligned_max_angstrom": 1.4849602533735373,
+      "pairwise_fit_max_angstrom": 1.3668268255044465,
+      "pairwise_fit_rmsd_angstrom": 0.8654402549676202,
+      "max_internal_distance_change_angstrom": 1.140674601596137
+    },
+    {
+      "source_frames": [
+        97,
+        98
+      ],
+      "reference_aligned_max_angstrom": 1.7443785056911851,
+      "pairwise_fit_max_angstrom": 1.612480100762083,
+      "pairwise_fit_rmsd_angstrom": 1.0596630600288193,
+      "max_internal_distance_change_angstrom": 2.605240672418411
+    },
+    {
+      "source_frames": [
+        98,
+        99
+      ],
+      "reference_aligned_max_angstrom": 1.1567281244468375,
+      "pairwise_fit_max_angstrom": 1.2746859664788135,
+      "pairwise_fit_rmsd_angstrom": 0.766013370227725,
+      "max_internal_distance_change_angstrom": 1.6000453819618183
+    },
+    {
+      "source_frames": [
+        99,
+        100
+      ],
+      "reference_aligned_max_angstrom": 1.9843204747483938,
+      "pairwise_fit_max_angstrom": 1.6995841416623718,
+      "pairwise_fit_rmsd_angstrom": 0.9429946846693034,
+      "max_internal_distance_change_angstrom": 1.468874460842578
+    },
+    {
+      "source_frames": [
+        100,
+        101
+      ],
+      "reference_aligned_max_angstrom": 1.0150601876629282,
+      "pairwise_fit_max_angstrom": 0.9737140272712134,
+      "pairwise_fit_rmsd_angstrom": 0.44531249006156653,
+      "max_internal_distance_change_angstrom": 1.119158509160913
+    },
+    {
+      "source_frames": [
+        101,
+        102
+      ],
+      "reference_aligned_max_angstrom": 1.2428503964085644,
+      "pairwise_fit_max_angstrom": 0.9280194235606686,
+      "pairwise_fit_rmsd_angstrom": 0.6191068974622681,
+      "max_internal_distance_change_angstrom": 1.5384808420763996
+    },
+    {
+      "source_frames": [
+        102,
+        103
+      ],
+      "reference_aligned_max_angstrom": 1.4079546468347426,
+      "pairwise_fit_max_angstrom": 1.2353303805776032,
+      "pairwise_fit_rmsd_angstrom": 0.7938666979653815,
+      "max_internal_distance_change_angstrom": 1.328907985789452
+    },
+    {
+      "source_frames": [
+        103,
+        104
+      ],
+      "reference_aligned_max_angstrom": 2.4216783327214264,
+      "pairwise_fit_max_angstrom": 2.6044890414745985,
+      "pairwise_fit_rmsd_angstrom": 1.198163854745319,
+      "max_internal_distance_change_angstrom": 1.1833537046425873
+    },
+    {
+      "source_frames": [
+        104,
+        105
+      ],
+      "reference_aligned_max_angstrom": 2.200407108120016,
+      "pairwise_fit_max_angstrom": 2.1337430689085535,
+      "pairwise_fit_rmsd_angstrom": 0.9399409369687318,
+      "max_internal_distance_change_angstrom": 1.3851631994664455
+    },
+    {
+      "source_frames": [
+        105,
+        106
+      ],
+      "reference_aligned_max_angstrom": 1.6603954376346837,
+      "pairwise_fit_max_angstrom": 1.6137879349624753,
+      "pairwise_fit_rmsd_angstrom": 0.8950524603202892,
+      "max_internal_distance_change_angstrom": 1.4818772590548122
+    },
+    {
+      "source_frames": [
+        106,
+        107
+      ],
+      "reference_aligned_max_angstrom": 1.8169152028876971,
+      "pairwise_fit_max_angstrom": 1.8393550711203144,
+      "pairwise_fit_rmsd_angstrom": 0.8534978562671066,
+      "max_internal_distance_change_angstrom": 1.1362967931868901
+    },
+    {
+      "source_frames": [
+        107,
+        108
+      ],
+      "reference_aligned_max_angstrom": 3.5238422788341746,
+      "pairwise_fit_max_angstrom": 3.5701695872338455,
+      "pairwise_fit_rmsd_angstrom": 1.9213406701165787,
+      "max_internal_distance_change_angstrom": 5.475642387731357
+    },
+    {
+      "source_frames": [
+        108,
+        109
+      ],
+      "reference_aligned_max_angstrom": 3.831871387965672,
+      "pairwise_fit_max_angstrom": 3.803489499169204,
+      "pairwise_fit_rmsd_angstrom": 2.126186694354155,
+      "max_internal_distance_change_angstrom": 7.073395299994216
+    },
+    {
+      "source_frames": [
+        109,
+        110
+      ],
+      "reference_aligned_max_angstrom": 2.2064580241039735,
+      "pairwise_fit_max_angstrom": 2.3142483657325177,
+      "pairwise_fit_rmsd_angstrom": 1.1512476057865637,
+      "max_internal_distance_change_angstrom": 2.825275034236048
+    },
+    {
+      "source_frames": [
+        110,
+        111
+      ],
+      "reference_aligned_max_angstrom": 2.8727240181618097,
+      "pairwise_fit_max_angstrom": 3.0672715477094163,
+      "pairwise_fit_rmsd_angstrom": 1.4194400560687865,
+      "max_internal_distance_change_angstrom": 4.7837308190430825
+    },
+    {
+      "source_frames": [
+        111,
+        112
+      ],
+      "reference_aligned_max_angstrom": 3.2704394353048403,
+      "pairwise_fit_max_angstrom": 2.2983529351373417,
+      "pairwise_fit_rmsd_angstrom": 1.3735790866101283,
+      "max_internal_distance_change_angstrom": 2.1047044384716775
+    },
+    {
+      "source_frames": [
+        112,
+        113
+      ],
+      "reference_aligned_max_angstrom": 3.4942297761316836,
+      "pairwise_fit_max_angstrom": 3.339424390915689,
+      "pairwise_fit_rmsd_angstrom": 1.9307723709802402,
+      "max_internal_distance_change_angstrom": 5.334685017210527
+    },
+    {
+      "source_frames": [
+        113,
+        114
+      ],
+      "reference_aligned_max_angstrom": 3.454050124552832,
+      "pairwise_fit_max_angstrom": 2.6762083029719927,
+      "pairwise_fit_rmsd_angstrom": 1.6175588630128686,
+      "max_internal_distance_change_angstrom": 2.957011872526965
+    },
+    {
+      "source_frames": [
+        114,
+        115
+      ],
+      "reference_aligned_max_angstrom": 2.1467548008162702,
+      "pairwise_fit_max_angstrom": 2.273325746704315,
+      "pairwise_fit_rmsd_angstrom": 1.2101711891370972,
+      "max_internal_distance_change_angstrom": 2.6228522913729577
+    },
+    {
+      "source_frames": [
+        115,
+        116
+      ],
+      "reference_aligned_max_angstrom": 1.1399989995951236,
+      "pairwise_fit_max_angstrom": 1.1067900709852518,
+      "pairwise_fit_rmsd_angstrom": 0.5984900327011266,
+      "max_internal_distance_change_angstrom": 1.156344119695797
+    },
+    {
+      "source_frames": [
+        116,
+        117
+      ],
+      "reference_aligned_max_angstrom": 0.8523880978629242,
+      "pairwise_fit_max_angstrom": 0.9439611035660795,
+      "pairwise_fit_rmsd_angstrom": 0.6824301434912241,
+      "max_internal_distance_change_angstrom": 1.0551478847070328
+    },
+    {
+      "source_frames": [
+        117,
+        118
+      ],
+      "reference_aligned_max_angstrom": 1.4193839726318642,
+      "pairwise_fit_max_angstrom": 1.2754678429129327,
+      "pairwise_fit_rmsd_angstrom": 0.6758649244171023,
+      "max_internal_distance_change_angstrom": 1.467969704746631
+    },
+    {
+      "source_frames": [
+        118,
+        119
+      ],
+      "reference_aligned_max_angstrom": 1.6521481310796287,
+      "pairwise_fit_max_angstrom": 1.5737323015441198,
+      "pairwise_fit_rmsd_angstrom": 1.1297949456903316,
+      "max_internal_distance_change_angstrom": 2.5654153286125965
+    },
+    {
+      "source_frames": [
+        119,
+        120
+      ],
+      "reference_aligned_max_angstrom": 0.9426400961665071,
+      "pairwise_fit_max_angstrom": 0.8829728305503532,
+      "pairwise_fit_rmsd_angstrom": 0.47776571240947363,
+      "max_internal_distance_change_angstrom": 1.0752219939805858
+    },
+    {
+      "source_frames": [
+        120,
+        121
+      ],
+      "reference_aligned_max_angstrom": 0.9160669467787369,
+      "pairwise_fit_max_angstrom": 0.8757069083726802,
+      "pairwise_fit_rmsd_angstrom": 0.540340129862976,
+      "max_internal_distance_change_angstrom": 1.3690655609656073
+    },
+    {
+      "source_frames": [
+        121,
+        122
+      ],
+      "reference_aligned_max_angstrom": 1.2516085596329145,
+      "pairwise_fit_max_angstrom": 1.1990350578063942,
+      "pairwise_fit_rmsd_angstrom": 0.6560496472757257,
+      "max_internal_distance_change_angstrom": 1.5543629065292075
+    },
+    {
+      "source_frames": [
+        122,
+        123
+      ],
+      "reference_aligned_max_angstrom": 1.5087884055829117,
+      "pairwise_fit_max_angstrom": 1.414935816824473,
+      "pairwise_fit_rmsd_angstrom": 0.7803639172709228,
+      "max_internal_distance_change_angstrom": 1.769607986304571
+    },
+    {
+      "source_frames": [
+        123,
+        124
+      ],
+      "reference_aligned_max_angstrom": 1.1388253126874706,
+      "pairwise_fit_max_angstrom": 1.1298968052507348,
+      "pairwise_fit_rmsd_angstrom": 0.6615560329526906,
+      "max_internal_distance_change_angstrom": 1.0716747753487628
+    },
+    {
+      "source_frames": [
+        124,
+        125
+      ],
+      "reference_aligned_max_angstrom": 0.6596812345078185,
+      "pairwise_fit_max_angstrom": 0.6760046986627379,
+      "pairwise_fit_rmsd_angstrom": 0.3886786105253644,
+      "max_internal_distance_change_angstrom": 0.8272198283015886
+    },
+    {
+      "source_frames": [
+        125,
+        126
+      ],
+      "reference_aligned_max_angstrom": 1.077113307185273,
+      "pairwise_fit_max_angstrom": 0.8104333648036747,
+      "pairwise_fit_rmsd_angstrom": 0.468136534992285,
+      "max_internal_distance_change_angstrom": 0.8396591875674932
+    },
+    {
+      "source_frames": [
+        126,
+        127
+      ],
+      "reference_aligned_max_angstrom": 0.8378591538240266,
+      "pairwise_fit_max_angstrom": 0.7500149959604254,
+      "pairwise_fit_rmsd_angstrom": 0.41060962803786516,
+      "max_internal_distance_change_angstrom": 0.9654569821586962
+    },
+    {
+      "source_frames": [
+        127,
+        128
+      ],
+      "reference_aligned_max_angstrom": 0.7095232047414125,
+      "pairwise_fit_max_angstrom": 0.6647635935103748,
+      "pairwise_fit_rmsd_angstrom": 0.4273272373419334,
+      "max_internal_distance_change_angstrom": 0.8272622983682911
+    },
+    {
+      "source_frames": [
+        128,
+        129
+      ],
+      "reference_aligned_max_angstrom": 0.5674329027768036,
+      "pairwise_fit_max_angstrom": 0.5676810218727449,
+      "pairwise_fit_rmsd_angstrom": 0.3837400819233739,
+      "max_internal_distance_change_angstrom": 0.9671727369071395
+    },
+    {
+      "source_frames": [
+        129,
+        130
+      ],
+      "reference_aligned_max_angstrom": 0.8549377573321937,
+      "pairwise_fit_max_angstrom": 0.8587263021288638,
+      "pairwise_fit_rmsd_angstrom": 0.4343563969907004,
+      "max_internal_distance_change_angstrom": 0.7681176938266718
+    },
+    {
+      "source_frames": [
+        130,
+        131
+      ],
+      "reference_aligned_max_angstrom": 2.0558191423737244,
+      "pairwise_fit_max_angstrom": 2.0922768868092496,
+      "pairwise_fit_rmsd_angstrom": 0.9561791282192403,
+      "max_internal_distance_change_angstrom": 1.6310566062078964
+    },
+    {
+      "source_frames": [
+        131,
+        132
+      ],
+      "reference_aligned_max_angstrom": 0.5662369920431152,
+      "pairwise_fit_max_angstrom": 0.5685841029744279,
+      "pairwise_fit_rmsd_angstrom": 0.34821588536435716,
+      "max_internal_distance_change_angstrom": 0.5866503688548406
+    },
+    {
+      "source_frames": [
+        132,
+        133
+      ],
+      "reference_aligned_max_angstrom": 0.6171187948942142,
+      "pairwise_fit_max_angstrom": 0.6285831830861865,
+      "pairwise_fit_rmsd_angstrom": 0.36707919503876146,
+      "max_internal_distance_change_angstrom": 0.5805791339967756
+    },
+    {
+      "source_frames": [
+        133,
+        134
+      ],
+      "reference_aligned_max_angstrom": 0.6178095917567339,
+      "pairwise_fit_max_angstrom": 0.6211760626223002,
+      "pairwise_fit_rmsd_angstrom": 0.3595821348152286,
+      "max_internal_distance_change_angstrom": 0.9151672034861305
+    },
+    {
+      "source_frames": [
+        134,
+        135
+      ],
+      "reference_aligned_max_angstrom": 1.1606521565783396,
+      "pairwise_fit_max_angstrom": 1.0796868356550253,
+      "pairwise_fit_rmsd_angstrom": 0.6211971068785477,
+      "max_internal_distance_change_angstrom": 1.6714112111691675
+    },
+    {
+      "source_frames": [
+        135,
+        136
+      ],
+      "reference_aligned_max_angstrom": 0.6988527211518964,
+      "pairwise_fit_max_angstrom": 0.6863241994946003,
+      "pairwise_fit_rmsd_angstrom": 0.4975147671271869,
+      "max_internal_distance_change_angstrom": 1.3064486417820786
+    },
+    {
+      "source_frames": [
+        136,
+        137
+      ],
+      "reference_aligned_max_angstrom": 0.37401260485233206,
+      "pairwise_fit_max_angstrom": 0.36046814744262995,
+      "pairwise_fit_rmsd_angstrom": 0.24103143556968282,
+      "max_internal_distance_change_angstrom": 0.579775660260216
+    },
+    {
+      "source_frames": [
+        137,
+        138
+      ],
+      "reference_aligned_max_angstrom": 2.2847764370123316,
+      "pairwise_fit_max_angstrom": 2.2048441479688625,
+      "pairwise_fit_rmsd_angstrom": 0.9689926971872056,
+      "max_internal_distance_change_angstrom": 2.698504483824964
+    },
+    {
+      "source_frames": [
+        138,
+        139
+      ],
+      "reference_aligned_max_angstrom": 3.0327108040767836,
+      "pairwise_fit_max_angstrom": 2.9243887267643314,
+      "pairwise_fit_rmsd_angstrom": 1.3175158485847875,
+      "max_internal_distance_change_angstrom": 2.6875363640911907
+    },
+    {
+      "source_frames": [
+        139,
+        140
+      ],
+      "reference_aligned_max_angstrom": 0.779463546945614,
+      "pairwise_fit_max_angstrom": 0.7553597119901772,
+      "pairwise_fit_rmsd_angstrom": 0.5399537161345709,
+      "max_internal_distance_change_angstrom": 0.675253632627502
+    },
+    {
+      "source_frames": [
+        140,
+        141
+      ],
+      "reference_aligned_max_angstrom": 1.2469935643887455,
+      "pairwise_fit_max_angstrom": 1.2631702006204257,
+      "pairwise_fit_rmsd_angstrom": 0.6731292474800311,
+      "max_internal_distance_change_angstrom": 1.366868398056134
+    },
+    {
+      "source_frames": [
+        141,
+        142
+      ],
+      "reference_aligned_max_angstrom": 2.825081207322565,
+      "pairwise_fit_max_angstrom": 2.7515918195658515,
+      "pairwise_fit_rmsd_angstrom": 1.1535174473862095,
+      "max_internal_distance_change_angstrom": 2.3923814427860766
+    },
+    {
+      "source_frames": [
+        142,
+        143
+      ],
+      "reference_aligned_max_angstrom": 1.2952702048675175,
+      "pairwise_fit_max_angstrom": 1.14878181677791,
+      "pairwise_fit_rmsd_angstrom": 0.6790101782333499,
+      "max_internal_distance_change_angstrom": 1.3826633478184096
+    },
+    {
+      "source_frames": [
+        143,
+        144
+      ],
+      "reference_aligned_max_angstrom": 0.9993408309608179,
+      "pairwise_fit_max_angstrom": 0.8602508228714247,
+      "pairwise_fit_rmsd_angstrom": 0.5450237370287935,
+      "max_internal_distance_change_angstrom": 1.0384928347266076
+    },
+    {
+      "source_frames": [
+        144,
+        145
+      ],
+      "reference_aligned_max_angstrom": 0.4204512890898558,
+      "pairwise_fit_max_angstrom": 0.4187670517245826,
+      "pairwise_fit_rmsd_angstrom": 0.2977691241182736,
+      "max_internal_distance_change_angstrom": 0.6450280425672013
+    },
+    {
+      "source_frames": [
+        145,
+        146
+      ],
+      "reference_aligned_max_angstrom": 0.8676850189401959,
+      "pairwise_fit_max_angstrom": 0.8771191424459689,
+      "pairwise_fit_rmsd_angstrom": 0.5188333177374012,
+      "max_internal_distance_change_angstrom": 0.8318035961767718
+    },
+    {
+      "source_frames": [
+        146,
+        147
+      ],
+      "reference_aligned_max_angstrom": 0.5756929102445908,
+      "pairwise_fit_max_angstrom": 0.5639511418938854,
+      "pairwise_fit_rmsd_angstrom": 0.3676140621515709,
+      "max_internal_distance_change_angstrom": 0.6105620731530026
+    },
+    {
+      "source_frames": [
+        147,
+        148
+      ],
+      "reference_aligned_max_angstrom": 0.977712403609481,
+      "pairwise_fit_max_angstrom": 0.8130408894833829,
+      "pairwise_fit_rmsd_angstrom": 0.4235910493753303,
+      "max_internal_distance_change_angstrom": 0.534300299527219
+    },
+    {
+      "source_frames": [
+        148,
+        149
+      ],
+      "reference_aligned_max_angstrom": 1.0880839843150452,
+      "pairwise_fit_max_angstrom": 1.0592004642814137,
+      "pairwise_fit_rmsd_angstrom": 0.6128529102223736,
+      "max_internal_distance_change_angstrom": 1.3959171980533966
+    },
+    {
+      "source_frames": [
+        149,
+        150
+      ],
+      "reference_aligned_max_angstrom": 0.6327465634230723,
+      "pairwise_fit_max_angstrom": 0.6299932218528722,
+      "pairwise_fit_rmsd_angstrom": 0.38803495502065677,
+      "max_internal_distance_change_angstrom": 0.7910203110997651
+    }
+  ],
+  "interpretation": "Rigid registration alone does not remove all large steps; this sampled trajectory needs visual and scientific review. No physical intermediate coordinates or approval are inferred."
+}
