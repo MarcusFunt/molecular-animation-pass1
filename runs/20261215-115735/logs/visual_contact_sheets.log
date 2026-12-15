@@ -1,0 +1,162 @@
+{
+  "workbench": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.8200766782407407,
+    "adjacent_mean_pixel_change_max": 8.649408275462962,
+    "identical_adjacent_pairs": 0
+  },
+  "adk_morph": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.0,
+    "adjacent_mean_pixel_change_max": 0.5736906828703704,
+    "identical_adjacent_pairs": 1
+  },
+  "openmm_trajectory": {
+    "frames": 10,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 7.233796296296296e-06,
+    "adjacent_mean_pixel_change_max": 0.6198972800925926,
+    "identical_adjacent_pairs": 0
+  },
+  "proteinblender_domain": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.009846643518518517,
+    "adjacent_mean_pixel_change_max": 0.09244936342592591,
+    "identical_adjacent_pairs": 0
+  },
+  "proteinblender_morphset": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.2881524884259259,
+    "adjacent_mean_pixel_change_max": 0.3524406828703704,
+    "identical_adjacent_pairs": 0
+  },
+  "nodebpy_animation": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.04704282407407407,
+    "adjacent_mean_pixel_change_max": 1.261345486111111,
+    "identical_adjacent_pairs": 0
+  },
+  "mechanical_cycle": {
+    "frames": 96,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.8330613425925927,
+    "adjacent_mean_pixel_change_max": 1.212531828703704,
+    "identical_adjacent_pairs": 0
+  },
+  "chignolin_folding": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 1.8204817708333334,
+    "adjacent_mean_pixel_change_max": 8.172450810185184,
+    "identical_adjacent_pairs": 0
+  },
+  "f03_trajectory": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.0,
+    "adjacent_mean_pixel_change_max": 3.4928052662037037,
+    "identical_adjacent_pairs": 1
+  },
+  "F04": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.0037225115740740743,
+    "adjacent_mean_pixel_change_max": 0.040319733796296296,
+    "identical_adjacent_pairs": 0
+  },
+  "molstories_viewer": {
+    "frames": 24,
+    "resolution": [
+      1280,
+      800
+    ],
+    "adjacent_mean_pixel_change_min": 0.0,
+    "adjacent_mean_pixel_change_max": 15.901074218749997,
+    "identical_adjacent_pairs": 13
+  },
+  "simularium_viewer": {
+    "frames": 24,
+    "resolution": [
+      1280,
+      800
+    ],
+    "adjacent_mean_pixel_change_min": 0.027910807291666662,
+    "adjacent_mean_pixel_change_max": 0.392587890625,
+    "identical_adjacent_pairs": 0
+  },
+  "amadeus_hinge": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.5948046875,
+    "adjacent_mean_pixel_change_max": 0.688287037037037,
+    "identical_adjacent_pairs": 0
+  },
+  "amadeus_morph": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.7841044560185185,
+    "adjacent_mean_pixel_change_max": 1.0393778935185185,
+    "identical_adjacent_pairs": 0
+  },
+  "amadeus_f03": {
+    "frames": 24,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 2.1449435763888887,
+    "adjacent_mean_pixel_change_max": 3.985241608796296,
+    "identical_adjacent_pairs": 0
+  },
+  "amadeus_cycle": {
+    "frames": 96,
+    "resolution": [
+      640,
+      360
+    ],
+    "adjacent_mean_pixel_change_min": 0.00961226851851852,
+    "adjacent_mean_pixel_change_max": 2.997259837962963,
+    "identical_adjacent_pairs": 0
+  }
+}

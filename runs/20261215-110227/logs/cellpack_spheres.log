@@ -1,0 +1,6 @@
+Saving grid to out\spheres_in_a_box\spheresSST/spheres_in_a_box_default_1.0.0_grid.dat
+2026-12-15 11:04:07,604 - simulariumio.writers.json_writer - INFO - json_writer.py:127 - format_trajectory_data(): Converting Trajectory Data to JSON -------------
+2026-12-15 11:04:07,606 - simulariumio.writers.json_writer - INFO - json_writer.py:184 -                 save(): Writing JSON -------------
+2026-12-15 11:04:07,612 - simulariumio.writers.json_writer - INFO - json_writer.py:187 -                 save(): saved to out\spheres_in_a_box\spheresSST\results_spheres_in_a_box_default_1.0.0_seed_0.simularium
+need to configure your aws account, find instructions here: https://github.com/mesoscope/cellpack/blob/main/README.md#aws-s3
+The workflow took 12.09 s to run.

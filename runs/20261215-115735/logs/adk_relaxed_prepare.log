@@ -1,0 +1,36 @@
+{
+  "frames": 24,
+  "standard_heavy_atom_bonds": 1675,
+  "thresholds": "absolute change >20% from 4AKE or length >2 A",
+  "endpoint_flagged_bonds": 0,
+  "intermediate_flagged_bond_frames": 1879,
+  "intermediate_flagged_bond_frames_excluding_flagged_endpoints": 1879,
+  "max_relative_change": 0.894211497731127,
+  "max_length_A": 1.8454283916459178,
+  "exclusions": "Missing atoms, nonstandard residues, ligands, disulfides, hydrogens and other nonstandard bonds.",
+  "interpretation": "Linear interpolation screening only. Flags require investigation; no physical pathway validated."
+}
+frame 1 {'t': 0.0, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 2 {'t': 0.043478260869565216, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 3 {'t': 0.08695652173913043, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 4 {'t': 0.13043478260869565, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 5 {'t': 0.17391304347826086, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 6 {'t': 0.21739130434782608, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 7 {'t': 0.2608695652173913, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 8 {'t': 0.30434782608695654, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 9 {'t': 0.34782608695652173, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 10 {'t': 0.3913043478260869, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 11 {'t': 0.43478260869565216, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 12 {'t': 0.4782608695652174, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 13 {'t': 0.5217391304347826, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 14 {'t': 0.5652173913043478, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 15 {'t': 0.6086956521739131, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 16 {'t': 0.6521739130434783, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 17 {'t': 0.6956521739130435, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 18 {'t': 0.7391304347826086, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 19 {'t': 0.7826086956521738, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 20 {'t': 0.8260869565217391, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 21 {'t': 0.8695652173913043, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 22 {'t': 0.9130434782608695, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 23 {'t': 0.9565217391304348, 'flagged_bonds': 0, 'clashes_under_2A': 0}
+frame 24 {'t': 1.0, 'flagged_bonds': 0, 'clashes_under_2A': 0}

@@ -1,0 +1,67 @@
+00:07.594  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.704  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\gala_membrane.png'
+
+======================================================================
+  1. The protein, stood up in its membrane's frame
+======================================================================
+  membrane normal in the crystal frame: [ 0.035 -0.222  0.974]
+  222 residues, now standing on +Z
+
+======================================================================
+  2. Where the membrane was: the hydrophobic belt
+======================================================================
+  hydrophobic core spans z = -19.0 to 13.0 A
+  thickness 32.0 A, against ~30 A for a fluid bilayer
+      z  -31.0 0.33 #############
+      z  -27.0 0.61 ########################
+      z  -23.0 0.66 ##########################
+      z  -19.0 0.76 ##############################  <-- core
+      z  -15.0 0.83 #################################  <-- core
+      z  -11.0 0.99 #######################################  <-- core
+      z   -7.0 0.82 ################################  <-- core
+      z   -3.0 0.94 #####################################  <-- core
+      z   +1.0 0.86 ##################################  <-- core
+      z   +5.0 0.87 ##################################  <-- core
+      z   +9.0 0.75 ##############################  <-- core
+      z  +13.0 0.69 ###########################
+      z  +17.0 0.33 #############
+      z  +21.0 0.40 ###############
+      z  +25.0 0.62 ########################
+
+======================================================================
+  3. One lipid, built out of primitives
+======================================================================
+  lipid: 186 vertices, 184 faces
+
+======================================================================
+  4. A hidden surface to open the hole against
+======================================================================
+
+======================================================================
+  5. The node tree that builds the bilayer
+======================================================================
+  node group: GALA Bilayer, 25 nodes
+  364 lipids instanced across a 260 x 70 A strip, with a hole in it
+
+======================================================================
+  6. Colour and materials
+======================================================================
+
+======================================================================
+  7. Frame it the way a membrane is drawn
+======================================================================
+  camera at (8.875, -22.212, 8.828)
+
+======================================================================
+  8. Render
+======================================================================
+
+======================================================================
+  9. Save the scene, to open in Blender
+======================================================================
+Saved session to: D:\projects\molecular-animation\pass1\tests\gala_membrane.blend.MNSession
+Info: Saved as "gala_membrane.blend"
+PASS {'source': 'Gala pinned vignettes/10_membrane.py; local 1C3W', 'lipid_instances': 364, 'node_count': 25, 'classification': 'schematic lipid instances around experimental protein; inferred orientation'}
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

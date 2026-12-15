@@ -1,0 +1,24 @@
+bl_ext.pass1local.proteinblender - INFO - All core packages importable, skipping installation
+bl_ext.pass1local.proteinblender - INFO - Dependencies met. Loading addon.
+bl_ext.pass1local.proteinblender.linkers.linker_handlers - INFO - Linker handlers unregistered
+bl_ext.pass1local.proteinblender.linkers.linker_handlers - INFO - Linker handlers registered
+bl_ext.pass1local.proteinblender.utils.molecularnodes.entities.molecule.molecule - WARNING - Unable to add attribute 'pdb_model_num' to 'ensemble': 'AtomArray' object has no attribute 'pdb_model_num'
+bl_ext.pass1local.proteinblender.utils.molecularnodes.entities.molecule.molecule - WARNING - Unable to add attribute 'entity_id' to 'ensemble': 'AtomArray' object has no attribute 'entity_id'
+Unregistered frame change handlers
+Unregistered frame change handlers
+Registered frame change handlers (color update)
+Note: Brownian motion is now handled by F-Curve Noise modifiers
+Decompressed D:\projects\molecular-animation\pass1\repositories\ProteinBlender\tests\data\1d3z.pdb.gz, determined inner format: .pdb
+Setting protein pivot to center of mass...
+Set protein pivot to center of mass and moved to world origin
+Updating domain color for domain: ensemble_A_1_76_Chain_A in molecule: ensemble
+Created unique Color Common node tree for domain A_1_76
+Info: Successfully imported ensemble
+states 10
+Info: Saved as "proteinblender_morphset.blend"
+PASS: source experimental NMR ensemble 1D3Z; max_endpoint_delta_blender_units 0.11809000372886658
+bl_ext.pass1local.proteinblender.linkers.linker_handlers - INFO - Linker handlers unregistered
+Unregistered frame change handlers
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

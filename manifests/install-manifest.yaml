@@ -1,0 +1,636 @@
+scope: Pass 1 independent tests
+captured_by: tests/capture_environment.py
+repositories:
+  MolecularNodes:
+    source: https://github.com/BradyAJohnston/MolecularNodes
+    recorded_commit: 4a754bc2872506d5f39a148b8437d1773f29fde7
+  ProteinBlender:
+    source: https://github.com/Animation-Lab/ProteinBlender
+    recorded_commit: 2aa7acbd674d449827f117864ed494fbcb7521a6
+  blender_gala:
+    source: https://github.com/maomlab/blender_gala
+    recorded_commit: ed1806e94fb6f4bfa02bc564286cd26e9944bd66
+  Molecular_Animation:
+    source: https://github.com/AmadeusBio-ai/Molecular_Animation
+    recorded_commit: 14bf9e49026446aa850ca190d4bf5c69a3f2b43a
+  proteinmotion:
+    source: https://github.com/pdpppd/proteinmotion
+    recorded_commit: 171dc5eab41a9e42fa8d63ef4d54272e67415387
+  nodebpy:
+    source: https://github.com/BradyAJohnston/nodebpy
+    recorded_commit: 0112819cec3e417f6d710ea7bb940fd3d45af71c
+  databpy:
+    source: https://github.com/BradyAJohnston/databpy
+    recorded_commit: b9eb161c0dd691b96e05915335565bb6f940ef90
+  cellpack:
+    source: https://github.com/mesoscope/cellpack
+    recorded_commit: 5b614e0d8519f75824b853c69e6f04b75e2af3a2
+  mol-view-spec:
+    source: https://github.com/molstar/mol-view-spec
+    recorded_commit: 45c11f90ed7b1ee96bff03dea2f049ad55a8c7aa
+  mol-view-stories:
+    source: https://github.com/molstar/mol-view-stories
+    recorded_commit: 3a415ab4bf4f446ff2c41ecb073d2c51bf922f45
+  simulariumio:
+    source: https://github.com/simularium/simulariumio
+    recorded_commit: 2ba5cbcfc53485fbb4e2b2e3d0895a20f4f56082
+blender_extensions:
+- path: D:\projects\molecular-animation\pass1\software\profiles\gala\extensions\pass1local\blender_gala
+  id: blender_gala
+  version: 0.3.0
+  license:
+  - SPDX:GPL-3.0-or-later
+  blender_min: 5.1.0
+- path: D:\projects\molecular-animation\pass1\software\profiles\gala\extensions\pass1local\molecularnodes
+  id: molecularnodes
+  version: 520.2.0
+  license:
+  - SPDX:GPL-3.0-or-later
+  blender_min: 5.2.0
+- path: D:\projects\molecular-animation\pass1\software\profiles\molecularnodes\extensions\pass1local\molecularnodes
+  id: molecularnodes
+  version: 520.2.0
+  license:
+  - SPDX:GPL-3.0-or-later
+  blender_min: 5.2.0
+- path: D:\projects\molecular-animation\pass1\software\profiles\proteinblender\extensions\pass1local\molecularnodes
+  id: molecularnodes
+  version: 520.2.0
+  license:
+  - SPDX:GPL-3.0-or-later
+  blender_min: 5.2.0
+- path: D:\projects\molecular-animation\pass1\software\profiles\proteinblender\extensions\pass1local\proteinblender
+  id: proteinblender
+  version: 1.3.1
+  license:
+  - SPDX:GPL-3.0-or-later
+  blender_min: 5.0.0
+- path: D:\projects\molecular-animation\pass1\software\profiles\proteinblender\extensions\pass1local\proteinblender\utils\molecularnodes
+  id: molecularnodes
+  version: 4.2.10
+  license:
+  - SPDX:GPL-3.0-or-later
+  blender_min: 4.2.0
+environments:
+  cellpack:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\cellpack\Scripts\python.exe
+    packages:
+    - - CacheControl
+      - 0.15.0
+    - - Cython
+      - 0.29.37
+    - - Deprecated
+      - 1.3.1
+    - - ImageIO
+      - 2.38.2
+    - - MarkupSafe
+      - 3.0.4
+    - - Pint
+      - 0.25.3
+    - - Pmw
+      - 2.0.1
+    - - PyJWT
+      - 2.15.1
+    - - PyYAML
+      - 6.0.5
+    - - Werkzeug
+      - 3.1.9
+    - - aicsimageio
+      - 4.14.0
+    - - aiohappyeyeballs
+      - 2.7.1
+    - - aiohttp
+      - 3.14.5
+    - - aiosignal
+      - 1.4.0
+    - - annotated-types
+      - 0.8.0
+    - - anyio
+      - 4.16.0
+    - - asciitree
+      - 1.0.0
+    - - attrs
+      - 26.1.0
+    - - boto3
+      - 1.45.0
+    - - botocore
+      - 1.45.0
+    - - cellpack
+      - 1.0.8
+    - - certifi
+      - 2026.11.20
+    - - cffi
+      - 2.1.1
+    - - charset-normalizer
+      - 3.5.3
+    - - click
+      - 8.5.1
+    - - cloudpickle
+      - 3.1.3
+    - - colorama
+      - 0.4.6
+    - - contourpy
+      - 1.3.3
+    - - cryptography
+      - 51.0.1
+    - - cycler
+      - 0.12.1
+    - - dask
+      - 2026.11.0
+    - - deepdiff
+      - 9.3.0
+    - - elementpath
+      - 5.1.4
+    - - fasteners
+      - '0.20'
+    - - fire
+      - 0.7.1
+    - - firebase_admin
+      - 7.8.0
+    - - flexcache
+      - '0.3'
+    - - flexparser
+      - '0.4'
+    - - fonttools
+      - 4.69.1
+    - - frozenlist
+      - 1.8.0
+    - - fsspec
+      - 2023.6.0
+    - - google-api-core
+      - 2.46.1
+    - - google-auth
+      - 2.63.6
+    - - google-cloud-core
+      - 2.9.1
+    - - google-cloud-firestore
+      - 2.34.3
+    - - google-cloud-storage
+      - 3.18.1
+    - - google-crc32c
+      - 1.9.1
+    - - google-resumable-media
+      - 2.11.0
+    - - googleapis-common-protos
+      - 1.76.0
+    - - grpcio
+      - 1.86.1
+    - - grpcio-status
+      - 1.86.1
+    - - h11
+      - 0.16.0
+    - - h2
+      - 4.4.1
+    - - hpack
+      - 4.2.0
+    - - httpcore
+      - 1.0.9
+    - - httpx
+      - 0.28.1
+    - - hyperframe
+      - 6.1.0
+    - - idna
+      - '3.22'
+    - - imagecodecs
+      - 2026.1.14
+    - - importlib_metadata
+      - 10.2.0
+    - - jmespath
+      - 1.1.0
+    - - joblib
+      - 1.6.0
+    - - kiwisolver
+      - 1.5.1
+    - - lazy-importer
+      - 0.1.0
+    - - lazy-loader
+      - '0.6'
+    - - locket
+      - 1.0.0
+    - - lxml
+      - 4.9.4
+    - - matplotlib
+      - 3.11.2
+    - - mdutils
+      - 1.9.0
+    - - moto
+      - 5.2.7
+    - - msgpack
+      - 1.2.4
+    - - multidict
+      - 7.2.1
+    - - narwhals
+      - 2.31.0
+    - - networkx
+      - 3.6.1
+    - - numcodecs
+      - 0.15.2
+    - - numpy
+      - 1.26.4
+    - - ome-types
+      - 0.7.0
+    - - ome-zarr
+      - 0.11.1
+    - - opentelemetry-api
+      - 1.46.1
+    - - orderly-set
+      - 5.5.0
+    - - packaging
+      - '26.4'
+    - - pandas
+      - 3.0.6
+    - - partd
+      - 1.4.2
+    - - pillow
+      - 13.0.0
+    - - platformdirs
+      - 4.15.1
+    - - plotly
+      - 7.2.0
+    - - propcache
+      - 0.5.4
+    - - proto-plus
+      - 1.29.0
+    - - protobuf
+      - 7.37.0
+    - - pyasn1
+      - 0.6.5
+    - - pyasn1_modules
+      - 0.4.2
+    - - pycollada
+      - 0.7.2
+    - - pycparser
+      - '3.12'
+    - - pydantic
+      - 2.14.4
+    - - pydantic-extra-types
+      - 2.11.1
+    - - pydantic_core
+      - 2.50.5
+    - - pyembree
+      - 0.1.12
+    - - pymunk
+      - 7.4.0
+    - - pyparsing
+      - 3.3.3
+    - - python-dateutil
+      - 4.0.0
+    - - python-dotenv
+      - 1.2.4
+    - - requests
+      - 2.34.2
+    - - resource-backed-dask-array
+      - 0.1.0
+    - - responses
+      - 0.26.3
+    - - rtree
+      - 1.4.1
+    - - s3fs
+      - 0.4.2
+    - - s3transfer
+      - 0.19.4
+    - - scikit-image
+      - 0.26.0
+    - - scikit-learn
+      - 1.9.1
+    - - scipy
+      - 1.17.1
+    - - seaborn
+      - 0.13.2
+    - - setuptools
+      - 60.10.0
+    - - simulariumio
+      - 1.13.0
+    - - termcolor
+      - 3.4.0
+    - - threadpoolctl
+      - 3.8.0
+    - - tifffile
+      - 2023.2.28
+    - - toolz
+      - 1.2.0
+    - - tqdm
+      - 4.70.1
+    - - trimesh
+      - 3.23.5
+    - - typing-inspection
+      - 0.4.5
+    - - typing_extensions
+      - 4.16.0
+    - - tzdata
+      - '2026.6'
+    - - urllib3
+      - 2.8.1
+    - - wheel
+      - 0.37.1
+    - - wrapt
+      - 2.5.2
+    - - xarray
+      - 2026.9.0
+    - - xmlschema
+      - 4.3.2
+    - - xmltodict
+      - 1.1.1
+    - - xsdata
+      - '26.12'
+    - - yarl
+      - 1.25.1
+    - - zarr
+      - 2.15.0
+    - - zipp
+      - 4.1.2
+  molviewspec:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\molviewspec\Scripts\python.exe
+    packages:
+    - - annotated-types
+      - 0.8.0
+    - - molviewspec
+      - 1.8.1
+    - - pydantic
+      - 2.14.4
+    - - pydantic_core
+      - 2.50.5
+    - - typing-inspection
+      - 0.4.5
+    - - typing_extensions
+      - 4.16.0
+  openmm:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\openmm\Scripts\python.exe
+    packages:
+    - - OpenMM
+      - 8.6.1
+    - - numpy
+      - 2.4.6
+  openmm-cuda:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\openmm-cuda\Scripts\python.exe
+    packages:
+    - - OpenMM
+      - 8.6.1
+    - - OpenMM-CUDA-12
+      - 8.6.1
+    - - numpy
+      - 2.4.6
+    - - nvidia-cuda-cupti-cu12
+      - 12.9.79
+    - - nvidia-cuda-nvcc-cu12
+      - 12.9.86
+    - - nvidia-cuda-nvrtc-cu12
+      - 12.9.86
+    - - nvidia-cuda-runtime-cu12
+      - 12.9.79
+    - - nvidia-cufft-cu12
+      - 11.4.1.4
+    - - nvidia-nvjitlink-cu12
+      - 12.9.86
+  prody:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\prody\Scripts\python.exe
+    packages:
+    - - ProDy
+      - 2.6.1
+    - - biopython
+      - '1.88'
+    - - numpy
+      - 2.4.6
+    - - pyparsing
+      - 3.1.1
+    - - scipy
+      - 1.17.1
+  proteinmotion:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\proteinmotion\Scripts\python.exe
+    packages:
+    - - ImageIO
+      - 2.38.2
+    - - av
+      - 18.1.1
+    - - cffi
+      - 2.1.1
+    - - fonttools
+      - 4.69.1
+    - - gemmi
+      - 0.7.5
+    - - lazy-loader
+      - '0.6'
+    - - mapbox_earcut
+      - 2.1.0
+    - - networkx
+      - 3.6.1
+    - - numpy
+      - 2.4.6
+    - - packaging
+      - '26.4'
+    - - pillow
+      - 13.0.0
+    - - proteinmotion
+      - 0.15.0
+    - - pycparser
+      - '3.12'
+    - - rendercanvas
+      - 3.1.2
+    - - scikit-image
+      - 0.26.0
+    - - scipy
+      - 1.17.1
+    - - tifffile
+      - 2026.3.3
+    - - uharfbuzz
+      - 0.57.0
+    - - wgpu
+      - 0.32.0
+  science:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\science\Scripts\python.exe
+    packages:
+    - - GridDataFormats
+      - 1.2.0
+    - - MDAnalysis
+      - 2.11.0
+    - - MDAnalysisTests
+      - 2.11.0
+    - - PyYAML
+      - 6.0.5
+    - - Pygments
+      - 2.21.0
+    - - annotated-types
+      - 0.8.0
+    - - biopython
+      - '1.88'
+    - - cloudpickle
+      - 3.1.3
+    - - colorama
+      - 0.4.6
+    - - contourpy
+      - 1.3.3
+    - - cycler
+      - 0.12.1
+    - - filelock
+      - 4.6.1
+    - - fonttools
+      - 4.69.1
+    - - hypothesis
+      - 6.174.1
+    - - iniconfig
+      - 2.3.1
+    - - joblib
+      - 1.6.0
+    - - kiwisolver
+      - 1.5.1
+    - - matplotlib
+      - 3.11.2
+    - - mda-xdrlib
+      - 0.2.0
+    - - mdtraj
+      - 1.11.1.post2
+    - - mmtf-python
+      - 1.1.3
+    - - mrcfile
+      - 1.5.4
+    - - msgpack
+      - 1.2.4
+    - - numpy
+      - 2.4.6
+    - - packaging
+      - '26.4'
+    - - pillow
+      - 13.0.0
+    - - pluggy
+      - 1.7.0
+    - - psutil
+      - 7.2.2
+    - - pydantic
+      - 2.14.4
+    - - pydantic_core
+      - 2.50.5
+    - - pyparsing
+      - 3.3.3
+    - - pytest
+      - 9.2.0
+    - - python-dateutil
+      - 4.0.0
+    - - scipy
+      - 1.17.1
+    - - sortedcontainers
+      - 2.4.0
+    - - threadpoolctl
+      - 3.8.0
+    - - tqdm
+      - 4.70.1
+    - - typing-inspection
+      - 0.4.5
+    - - typing_extensions
+      - 4.16.0
+    - - tzdata
+      - '2026.6'
+  simularium:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\simularium\Scripts\python.exe
+    packages:
+    - - Pint
+      - 0.25.3
+    - - flexcache
+      - '0.3'
+    - - flexparser
+      - '0.4'
+    - - numpy
+      - 2.4.6
+    - - pandas
+      - 3.1.2
+    - - platformdirs
+      - 4.15.1
+    - - python-dateutil
+      - 4.0.0
+    - - simulariumio
+      - 1.13.0
+    - - typing_extensions
+      - 4.16.0
+    - - tzdata
+      - '2026.6'
+  webcheck:
+    python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
+      (AMD64)]
+    executable: D:\projects\molecular-animation\pass1\environments\webcheck\Scripts\python.exe
+    packages:
+    - - greenlet
+      - 3.5.6
+    - - playwright
+      - 1.66.0
+utilities:
+  git:
+    path: C:\Program Files\Git\cmd\git.EXE
+    exit_code: 0
+    output: git version 2.44.0.windows.1
+  uv:
+    path: C:\Users\USER\AppData\Local\Programs\uv\0.11.21\uv.EXE
+    exit_code: 0
+    output: uv 0.11.21 (5aa65dd7a 2026-06-11 x86_64-pc-windows-msvc)
+  node:
+    path: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\node.EXE
+    exit_code: 0
+    output: v24.15.0
+  ffmpeg:
+    path: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ffmpeg.EXE
+    exit_code: 0
+    output: ffmpeg version 8.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026
+      the FFmpeg developers
+  ffprobe:
+    path: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ffprobe.EXE
+    exit_code: 0
+    output: ffprobe version 8.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026
+      the FFmpeg developers
+  blender:
+    path: D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe
+    exit_code: 0
+    output: "Blender 5.2.4 LTS\n\tbuild date: 2026-11-10\n\tbuild time: 01:34:34\n\
+      \tbuild commit date: 2026-11-09\n\tbuild commit time: 14:30\n\tbuild hash: cd5dc428cce1\n\
+      \tbuild branch: blender-v5.2-release\n\tbuild platform: Windows\n\tbuild type:\
+      \ Release\n\tbuild c flags:  /W3 -Werror=implicit-function-declaration -Werror=return-type\
+      \ -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes\
+      \ -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new\
+      \ /DWIN32 /D_WINDOWS /MP /nologo /J /Gy /Gd /showFilenames -Wno-unused-command-line-argument\
+      \ -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing\
+      \ /clang:-ffp-contract=off -march=x86-64-v2 \n\tbuild c++ flags:  /W3 -Wno-tautological-compare\
+      \ -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare\
+      \ -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter\
+      \ -Wmismatched-tags -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /EHsc\
+      \  /Gy /MP /nologo /J /Gd /showFilenames /EHsc -Wno-unused-command-line-argument\
+      \ -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing\
+      \ /clang:-ffp-contract=off -march=x86-64-v2 \n\tbuild link flags: /MACHINE:X64\
+      \  /SUBSYSTEM:CONSOLE /STACK:2097152 /ignore:4049 /ignore:4217 /ignore:4221\n\
+      \tbuild system: CMake"
+  chimerax:
+    path: D:\projects\molecular-animation\pass1\software\chimerax\{app}\bin\ChimeraX.exe
+    version: '1.13'
+    source: https://www.rbvi.ucsf.edu/chimerax/
+    license: UCSF noncommercial, personal/academic consent recorded
+    installer_sha256: f56f38e38327d21784a9d5e47cba40f2bc01b84ee47ced06065042661de7b0eb
+    installation: User-space extraction from verified official installer; no system
+      registration
+    extractor_source: https://www.rathlev-home.de/tools/prog-e.html#unpack
+    extractor_version: 2.72.0
+    extractor_zip_sha256: d987918fa192bd05c775492be3f49b73cba526d74102c6bf7d81839c6ca445fa
+locks:
+- manifests\cellpack.lock.txt
+- manifests\molviewspec.lock.txt
+- manifests\openmm-cuda.lock.txt
+- manifests\openmm.lock.txt
+- manifests\prody.lock.txt
+- manifests\proteinmotion.lock.txt
+- manifests\science.lock.txt
+- manifests\simularium.lock.txt
+- manifests\webcheck.lock.txt
+fixtures: manifests/fixture-sha256.csv
+rollback: Remove only this lab’s isolated environments, profiles and extracted software
+  after reviewing outputs. Existing installations are untouched.

@@ -1,0 +1,8 @@
+D:\projects\molecular-animation\pass1\environments\science\Lib\site-packages\MDAnalysis\coordinates\DCD.py:176: DeprecationWarning: DCDReader currently makes independent timesteps by copying self.ts while other readers update self.ts inplace. This behavior will be changed in 3.0 to be the same as other readers. Read more at https://github.com/MDAnalysis/mdanalysis/issues/3889 to learn if this change in behavior might affect you.
+  warnings.warn(
+{'frames': 98, 'ca_count': 214, 'maximum_rmsd_difference_A': 4.228306725073683e-05, 'alignment': 'protein CA atoms, least-squares fit to frame 0', 'source': 'MDAnalysisTests PSF/DCD, DIMS'}
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+dcdplugin) Warning: DCD header claims 500 frames, but 
+dcdplugin) file size (3891252) indicates there are actually 
+98 frames of size (40116)

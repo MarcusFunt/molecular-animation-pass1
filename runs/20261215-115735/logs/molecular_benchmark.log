@@ -1,0 +1,271 @@
+00:02.500  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:03.235  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0001.png'
+00:03.281  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0002.png'
+00:03.313  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0003.png'
+00:03.360  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0004.png'
+00:03.391  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0005.png'
+00:03.422  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0006.png'
+00:03.453  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0007.png'
+00:03.500  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0008.png'
+00:03.531  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0009.png'
+00:03.563  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0010.png'
+00:03.610  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0011.png'
+00:03.641  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0012.png'
+00:03.688  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0013.png'
+00:03.719  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0014.png'
+00:03.750  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0015.png'
+00:03.797  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0016.png'
+00:03.828  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0017.png'
+00:03.860  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0018.png'
+00:03.906  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0019.png'
+00:03.938  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0020.png'
+00:03.969  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0021.png'
+00:04.016  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0022.png'
+00:04.047  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0023.png'
+00:04.078  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0024.png'
+00:04.110  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0025.png'
+00:04.156  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0026.png'
+00:04.188  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0027.png'
+00:04.235  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0028.png'
+00:04.266  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0029.png'
+00:04.297  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0030.png'
+00:04.344  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0031.png'
+00:04.375  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0032.png'
+00:04.406  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0033.png'
+00:04.453  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0034.png'
+00:04.485  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0035.png'
+00:04.516  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0036.png'
+00:04.563  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0037.png'
+00:04.594  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0038.png'
+00:04.625  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0039.png'
+00:04.656  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0040.png'
+00:04.703  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0041.png'
+00:04.735  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0042.png'
+00:04.781  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0043.png'
+00:04.813  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0044.png'
+00:04.844  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0045.png'
+00:04.891  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0046.png'
+00:04.922  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0047.png'
+00:04.969  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_WORKBENCH\frame_0048.png'
+00:05.281  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0001.png'
+00:05.469  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0002.png'
+00:05.656  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0003.png'
+00:05.828  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0004.png'
+00:06.000  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0005.png'
+00:06.172  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0006.png'
+00:06.344  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0007.png'
+00:06.516  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0008.png'
+00:06.688  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0009.png'
+00:06.844  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0010.png'
+00:07.016  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0011.png'
+00:07.188  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0012.png'
+00:07.344  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0013.png'
+00:07.516  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0014.png'
+00:07.688  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0015.png'
+00:07.844  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0016.png'
+00:08.031  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0017.png'
+00:08.219  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0018.png'
+00:08.391  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0019.png'
+00:08.563  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0020.png'
+00:08.735  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0021.png'
+00:08.906  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0022.png'
+00:09.063  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0023.png'
+00:09.235  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0024.png'
+00:09.406  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0025.png'
+00:09.563  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0026.png'
+00:09.735  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0027.png'
+00:09.906  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0028.png'
+00:10.078  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0029.png'
+00:10.250  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0030.png'
+00:10.422  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0031.png'
+00:10.594  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0032.png'
+00:10.750  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0033.png'
+00:10.922  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0034.png'
+00:11.094  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0035.png'
+00:11.266  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0036.png'
+00:11.422  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0037.png'
+00:11.594  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0038.png'
+00:11.766  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0039.png'
+00:11.938  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0040.png'
+00:12.110  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0041.png'
+00:12.266  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0042.png'
+00:12.438  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0043.png'
+00:12.610  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0044.png'
+00:12.781  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0045.png'
+00:12.938  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0046.png'
+00:13.141  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0047.png'
+00:13.344  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\BLENDER_EEVEE\frame_0048.png'
+00:18.063  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\CYCLES\frame_0001.exr'
+00:23.000  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\CYCLES\frame_0002.exr'
+00:27.969  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_benchmark\CYCLES\frame_0003.exr'
+{
+  "scene": "1UBQ cartoon, camera orbit",
+  "build_s": 2.1077136999956565,
+  "fps": 24,
+  "cycles_samples": 128,
+  "eevee_samples": 32,
+  "cycles_adaptive": true,
+  "cycles_denoising": true,
+  "view_transform": "AgX",
+  "production_format": "RGB half-float EXR",
+  "devices": [
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "CUDA",
+      "enabled": false
+    },
+    {
+      "name": "13th Gen Intel Core i5-13600K",
+      "type": "CPU",
+      "enabled": false
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "OPTIX",
+      "enabled": true
+    }
+  ],
+  "peak_gpu_used_mib_observed": 2183,
+  "gpu_sampling": "system-wide nvidia-smi every 0.5s",
+  "peak_blender_working_set_mib": 3197,
+  "engines": {
+    "BLENDER_WORKBENCH": {
+      "resolution": [
+        640,
+        360
+      ],
+      "frames": 48,
+      "times_s": [
+        0.665353899996262,
+        0.04469329999119509,
+        0.03754629999457393,
+        0.03768049999780487,
+        0.03436959999089595,
+        0.0364906000031624,
+        0.035239399992860854,
+        0.03617529998882674,
+        0.036667300009867176,
+        0.036793400009628385,
+        0.036199399997713044,
+        0.03780689999985043,
+        0.03762489999644458,
+        0.036212700011674315,
+        0.03662149999581743,
+        0.036714000001666136,
+        0.036494100000709295,
+        0.03691169999365229,
+        0.03681440000946168,
+        0.03645430000324268,
+        0.036366100001032464,
+        0.035923799994634464,
+        0.035744299995712936,
+        0.03560620000644121,
+        0.036206699995091185,
+        0.03495200000179466,
+        0.03884150000521913,
+        0.03849900000204798,
+        0.037031400002888404,
+        0.036138700001174584,
+        0.03681049999431707,
+        0.035471199997118674,
+        0.03531720000319183,
+        0.03653230000054464,
+        0.034536300008767284,
+        0.036554699996486306,
+        0.03555830000550486,
+        0.03585610000300221,
+        0.034553899997263215,
+        0.03578120000020135,
+        0.036360700003569946,
+        0.037103000009665266,
+        0.040846899995813146,
+        0.03808810000191443,
+        0.03707000000576954,
+        0.037097800013725646,
+        0.038946900007431395,
+        0.03540920000523329
+      ],
+      "first_frame_s": 0.665353899996262,
+      "warm_median_s": 0.036494100000709295,
+      "total_render_s": 2.3920675000408664
+    },
+    "BLENDER_EEVEE": {
+      "resolution": [
+        960,
+        540
+      ],
+      "frames": 48,
+      "times_s": [
+        0.3123859000043012,
+        0.20080869999947026,
+        0.18262379999214318,
+        0.1698035000008531,
+        0.1783273999899393,
+        0.16974779999873135,
+        0.1678745999961393,
+        0.1723277999990387,
+        0.1663459999981569,
+        0.16526180000801105,
+        0.1683158999949228,
+        0.16749080001318362,
+        0.1648633000004338,
+        0.16724280000198632,
+        0.16742329999397043,
+        0.16493070000433363,
+        0.17978199999197386,
+        0.19366740000259597,
+        0.1696351999999024,
+        0.16686810000101104,
+        0.16629230001126416,
+        0.17275499999232125,
+        0.1660627000092063,
+        0.1697639999911189,
+        0.1690711000119336,
+        0.16666800000530202,
+        0.16853189999528695,
+        0.16985140000178944,
+        0.16528229998948518,
+        0.1691706000128761,
+        0.17758899999898858,
+        0.1660876000096323,
+        0.16558749999967404,
+        0.16995169999427162,
+        0.17062010000518057,
+        0.1662445999972988,
+        0.16870249999919906,
+        0.1688614000013331,
+        0.16797029999725055,
+        0.167490199994063,
+        0.16886210000666324,
+        0.1650616999977501,
+        0.16651460000139195,
+        0.16823190001014154,
+        0.17209569999249652,
+        0.16846939999959432,
+        0.19460590000380762,
+        0.2041497000027448
+      ],
+      "first_frame_s": 0.3123859000043012,
+      "warm_median_s": 0.16853189999528695,
+      "total_render_s": 8.376272000023164
+    },
+    "CYCLES": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frames": 3,
+      "times_s": [
+        4.7176921000063885,
+        4.937430099991616,
+        4.971863799990388
+      ],
+      "first_frame_s": 4.7176921000063885,
+      "warm_median_s": 4.954646949991002,
+      "total_render_s": 14.626985999988392
+    }
+  }
+}
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

@@ -1,0 +1,753 @@
+{
+  "run_dir": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022",
+  "started": "2026-12-15T11:00:22.742419",
+  "results": [
+    {
+      "id": "science_trajectory_alignment",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\science\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\science_independent.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\science_trajectory_alignment.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\reports\\science-test-results.json"
+      ],
+      "exit_code": 0,
+      "validation": {
+        "subtests": [
+          "MDAnalysis_and_MDTraj_trajectory",
+          "numpy_scipy_alignment"
+        ]
+      },
+      "elapsed_s": 1.017
+    },
+    {
+      "id": "biopython_and_adk_morph",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\science\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\structure_morph.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\biopython_and_adk_morph.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\reports\\structure-morph-result.json",
+        "D:\\projects\\molecular-animation\\pass1\\assets\\adk_ca_morph_24.pdb"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.916
+    },
+    {
+      "id": "adk_bond_screen",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\science\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\adk_heavy_atom_metrics.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\adk_bond_screen.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\reports\\adk_heavy_atom_metrics.json"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.443
+    },
+    {
+      "id": "prody_modes",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\prody\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\prody_test.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\prody_modes.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\reports\\prody-result.json",
+        "D:\\projects\\molecular-animation\\pass1\\reports\\prody_mode1.npy"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.179
+    },
+    {
+      "id": "openmm_cpu",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\openmm\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\openmm_independent.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_cpu.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\reports\\openmm-test.json"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.405
+    },
+    {
+      "id": "openmm_cuda_ubiquitin",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\openmm-cuda\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\openmm_ubiquitin.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_cuda_ubiquitin.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\reports\\openmm-ubiquitin.json",
+        "D:\\projects\\molecular-animation\\pass1\\assets\\1ubq_openmm_short.dcd"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.091
+    },
+    {
+      "id": "openmm_platform_check",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\openmm-cuda\\Scripts\\python.exe",
+        "-m",
+        "openmm.testInstallation"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_platform_check.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 3.464
+    },
+    {
+      "id": "blender_workbench",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\workbench_rotation.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\blender_workbench.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\tests\\workbench_rotation.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.562,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          155,
+          93,
+          486,
+          360
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      }
+    },
+    {
+      "id": "workbench_encode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\renders\\workbench\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\workbench.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\workbench_encode.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\workbench.mp4"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.119
+    },
+    {
+      "id": "workbench_probe",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\workbench.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\workbench_probe.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.042,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      }
+    },
+    {
+      "id": "workbench_decode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\workbench.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\workbench_decode.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.056
+    },
+    {
+      "id": "nodebpy_databpy",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\nodebpy_databpy.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\nodebpy_databpy.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\tests\\nodebpy_databpy.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.19
+    },
+    {
+      "id": "molecular_nodes_ubiquitin",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\molecularnodes_test.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\molecular_nodes_ubiquitin.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\renders\\molecularnodes-ubiquitin.png",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\molecularnodes_ubiquitin.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 3.649
+    },
+    {
+      "id": "adk_molecular_motion",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\adk_morph_mn.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\adk_molecular_motion.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\tests\\adk_morph_mn.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 3.602,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          224,
+          54,
+          403,
+          274
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      }
+    },
+    {
+      "id": "adk_morph_encode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\renders\\adk_morph\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\adk_morph.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\adk_morph_encode.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\adk_morph.mp4"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.091
+    },
+    {
+      "id": "adk_morph_probe",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\adk_morph.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\adk_morph_probe.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.044,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      }
+    },
+    {
+      "id": "adk_morph_decode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\adk_morph.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\adk_morph_decode.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.05
+    },
+    {
+      "id": "openmm_trajectory_playback",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\openmm_trajectory_mn.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_trajectory_playback.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\tests\\openmm_trajectory_mn.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 3.271,
+      "validation": {
+        "frames": 10,
+        "first_last_difference_bbox": [
+          227,
+          49,
+          415,
+          275
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      }
+    },
+    {
+      "id": "openmm_trajectory_encode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\renders\\openmm_trajectory\\frame_%04d.png",
+        "-frames:v",
+        "10",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\openmm_trajectory.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_trajectory_encode.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\openmm_trajectory.mp4"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.081
+    },
+    {
+      "id": "openmm_trajectory_probe",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\openmm_trajectory.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_trajectory_probe.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.042,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "10"
+      }
+    },
+    {
+      "id": "openmm_trajectory_decode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\openmm_trajectory.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\openmm_trajectory_decode.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.062
+    },
+    {
+      "id": "proteinblender_domain",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\proteinblender_domain.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinblender_domain.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\tests\\proteinblender_domain.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.63
+    },
+    {
+      "id": "proteinblender_domain_render",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\proteinblender_domain_render.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinblender_domain_render.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\tests\\proteinblender_domain_render.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.697,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          272,
+          200,
+          343,
+          259
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      }
+    },
+    {
+      "id": "proteinblender_domain_encode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\renders\\proteinblender_domain\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\proteinblender_domain.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinblender_domain_encode.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\proteinblender_domain.mp4"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.077
+    },
+    {
+      "id": "proteinblender_domain_probe",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\proteinblender_domain.mp4"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinblender_domain_probe.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.042,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      }
+    },
+    {
+      "id": "proteinblender_domain_decode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\proteinblender_domain.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinblender_domain_decode.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.053
+    },
+    {
+      "id": "gala_scene",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\gala_test.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\gala_scene.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\renders\\gala_ubiquitin.png",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\gala_ubiquitin.blend"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 4.298
+    },
+    {
+      "id": "proteinmotion",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\proteinmotion\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\proteinmotion_test.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinmotion.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\renders\\proteinmotion.mp4"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.611
+    },
+    {
+      "id": "proteinmotion_decode",
+      "status": "passed",
+      "command": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\videos\\proteinmotion.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\proteinmotion_decode.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 0.042
+    },
+    {
+      "id": "render_benchmark",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "D:\\projects\\molecular-animation\\pass1\\tests\\renderer_benchmark.py"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\render_benchmark.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\benchmarks\\renderer-results.json"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 6.126
+    },
+    {
+      "id": "amadeusbio_doctor",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\science\\Scripts\\python.exe",
+        "D:\\projects\\molecular-animation\\pass1\\repositories\\Molecular_Animation\\pipeline.py",
+        "doctor"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\amadeusbio_doctor.log",
+      "expected_outputs": [],
+      "exit_code": 0,
+      "elapsed_s": 1.473
+    },
+    {
+      "id": "cellpack_spheres",
+      "status": "passed",
+      "command": [
+        "D:\\projects\\molecular-animation\\pass1\\environments\\cellpack\\Scripts\\pack.exe",
+        "-r",
+        "examples/recipes/v2/spheres_in_a_box.json"
+      ],
+      "log": "D:\\projects\\molecular-animation\\pass1\\runs\\20261215-110022\\logs\\cellpack_spheres.log",
+      "expected_outputs": [
+        "D:\\projects\\molecular-animation\\pass1\\repositories\\cellpack\\out\\spheres_in_a_box\\spheresSST\\results_spheres_in_a_box_default_1.0.0_seed_0.simularium"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 15.309
+    },
+    {
+      "id": "proteinblender_morphsets",
+      "status": "not_verified",
+      "reason": "No automated morphset example is implemented"
+    },
+    {
+      "id": "proteinblender_independent_domains",
+      "status": "not_verified",
+      "reason": "No two-domain control, linker and pivot validation implemented"
+    },
+    {
+      "id": "molecular_nodes_mmcif",
+      "status": "not_verified",
+      "reason": "No independent mmCIF import verification implemented"
+    },
+    {
+      "id": "mechanical_repeating_cycle",
+      "status": "not_verified",
+      "reason": "No motor-like two-cycle test implemented"
+    },
+    {
+      "id": "nodebpy_animated_output",
+      "status": "not_verified",
+      "reason": "Node creation tested; animated standalone output is missing"
+    },
+    {
+      "id": "databpy_reopen",
+      "status": "not_verified",
+      "reason": "Attribute roundtrip tested; reopen and image validation missing"
+    },
+    {
+      "id": "gala_annotations",
+      "status": "not_verified",
+      "reason": "Scene render tested; annotation and measurements missing"
+    },
+    {
+      "id": "proteinmotion_conformational_motion",
+      "status": "not_verified",
+      "reason": "Rotation only; conformational trajectory not tested"
+    },
+    {
+      "id": "amadeusbio_full_example",
+      "status": "not_verified",
+      "reason": "Doctor executed; complete build/preview/motion/render is not implemented; existing smoke failed on missing AF3 file"
+    },
+    {
+      "id": "molviewspec",
+      "status": "not_verified",
+      "reason": "Scene creation and validation test not implemented"
+    },
+    {
+      "id": "molviewstories",
+      "status": "not_verified",
+      "reason": "Story playback test not implemented"
+    },
+    {
+      "id": "simularium_viewer",
+      "status": "not_verified",
+      "reason": "Conversion from cellPACK produced a file; interactive viewer playback not verified"
+    },
+    {
+      "id": "chimerax",
+      "status": "not_verified",
+      "reason": "Installation and alignment test not implemented"
+    },
+    {
+      "id": "folding_trajectory",
+      "status": "not_verified",
+      "reason": "Chignolin data and real folding event not verified"
+    },
+    {
+      "id": "full_molecular_benchmark",
+      "status": "not_verified",
+      "reason": "Simple sphere timing only; full quality molecular benchmark and memory telemetry missing"
+    },
+    {
+      "id": "scientific_and_visual_review",
+      "status": "not_verified",
+      "reason": "Automated checks cannot replace human visual and biological inspection"
+    },
+    {
+      "id": "optional_frameworks",
+      "status": "not_verified",
+      "reason": "BioExplorer, Goo, MCell and BioScape are conditional; not evaluated in this run"
+    }
+  ]
+}

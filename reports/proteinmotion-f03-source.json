@@ -1,0 +1,8 @@
+{
+  "source": "F03 f03.pdb and f03_24.dcd",
+  "frames": 24,
+  "atoms": 3341,
+  "selection": "protein",
+  "mapping": "reports/f03-mapping.json",
+  "classification": "DIMS transition path, sampled source order"
+}

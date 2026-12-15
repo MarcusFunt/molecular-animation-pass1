@@ -1,0 +1,151 @@
+{
+  "F01": {
+    "description": "Ubiquitin, experimental structure",
+    "source_urls": [
+      "https://files.rcsb.org/download/1UBQ.pdb",
+      "https://files.rcsb.org/download/1UBQ.cif"
+    ],
+    "terms": "RCSB/wwPDB data; cite entry authors.",
+    "files": [
+      {
+        "path": "assets\\1UBQ.pdb",
+        "bytes": 78570,
+        "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+        "filesystem_mtime_local": "2026-12-15T10:33:50.555611"
+      },
+      {
+        "path": "assets\\1UBQ.cif",
+        "bytes": 103220,
+        "sha256": "056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6",
+        "filesystem_mtime_local": "2026-12-15T10:33:47.774075"
+      }
+    ]
+  },
+  "F02": {
+    "description": "E. coli adenylate kinase, open and inhibitor-bound endpoints",
+    "source_urls": [
+      "https://files.rcsb.org/download/4AKE.cif",
+      "https://files.rcsb.org/download/1AKE.cif"
+    ],
+    "terms": "RCSB/wwPDB data; chain A matched. Ligands and unsupported atoms excluded.",
+    "files": [
+      {
+        "path": "assets\\4AKE.cif",
+        "bytes": 381852,
+        "sha256": "fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9",
+        "filesystem_mtime_local": "2026-12-15T10:33:48.587344"
+      },
+      {
+        "path": "assets\\1AKE.cif",
+        "bytes": 426810,
+        "sha256": "01f41b1b42318a1a5df7f650dbab881677aa0e8d825f7c42dd26ae16a94c0948",
+        "filesystem_mtime_local": "2026-12-15T10:33:48.104715"
+      }
+    ]
+  },
+  "F03": {
+    "description": "Adenylate kinase DIMS transition path",
+    "source_urls": [
+      "https://github.com/MDAnalysis/mdanalysis/tree/develop/testsuite/MDAnalysisTests/data"
+    ],
+    "terms": "Derived from matching MDAnalysisTests adk.psf and adk_dims.dcd. See f03-mapping.json; package attribution requires review.",
+    "files": [
+      {
+        "path": "assets\\f03.psf",
+        "bytes": 931992,
+        "sha256": "96cec916c4b5b19a7acb91bd1e672fb9c8b032aee1e7f0868a50655902c9b5b8",
+        "filesystem_mtime_local": "2026-12-15T10:13:50.882203"
+      },
+      {
+        "path": "assets\\f03_24.dcd",
+        "bytes": 964484,
+        "sha256": "a43fea56c8ea2ce5693eee80dc0f585b4c2f19d1c381a263158b8802ecee72da",
+        "filesystem_mtime_local": "2026-12-15T11:59:17.492158"
+      }
+    ],
+    "original_source_files": [
+      {
+        "path": "D:\\projects\\molecular-animation\\pass1\\environments\\science\\Lib\\site-packages\\MDAnalysisTests\\data\\adk.psf",
+        "bytes": 931992,
+        "sha256": "96cec916c4b5b19a7acb91bd1e672fb9c8b032aee1e7f0868a50655902c9b5b8"
+      },
+      {
+        "path": "D:\\projects\\molecular-animation\\pass1\\environments\\science\\Lib\\site-packages\\MDAnalysisTests\\data\\adk_dims.dcd",
+        "bytes": 3931724,
+        "sha256": "859a5bd9e7de45a0f2401f7971c5ffc296168e7c23f6f65382bde7c1686c19f1"
+      }
+    ]
+  },
+  "F04": {
+    "description": "Myosin Vc pre-powerstroke",
+    "source_urls": [
+      "https://files.rcsb.org/download/4ZG4.cif"
+    ],
+    "terms": "RCSB/wwPDB data; chain B selected.",
+    "files": [
+      {
+        "path": "assets\\4ZG4.cif",
+        "bytes": 3321635,
+        "sha256": "97cc109c6f02bd014b381c0ae5ad810c90f4ae861b41d30c6a5190fadf0506d4",
+        "filesystem_mtime_local": "2026-12-15T10:33:49.567641"
+      }
+    ]
+  },
+  "F05": {
+    "description": "Human ATP synthase biological assembly 1",
+    "source_urls": [
+      "https://files.rcsb.org/download/8H9T-assembly1.cif"
+    ],
+    "terms": "RCSB/wwPDB data; 4,999 C-alpha sites used in render.",
+    "files": [
+      {
+        "path": "assets\\8H9T-assembly1.cif",
+        "bytes": 4405573,
+        "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+        "filesystem_mtime_local": "2026-12-15T11:38:35.044683"
+      }
+    ]
+  },
+  "F06": {
+    "description": "Chignolin folding simulation, Shinji Iida, v0.2",
+    "source_urls": [
+      "https://zenodo.org/records/6349893"
+    ],
+    "terms": "CC BY 4.0 as listed by deposit; nvt_prod_2.tpr and nvt_prod_2.xtc, frames 0–150. See chignolin-segment.json.",
+    "files": [
+      {
+        "path": "assets\\Chignolin.zip",
+        "bytes": 2253101600,
+        "sha256": "4aa7d866af96cac0e4c76b4b55cf529aff232f1e875aee4cad7dc408b5eb190c",
+        "filesystem_mtime_local": "2026-12-15T11:24:47.723176"
+      },
+      {
+        "path": "assets\\chignolin\\nvt_prod_2.tpr",
+        "bytes": 356840,
+        "sha256": "eae4327ed5e6dd8a58aac449fac5acd188019c8132aa4b278c8887a367b12efc",
+        "filesystem_mtime_local": "2026-12-15T11:25:58.476119"
+      },
+      {
+        "path": "assets\\chignolin\\nvt_prod_2.xtc",
+        "bytes": 442380208,
+        "sha256": "79df4a43892f236a85ef275a606095944d5a6a89ea41089dac90cb8836f475cc",
+        "filesystem_mtime_local": "2026-12-15T11:25:59.161256"
+      }
+    ]
+  },
+  "Gala membrane": {
+    "description": "Protein 1C3W",
+    "source_urls": [
+      "https://files.rcsb.org/download/1C3W.cif"
+    ],
+    "terms": "RCSB/wwPDB data; lipid positions are schematic.",
+    "files": [
+      {
+        "path": "assets\\1C3W.cif",
+        "bytes": 281011,
+        "sha256": "460a1e18a378d4c48fa82d38fb56cec178ff3dfd271fcae73415e077a9162f44",
+        "filesystem_mtime_local": "2026-12-15T12:28:55.580769"
+      }
+    ]
+  }
+}

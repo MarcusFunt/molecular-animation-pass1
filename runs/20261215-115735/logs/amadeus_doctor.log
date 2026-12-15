@@ -1,0 +1,22 @@
+Python
+  [ok] python >= 3.10: 3.11.4
+  [ok] numpy: 2.4.6
+  [ok] PIL: 13.0.0
+Blender
+  [ok] D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe: 5.2.4 LTS (want 5.2.x)
+  [ok] Cycles GPU: {"OPTIX": ["NVIDIA GeForce RTX 3060"], "CUDA": ["NVIDIA GeForce RTX 3060"]}
+  [ok] API facts in docs/blender-5.md (tools/api_probe.py): 30 of 30 hold
+ffmpeg
+  [ok] ffmpeg: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ffmpeg.EXE
+  [ok] ffprobe: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ffprobe.EXE
+  [ok] encoder libx264
+  [ok] encoder libvpx-vp9
+Structures
+  [ok] assets/pdb/1BNA.cif: checksum ok
+  [ok] assets/pdb/9GO1.cif: checksum ok
+  [ok] assets/pdb/9GO2.cif: checksum ok
+Optional
+  [ok] gh (GitHub CLI)
+  [--] Blender MCP: open Blender with the MCP add-on running, then `claude mcp get blender` (docs/setup.md)
+
+all required checks passed

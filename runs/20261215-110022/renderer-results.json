@@ -1,0 +1,75 @@
+{
+  "devices": [
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "CUDA",
+      "enabled": false
+    },
+    {
+      "name": "13th Gen Intel Core i5-13600K",
+      "type": "CPU",
+      "enabled": false
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "OPTIX",
+      "enabled": true
+    }
+  ],
+  "results": {
+    "BLENDER_WORKBENCH": {
+      "times_s": [
+        0.5030472999933409,
+        0.01877809999859892,
+        0.017787700009648688,
+        0.018296599999302998,
+        0.017658199998550117,
+        0.017961399993509986
+      ],
+      "first_frame_s": 0.5030472999933409,
+      "median_warm_s": 0.017961399993509986,
+      "resolution": [
+        640,
+        360
+      ],
+      "frames": 6,
+      "cycles_samples": null
+    },
+    "CYCLES": {
+      "times_s": [
+        0.7231604999979027,
+        0.6826627999980701,
+        0.651371800006018,
+        0.6561382999934722,
+        0.6576301000022795,
+        0.6900347000046168
+      ],
+      "first_frame_s": 0.7231604999979027,
+      "median_warm_s": 0.6576301000022795,
+      "resolution": [
+        640,
+        360
+      ],
+      "frames": 6,
+      "cycles_samples": 16
+    },
+    "BLENDER_EEVEE": {
+      "times_s": [
+        0.23113319999538362,
+        0.10689390001061838,
+        0.09962580000865273,
+        0.09727830000338145,
+        0.0978739999991376,
+        0.0991615999955684
+      ],
+      "first_frame_s": 0.23113319999538362,
+      "median_warm_s": 0.0991615999955684,
+      "resolution": [
+        640,
+        360
+      ],
+      "frames": 6,
+      "cycles_samples": null
+    }
+  }
+}

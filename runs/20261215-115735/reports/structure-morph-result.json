@@ -1,0 +1,15 @@
+{
+  "1ubq_pdb_cif": [
+    660,
+    134,
+    [
+      "A"
+    ]
+  ],
+  "matched_CA": 214,
+  "core_aligned_rmsd_A": 1.9750535576527217,
+  "max_adjacent_CA_step_A": 1.031978340604013,
+  "nonbonded_CA_under_2A_any_frame": 0,
+  "limits": "CA-only linear interpolation; not observed pathway; no all-atom bond/linker validation; structures have different ligands",
+  "output": "D:\\projects\\molecular-animation\\pass1\\assets\\adk_ca_morph_24.pdb"
+}

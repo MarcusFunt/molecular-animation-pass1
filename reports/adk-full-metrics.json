@@ -1,0 +1,53 @@
+{
+  "matched_heavy_atoms": 1651,
+  "core_ca": 146,
+  "core_endpoint_rmsd_A": 1.9750535576527217,
+  "frames": 24,
+  "domains": {
+    "NMP": {
+      "ca_count": 30,
+      "centroid_displacement_A": 9.785947340703189
+    },
+    "LID": {
+      "ca_count": 38,
+      "centroid_displacement_A": 14.380299073716499
+    },
+    "core": {
+      "ca_count": 146,
+      "centroid_displacement_A": 1.6404552799397105e-06
+    }
+  },
+  "max_adjacent_CA_displacement_A": 1.031978340604013,
+  "max_linker_CA_endpoint_displacement_A": 10.041564962358756,
+  "peptide_bonds_checked": 213,
+  "max_intermediate_peptide_bond_A": 1.3615938837138901,
+  "intermediate_peptide_bonds_over_2A": 0,
+  "heavy_atom_pairs_under_2A_by_frame": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "clash_definition": "Heavy atoms in residues separated by more than one, distance <2 A. Not a complete steric validation.",
+  "limitations": "Linear interpolation between experimental endpoints is illustrative. No relaxation, solvent, side-chain optimization or physical pathway validation."
+}

@@ -1,0 +1,31 @@
+{
+  "source_psf": "D:/projects/molecular-animation/pass1/environments/science/Lib/site-packages/MDAnalysisTests/data/adk.psf",
+  "source_dcd": "D:/projects/molecular-animation/pass1/environments/science/Lib/site-packages/MDAnalysisTests/data/adk_dims.dcd",
+  "source_frames": [
+    0,
+    4,
+    8,
+    13,
+    17,
+    21,
+    25,
+    30,
+    34,
+    38,
+    42,
+    46,
+    51,
+    55,
+    59,
+    63,
+    67,
+    72,
+    76,
+    80,
+    84,
+    89,
+    93,
+    97
+  ],
+  "output_frames": 24
+}

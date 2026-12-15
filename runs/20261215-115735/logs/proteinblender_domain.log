@@ -1,0 +1,66 @@
+bl_ext.pass1local.proteinblender - INFO - All core packages importable, skipping installation
+bl_ext.pass1local.proteinblender - INFO - Dependencies met. Loading addon.
+bl_ext.pass1local.proteinblender.linkers.linker_handlers - INFO - Linker handlers unregistered
+bl_ext.pass1local.proteinblender.linkers.linker_handlers - INFO - Linker handlers registered
+bl_ext.pass1local.proteinblender.utils.molecularnodes.entities.molecule.molecule - WARNING - Unable to add attribute 'pdb_model_num' to 'AdK': 'AtomArray' object has no attribute 'pdb_model_num'
+bl_ext.pass1local.proteinblender.utils.molecularnodes.entities.molecule.molecule - WARNING - Unable to add attribute 'pdb_model_num' to 'AdK Water': 'AtomArray' object has no attribute 'pdb_model_num'
+Unregistered frame change handlers
+Unregistered frame change handlers
+Registered frame change handlers (color update)
+Note: Brownian motion is now handled by F-Curve Noise modifiers
+Setting protein pivot to center of mass...
+Set protein pivot to center of mass and moved to world origin
+Updating domain color for domain: AdK_A_1_214_Chain_A in molecule: AdK
+Created unique Color Common node tree for domain A_1_214
+Updating domain color for domain: AdK_B_1_214_Chain_B in molecule: AdK
+Created unique Color Common node tree for domain B_1_214
+Info: Successfully imported AdK
+IMPORT {'FINISHED'}
+CHAINS [('AdK_chain_0', 'Chain A', '0'), ('AdK_chain_1', 'Chain B', '1')]
+No preview object stored in scene
+No preview object stored in scene
+Existing domains before split:
+  Domain AdK_A_1_214_Chain_A: chain=A, range=1-214, name=Chain A
+  Domain AdK_B_1_214_Chain_B: chain=B, range=1-214, name=Chain B
+Auto-generated domains: [(1, 29), (30, 59), (60, 214)]
+Looking for domains to remove for chain 0, split range 30-59
+Checking domain AdK_A_1_214_Chain_A: chain_id=A, range=1-214
+Captured style 'spheres' from parent domain property
+Will remove domain that contains split range: Chain A (1-214)
+Checking domain AdK_B_1_214_Chain_B: chain_id=B, range=1-214
+Removing 1 domains
+Removed Blender object Chain A_A_1_214 for domain AdK_A_1_214_Chain_A
+Removed domain AdK_A_1_214_Chain_A from molecule
+Looking for chain with outliner ID: AdK_chain_0
+Updating domain color for domain: AdK_A_1_29_Residues_1-29 in molecule: AdK
+Created unique Color Common node tree for domain A_1_29
+Applied inherited style 'spheres' to Residues 1-29
+Created Residues 1-29
+Updating domain color for domain: AdK_A_30_59_Residues_30-59 in molecule: AdK
+Created unique Color Common node tree for domain A_30_59
+Applied inherited style 'spheres' to Residues 30-59
+Created Residues 30-59
+Updating domain color for domain: AdK_A_60_214_Residues_60-214 in molecule: AdK
+Created unique Color Common node tree for domain A_60_214
+Applied inherited style 'spheres' to Residues 60-214
+Created Residues 60-214
+Setting intelligent pivots for 3 split domains
+Set split pivot for domain Residues 1-29 (position 1/3)
+Set split pivot for domain Residues 30-59 (position 2/3)
+Set split pivot for domain Residues 60-214 (position 3/3)
+Domains after split:
+  Domain AdK_A_1_29_Residues_1-29: range=1-29, name=Residues 1-29
+  Domain AdK_A_30_59_Residues_30-59: range=30-59, name=Residues 30-59
+  Domain AdK_A_60_214_Residues_60-214: range=60-214, name=Residues 60-214
+SPLIT {'FINISHED'}
+DOMAINS [('AdK_A_1_29_Residues_1-29', 'Chain A: 1-29'), ('AdK_A_30_59_Residues_30-59', 'Chain A: 30-59'), ('AdK_A_60_214_Residues_60-214', 'Chain A: 60-214')]
+Info: Created puppet: AdK_domain with 1 items
+PUPPET {'FINISHED'}
+Info: Created puppet: AdK_domain_two with 1 items
+Info: Saved as "proteinblender_domain.blend"
+PASS puppet AdK_domain_Controller 24-frame scripted domain rotation
+bl_ext.pass1local.proteinblender.linkers.linker_handlers - INFO - Linker handlers unregistered
+Unregistered frame change handlers
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

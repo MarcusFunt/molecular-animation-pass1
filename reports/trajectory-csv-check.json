@@ -1,0 +1,7 @@
+{
+  "frames": 98,
+  "ca_count": 214,
+  "maximum_rmsd_difference_A": 4.228306725073683e-05,
+  "alignment": "protein CA atoms, least-squares fit to frame 0",
+  "source": "MDAnalysisTests PSF/DCD, DIMS"
+}

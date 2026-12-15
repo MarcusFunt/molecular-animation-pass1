@@ -1,0 +1,5 @@
+00:00.984  blend            | Read blend: "D:\projects\molecular-animation\pass1\tests\workbench_rotation.blend"
+PASS rotation {'scene': 'workbench_rotation.blend', 'frame1': [0.0, 0.0, 0.0], 'frame24': [0.0, 0.0, 6.02138614654541], 'rotation_delta_rad': 0.2588188350200653}
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

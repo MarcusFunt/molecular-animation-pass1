@@ -1,0 +1,3 @@
+channelrhodopsin: nothing a render would hide (no deprecations, node or lint warnings)
+channelrhodopsin         build    38 s   still f70     3 s   renders/_smoke/channelrhodopsin.png
+smoke test passed

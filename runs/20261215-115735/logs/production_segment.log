@@ -1,0 +1,97 @@
+00:05.890  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.828  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0001.exr'
+00:15.781  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0002.exr'
+00:20.656  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0003.exr'
+00:25.750  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0004.exr'
+00:30.703  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0005.exr'
+00:35.812  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0006.exr'
+00:40.765  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0007.exr'
+00:45.890  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0008.exr'
+00:50.843  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0009.exr'
+00:55.906  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0010.exr'
+01:00.922  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0011.exr'
+01:06.015  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0012.exr'
+01:11.000  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0013.exr'
+01:15.984  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0014.exr'
+01:21.000  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0015.exr'
+01:26.187  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0016.exr'
+01:31.203  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0017.exr'
+01:36.250  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0018.exr'
+01:41.172  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0019.exr'
+01:46.234  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0020.exr'
+01:51.187  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0021.exr'
+01:56.265  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0022.exr'
+02:01.234  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0023.exr'
+02:06.250  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\molecular_production_segment\CYCLES\frame_0024.exr'
+{
+  "scene": "1UBQ cartoon, camera orbit",
+  "build_s": 4.990317100000084,
+  "fps": 24,
+  "cycles_samples": 128,
+  "eevee_samples": 32,
+  "cycles_adaptive": true,
+  "cycles_denoising": true,
+  "view_transform": "AgX",
+  "production_format": "RGB half-float EXR",
+  "devices": [
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "CUDA",
+      "enabled": false
+    },
+    {
+      "name": "13th Gen Intel Core i5-13600K",
+      "type": "CPU",
+      "enabled": false
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "OPTIX",
+      "enabled": true
+    }
+  ],
+  "peak_gpu_used_mib_observed": 2123,
+  "gpu_sampling": "system-wide nvidia-smi every 0.5s",
+  "peak_blender_working_set_mib": 2964,
+  "engines": {
+    "CYCLES": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frames": 24,
+      "times_s": [
+        4.8839216999999735,
+        4.953937300000234,
+        4.868342399999619,
+        5.101336799999899,
+        4.949464499999976,
+        5.111363200000142,
+        4.957596600000215,
+        5.124650600000223,
+        4.9415100000001075,
+        5.067763200000172,
+        5.017614800000047,
+        5.097431299999698,
+        4.973612600000251,
+        4.98277250000001,
+        5.01852719999988,
+        5.183859099999609,
+        5.020132099999955,
+        5.049181800000042,
+        4.925585099999807,
+        5.064871199999743,
+        4.944036800000049,
+        5.073879900000065,
+        4.982553399999688,
+        5.014799999999923
+      ],
+      "first_frame_s": 4.8839216999999735,
+      "warm_median_s": 5.017614800000047,
+      "total_render_s": 120.30874409999933
+    }
+  }
+}
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

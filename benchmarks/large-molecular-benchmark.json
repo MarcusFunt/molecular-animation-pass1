@@ -1,0 +1,78 @@
+{
+  "scene": "8H9T biological assembly 1, cartoon camera orbit",
+  "build_s": 6.678453200000149,
+  "fps": 24,
+  "cycles_samples": 128,
+  "eevee_samples": 32,
+  "cycles_adaptive": true,
+  "cycles_denoising": true,
+  "view_transform": "AgX",
+  "production_format": "RGB half-float EXR",
+  "devices": [
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "CUDA",
+      "enabled": false
+    },
+    {
+      "name": "13th Gen Intel Core i5-13600K",
+      "type": "CPU",
+      "enabled": false
+    },
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "type": "OPTIX",
+      "enabled": true
+    }
+  ],
+  "peak_gpu_used_mib_observed": 2203,
+  "gpu_sampling": "system-wide nvidia-smi every 0.5s",
+  "peak_blender_working_set_mib": 3487,
+  "engines": {
+    "BLENDER_WORKBENCH": {
+      "resolution": [
+        640,
+        360
+      ],
+      "frames": 3,
+      "times_s": [
+        0.6974030000001221,
+        0.07705359999999928,
+        0.06974200000013298
+      ],
+      "first_frame_s": 0.6974030000001221,
+      "warm_median_s": 0.07339780000006613,
+      "total_render_s": 0.8441986000002544
+    },
+    "BLENDER_EEVEE": {
+      "resolution": [
+        960,
+        540
+      ],
+      "frames": 3,
+      "times_s": [
+        0.3012715999998363,
+        0.24350749999985055,
+        0.21815790000027846
+      ],
+      "first_frame_s": 0.3012715999998363,
+      "warm_median_s": 0.2308327000000645,
+      "total_render_s": 0.7629369999999653
+    },
+    "CYCLES": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frames": 3,
+      "times_s": [
+        5.490107199999784,
+        5.4721120999997765,
+        5.663904199999706
+      ],
+      "first_frame_s": 5.490107199999784,
+      "warm_median_s": 5.568008149999741,
+      "total_render_s": 16.626123499999267
+    }
+  }
+}

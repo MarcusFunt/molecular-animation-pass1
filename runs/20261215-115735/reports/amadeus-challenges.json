@@ -1,0 +1,11 @@
+{
+  "domain_heavy_atoms": 212,
+  "domain_ca": 30,
+  "inferred_bonds": 211,
+  "morph_max_bond_deviation_A": 0.11364274447309675,
+  "hinge_pivot_error_A": 3.552713678800501e-15,
+  "cycle_boundary_error_A": 3.552713678800501e-15,
+  "f03_frames": 24,
+  "f03_ca": 214,
+  "limits": "F02 isolated domain; illustrative hinge/cycle. No linkers or motor contact validated. F03 DIMS samples."
+}

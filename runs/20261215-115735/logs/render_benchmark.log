@@ -1,0 +1,23 @@
+00:00.422  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:01.062  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_WORKBENCH\0001.png'
+00:01.078  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_WORKBENCH\0002.png'
+00:01.094  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_WORKBENCH\0003.png'
+00:01.109  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_WORKBENCH\0004.png'
+00:01.125  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_WORKBENCH\0005.png'
+00:01.156  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_WORKBENCH\0006.png'
+00:01.890  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\CYCLES\0001.png'
+00:02.594  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\CYCLES\0002.png'
+00:03.281  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\CYCLES\0003.png'
+00:03.953  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\CYCLES\0004.png'
+00:04.672  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\CYCLES\0005.png'
+00:05.328  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\CYCLES\0006.png'
+00:05.500  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_EEVEE\0001.png'
+00:05.609  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_EEVEE\0002.png'
+00:05.703  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_EEVEE\0003.png'
+00:05.797  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_EEVEE\0004.png'
+00:05.906  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_EEVEE\0005.png'
+00:06.000  render           | Saved: 'D:\projects\molecular-animation\pass1\renders\benchmarks\BLENDER_EEVEE\0006.png'
+{"devices": [{"name": "NVIDIA GeForce RTX 3060", "type": "CUDA", "enabled": false}, {"name": "13th Gen Intel Core i5-13600K", "type": "CPU", "enabled": false}, {"name": "NVIDIA GeForce RTX 3060", "type": "OPTIX", "enabled": true}], "results": {"BLENDER_WORKBENCH": {"times_s": [0.5779612000042107, 0.020024999990710057, 0.017941400001291186, 0.018348600002354942, 0.01965040000504814, 0.017725599987898022], "first_frame_s": 0.5779612000042107, "median_warm_s": 0.018348600002354942, "resolution": [640, 360], "frames": 6, "cycles_samples": null}, "CYCLES": {"times_s": [0.7427750000060769, 0.7007503000058932, 0.6927302999974927, 0.6658733000076609, 0.72243380000873, 0.6486208999995142], "first_frame_s": 0.7427750000060769, "median_warm_s": 0.6927302999974927, "resolution": [640, 360], "frames": 6, "cycles_samples": 16}, "BLENDER_EEVEE": {"times_s": [0.18202149998978712, 0.10110549999808427, 0.0980833000066923, 0.09631259999878239, 0.09731060000194702, 0.09775639999134], "first_frame_s": 0.18202149998978712, "median_warm_s": 0.09775639999134, "resolution": [640, 360], "frames": 6, "cycles_samples": null}}}
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

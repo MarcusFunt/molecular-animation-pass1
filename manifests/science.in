@@ -1,0 +1,11 @@
+numpy
+scipy
+biopython
+MDAnalysis
+MDAnalysisTests
+mdtraj
+pydantic
+pyyaml
+pytest
+pillow
+psutil

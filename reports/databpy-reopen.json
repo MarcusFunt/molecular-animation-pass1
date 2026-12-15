@@ -1,0 +1,10 @@
+{
+  "position_max_error": 0.0,
+  "attribute_ids": [
+    1,
+    2,
+    3
+  ],
+  "tolerance": 1e-06,
+  "reopened": true
+}

@@ -1,0 +1,11 @@
+{
+  "matched_heavy_atoms": 1656,
+  "peptide_bonds_checked": 213,
+  "alignment_rmsd_A": 1.9750535576527217,
+  "start_max_bond_A": 1.3605854874362333,
+  "end_max_bond_A": 1.3632876275393064,
+  "intermediate_max_bond_A": 1.3615938837138901,
+  "intermediate_bonds_gt_2A": 0,
+  "intermediate_bonds_gt_20pct_start": 0,
+  "limitations": "linear interpolation; peptide backbone C-N bonds only; other covalent bonds, side chains, clashes and excluded atoms not validated"
+}

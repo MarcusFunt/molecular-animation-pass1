@@ -1,0 +1,129 @@
+{
+  "method": "domain SLERP targets with numerical bond/angle and short-distance restraints; illustrative optimization, no solvent or dynamics",
+  "heavy_atoms": 1651,
+  "frames": 24,
+  "per_frame": [
+    {
+      "t": 0.0,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.043478260869565216,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.08695652173913043,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.13043478260869565,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.17391304347826086,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.21739130434782608,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.2608695652173913,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.30434782608695654,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.34782608695652173,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.3913043478260869,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.43478260869565216,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.4782608695652174,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.5217391304347826,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.5652173913043478,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.6086956521739131,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.6521739130434783,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.6956521739130435,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.7391304347826086,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.7826086956521738,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.8260869565217391,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.8695652173913043,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.9130434782608695,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 0.9565217391304348,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    },
+    {
+      "t": 1.0,
+      "flagged_bonds": 0,
+      "clashes_under_2A": 0
+    }
+  ],
+  "max_adjacent_CA_A": 3.0771275507550624,
+  "limitations": "No physical pathway or kinetic validation; inspect residual flags and endpoints."
+}

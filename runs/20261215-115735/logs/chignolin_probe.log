@@ -1,0 +1,11 @@
+reference chains [('A', [('TYR', 1), ('TYR', 2), ('ASP', 3), ('PRO', 4), ('GLU', 5), ('THR', 6), ('GLY', 7), ('THR', 8), ('TRP', 9), ('TYR', 10)])]
+trajectory 1 sequence YYDPETGTWY frames 10001
+range 1 0.46814933820936416 8.398868597192667
+trajectory 2 sequence YYDPETGTWY frames 10001
+range 2 0.5946351846379925 8.351526147439627
+trajectory 3 sequence YYDPETGTWY frames 10001
+range 3 1.3946390797101471 8.391322263412148
+trajectory 4 sequence YYDPETGTWY frames 10001
+range 4 0.5061446213435998 8.405078049753262
+trajectory 5 sequence YYDPETGTWY frames 10001
+range 5 1.3112034040910436 8.429363678718138

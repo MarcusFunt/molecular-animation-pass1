@@ -1,0 +1,8 @@
+{
+  "codec": "ffv1",
+  "frames": 24,
+  "fps": "24/1",
+  "audio_streams": 0,
+  "rgb_frame_hashes_equal": true,
+  "output": "D:\\projects\\molecular-animation\\pass1\\renders\\workbench_lossless.mkv"
+}

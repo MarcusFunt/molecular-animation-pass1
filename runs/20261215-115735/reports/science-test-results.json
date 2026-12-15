@@ -1,0 +1,19 @@
+{
+  "MDAnalysis_and_MDTraj_trajectory": {
+    "status": "passed",
+    "details": {
+      "frames": 98,
+      "ca_end_to_end_angstrom_first": 10.938133239746094,
+      "last": 9.602989196777344,
+      "rmsd_nm_last": 0.6929075717926025,
+      "psf": "D:/projects/molecular-animation/pass1/environments/science/Lib/site-packages/MDAnalysisTests/data/adk.psf",
+      "trajectory": "D:/projects/molecular-animation/pass1/environments/science/Lib/site-packages/MDAnalysisTests/data/adk_dims.dcd"
+    }
+  },
+  "numpy_scipy_alignment": {
+    "status": "passed",
+    "details": {
+      "max_error": 3.3306690738754696e-16
+    }
+  }
+}

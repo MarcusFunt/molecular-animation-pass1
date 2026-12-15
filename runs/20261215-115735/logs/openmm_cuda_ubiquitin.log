@@ -1,0 +1,1 @@
+{"platform": "CUDA", "steps": 100, "timestep_ps": 0.002, "energy_kJ_mol": -12140.35075378418, "frames": 10, "forcefield": "amber14-all.xml + implicit/gbn2.xml", "meaning": "short test; not folding"}

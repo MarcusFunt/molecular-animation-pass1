@@ -1,0 +1,1719 @@
+{
+  "python_distributions": {
+    "cellpack": {
+      "aicsimageio": {
+        "version": "4.14.0",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "aiohappyeyeballs": {
+        "version": "2.7.1",
+        "expression": null,
+        "license": "PSF-2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ]
+      },
+      "aiohttp": {
+        "version": "3.14.5",
+        "expression": "Apache-2.0 AND MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "aiosignal": {
+        "version": "1.4.0",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "annotated-types": {
+        "version": "0.8.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "anyio": {
+        "version": "4.16.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "asciitree": {
+        "version": "1.0.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "attrs": {
+        "version": "26.1.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "boto3": {
+        "version": "1.45.0",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "botocore": {
+        "version": "1.45.0",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "CacheControl": {
+        "version": "0.15.0",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "cellpack": {
+        "version": "1.0.8",
+        "expression": null,
+        "license": "MIT license",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "certifi": {
+        "version": "2026.11.20",
+        "expression": null,
+        "license": "MPL-2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ]
+      },
+      "cffi": {
+        "version": "2.1.1",
+        "expression": "MIT-0",
+        "license": "",
+        "classifiers": []
+      },
+      "charset-normalizer": {
+        "version": "3.5.3",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": []
+      },
+      "click": {
+        "version": "8.5.1",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "cloudpickle": {
+        "version": "3.1.3",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "colorama": {
+        "version": "0.4.6",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "contourpy": {
+        "version": "1.3.3",
+        "expression": null,
+        "license": "BSD 3-Clause License\n\n Copyright (c) 2021-2025, ContourPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following co",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "cryptography": {
+        "version": "51.0.1",
+        "expression": "Apache-2.0 OR BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "cycler": {
+        "version": "0.12.1",
+        "expression": null,
+        "license": "Copyright (c) 2015, matplotlib project\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributio",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "Cython": {
+        "version": "0.29.37",
+        "expression": null,
+        "license": "Apache",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "dask": {
+        "version": "2026.11.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "deepdiff": {
+        "version": "9.3.0",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "Deprecated": {
+        "version": "1.3.1",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "elementpath": {
+        "version": "5.1.4",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "fasteners": {
+        "version": "0.20",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "fire": {
+        "version": "0.7.1",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "firebase_admin": {
+        "version": "7.8.0",
+        "expression": null,
+        "license": "Apache License 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "flexcache": {
+        "version": "0.3",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "flexparser": {
+        "version": "0.4",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "fonttools": {
+        "version": "4.69.1",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": []
+      },
+      "frozenlist": {
+        "version": "1.8.0",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "fsspec": {
+        "version": "2023.6.0",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "googleapis-common-protos": {
+        "version": "1.76.0",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "google-api-core": {
+        "version": "2.46.1",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "google-auth": {
+        "version": "2.63.6",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "google-cloud-core": {
+        "version": "2.9.1",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "google-cloud-firestore": {
+        "version": "2.34.3",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "google-cloud-storage": {
+        "version": "3.18.1",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "google-crc32c": {
+        "version": "1.9.1",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "google-resumable-media": {
+        "version": "2.11.0",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "grpcio": {
+        "version": "1.86.1",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "grpcio-status": {
+        "version": "1.86.1",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "h11": {
+        "version": "0.16.0",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "h2": {
+        "version": "4.4.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "hpack": {
+        "version": "4.2.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "httpcore": {
+        "version": "1.0.9",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "httpx": {
+        "version": "0.28.1",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "hyperframe": {
+        "version": "6.1.0",
+        "expression": null,
+        "license": "The MIT License (MIT)\n\nCopyright (c) 2014 Cory Benfield\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the S",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "idna": {
+        "version": "3.22",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "imagecodecs": {
+        "version": "2026.1.14",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": []
+      },
+      "ImageIO": {
+        "version": "2.38.2",
+        "expression": "BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "importlib_metadata": {
+        "version": "10.2.0",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "jmespath": {
+        "version": "1.1.0",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "joblib": {
+        "version": "1.6.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "kiwisolver": {
+        "version": "1.5.1",
+        "expression": null,
+        "license": "=========================\n The Kiwi licensing terms\n=========================\nKiwi is licensed under the terms of the Modified BSD License (also known as\nNew or Revised BSD), as follows:\n\nCopyright (c) 2013-2026, Nucleic",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "lazy-importer": {
+        "version": "0.1.0",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "lazy-loader": {
+        "version": "0.6",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "locket": {
+        "version": "1.0.0",
+        "expression": null,
+        "license": "BSD-2-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "lxml": {
+        "version": "4.9.4",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "MarkupSafe": {
+        "version": "3.0.4",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "matplotlib": {
+        "version": "3.11.2",
+        "expression": null,
+        "license": "License agreement for matplotlib versions 1.3.0 and later\n =========================================================\n\n 1. This LICENSE AGREEMENT is between the Matplotlib Development Team\n (\"MDT\"), and the Individual or ",
+        "classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ]
+      },
+      "mdutils": {
+        "version": "1.9.0",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "moto": {
+        "version": "5.2.7",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "msgpack": {
+        "version": "1.2.4",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "multidict": {
+        "version": "7.2.1",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "narwhals": {
+        "version": "2.31.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "networkx": {
+        "version": "3.6.1",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "numcodecs": {
+        "version": "0.15.2",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "numpy": {
+        "version": "1.26.4",
+        "expression": null,
+        "license": "Copyright (c) 2005-2023, NumPy Developers.\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    * Redis",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "ome-types": {
+        "version": "0.7.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "ome-zarr": {
+        "version": "0.11.1",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "opentelemetry-api": {
+        "version": "1.46.1",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "orderly-set": {
+        "version": "5.5.0",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "packaging": {
+        "version": "26.4",
+        "expression": "Apache-2.0 OR BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "pandas": {
+        "version": "3.0.6",
+        "expression": null,
+        "license": "BSD 3-Clause License\n\n Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team\n All rights reserved.\n\n Copyright (c) 2011-2026, Open source contributors.\n\n Redistribution an",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "partd": {
+        "version": "1.4.2",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": []
+      },
+      "pillow": {
+        "version": "13.0.0",
+        "expression": "MIT-CMU",
+        "license": "",
+        "classifiers": []
+      },
+      "Pint": {
+        "version": "0.25.3",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "platformdirs": {
+        "version": "4.15.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "plotly": {
+        "version": "7.2.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "Pmw": {
+        "version": "2.0.1",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: BSD"
+        ]
+      },
+      "propcache": {
+        "version": "0.5.4",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "protobuf": {
+        "version": "7.37.0",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": []
+      },
+      "proto-plus": {
+        "version": "1.29.0",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "pyasn1": {
+        "version": "0.6.5",
+        "expression": null,
+        "license": "BSD-2-Clause",
+        "classifiers": []
+      },
+      "pyasn1_modules": {
+        "version": "0.4.2",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "pycollada": {
+        "version": "0.7.2",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": []
+      },
+      "pycparser": {
+        "version": "3.12",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "pydantic": {
+        "version": "2.14.4",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pydantic_core": {
+        "version": "2.50.5",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pydantic-extra-types": {
+        "version": "2.11.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "pyembree": {
+        "version": "0.1.12",
+        "expression": null,
+        "license": "BSD 2-Clause \"Simplified\"",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License",
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "PyJWT": {
+        "version": "2.15.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pymunk": {
+        "version": "7.4.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pyparsing": {
+        "version": "3.3.3",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "python-dateutil": {
+        "version": "4.0.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "python-dotenv": {
+        "version": "1.2.4",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": []
+      },
+      "PyYAML": {
+        "version": "6.0.5",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "requests": {
+        "version": "2.34.2",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "resource-backed-dask-array": {
+        "version": "0.1.0",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "responses": {
+        "version": "0.26.3",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "rtree": {
+        "version": "1.4.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "s3fs": {
+        "version": "0.4.2",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "s3transfer": {
+        "version": "0.19.4",
+        "expression": null,
+        "license": "Apache License 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "scikit-image": {
+        "version": "0.26.0",
+        "expression": null,
+        "license": "Files: *\n Copyright: 2009-2022 the scikit-image team\n License: BSD-3-Clause\n\n Files: doc/source/themes/scikit-image/layout.html\n Copyright: 2007-2010 the Sphinx team\n License: BSD-3-Clause\n\n Files: skimage/feature/_canny",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "scikit-learn": {
+        "version": "1.9.1",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "scipy": {
+        "version": "1.17.1",
+        "expression": null,
+        "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditio",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "seaborn": {
+        "version": "0.13.2",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "setuptools": {
+        "version": "60.10.0",
+        "expression": null,
+        "license": "UNKNOWN",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "simulariumio": {
+        "version": "1.13.0",
+        "expression": null,
+        "license": "Apache Software License 2.0",
+        "classifiers": []
+      },
+      "termcolor": {
+        "version": "3.4.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "threadpoolctl": {
+        "version": "3.8.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "tifffile": {
+        "version": "2023.2.28",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "toolz": {
+        "version": "1.2.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "tqdm": {
+        "version": "4.70.1",
+        "expression": null,
+        "license": "MPL-2.0 AND MIT",
+        "classifiers": []
+      },
+      "trimesh": {
+        "version": "3.23.5",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "typing_extensions": {
+        "version": "4.16.0",
+        "expression": "PSF-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "typing-inspection": {
+        "version": "0.4.5",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "tzdata": {
+        "version": "2026.6",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "urllib3": {
+        "version": "2.8.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "Werkzeug": {
+        "version": "3.1.9",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "wheel": {
+        "version": "0.37.1",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "wrapt": {
+        "version": "2.5.2",
+        "expression": "BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "xarray": {
+        "version": "2026.9.0",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "xmlschema": {
+        "version": "4.3.2",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "xmltodict": {
+        "version": "1.1.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "xsdata": {
+        "version": "26.12",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "yarl": {
+        "version": "1.25.1",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      },
+      "zarr": {
+        "version": "2.15.0",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "zipp": {
+        "version": "4.1.2",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      }
+    },
+    "molviewspec": {
+      "annotated-types": {
+        "version": "0.8.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "molviewspec": {
+        "version": "1.8.1",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "pydantic": {
+        "version": "2.14.4",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pydantic_core": {
+        "version": "2.50.5",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "typing_extensions": {
+        "version": "4.16.0",
+        "expression": "PSF-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "typing-inspection": {
+        "version": "0.4.5",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      }
+    },
+    "openmm": {
+      "numpy": {
+        "version": "2.4.6",
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license": "",
+        "classifiers": []
+      },
+      "OpenMM": {
+        "version": "8.6.1",
+        "expression": null,
+        "license": "Python Software Foundation License (BSD-like)",
+        "classifiers": []
+      }
+    },
+    "openmm-cuda": {
+      "numpy": {
+        "version": "2.4.6",
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license": "",
+        "classifiers": []
+      },
+      "nvidia-cuda-cupti-cu12": {
+        "version": "12.9.79",
+        "expression": null,
+        "license": "LicenseRef-NVIDIA-Proprietary",
+        "classifiers": [
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "nvidia-cuda-nvcc-cu12": {
+        "version": "12.9.86",
+        "expression": null,
+        "license": "LicenseRef-NVIDIA-Proprietary",
+        "classifiers": [
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "nvidia-cuda-nvrtc-cu12": {
+        "version": "12.9.86",
+        "expression": null,
+        "license": "LicenseRef-NVIDIA-Proprietary",
+        "classifiers": [
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "nvidia-cuda-runtime-cu12": {
+        "version": "12.9.79",
+        "expression": null,
+        "license": "LicenseRef-NVIDIA-Proprietary",
+        "classifiers": [
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "nvidia-cufft-cu12": {
+        "version": "11.4.1.4",
+        "expression": null,
+        "license": "LicenseRef-NVIDIA-Proprietary",
+        "classifiers": [
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "nvidia-nvjitlink-cu12": {
+        "version": "12.9.86",
+        "expression": null,
+        "license": "LicenseRef-NVIDIA-Proprietary",
+        "classifiers": [
+          "License :: Other/Proprietary License"
+        ]
+      },
+      "OpenMM": {
+        "version": "8.6.1",
+        "expression": null,
+        "license": "Python Software Foundation License (BSD-like)",
+        "classifiers": []
+      },
+      "OpenMM-CUDA-12": {
+        "version": "8.6.1",
+        "expression": null,
+        "license": "",
+        "classifiers": []
+      }
+    },
+    "prody": {
+      "biopython": {
+        "version": "1.88",
+        "expression": "LicenseRef-Biopython-License-Agreement",
+        "license": "",
+        "classifiers": []
+      },
+      "numpy": {
+        "version": "2.4.6",
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license": "",
+        "classifiers": []
+      },
+      "ProDy": {
+        "version": "2.6.1",
+        "expression": null,
+        "license": "MIT License",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "pyparsing": {
+        "version": "3.1.1",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "scipy": {
+        "version": "1.17.1",
+        "expression": null,
+        "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditio",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      }
+    },
+    "proteinmotion": {
+      "av": {
+        "version": "18.1.1",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "cffi": {
+        "version": "2.1.1",
+        "expression": "MIT-0",
+        "license": "",
+        "classifiers": []
+      },
+      "fonttools": {
+        "version": "4.69.1",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": []
+      },
+      "gemmi": {
+        "version": "0.7.5",
+        "expression": null,
+        "license": "MPL-2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+        ]
+      },
+      "ImageIO": {
+        "version": "2.38.2",
+        "expression": "BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "lazy-loader": {
+        "version": "0.6",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "mapbox_earcut": {
+        "version": "2.1.0",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: ISC License (ISCL)"
+        ]
+      },
+      "networkx": {
+        "version": "3.6.1",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "numpy": {
+        "version": "2.4.6",
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license": "",
+        "classifiers": []
+      },
+      "packaging": {
+        "version": "26.4",
+        "expression": "Apache-2.0 OR BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "pillow": {
+        "version": "13.0.0",
+        "expression": "MIT-CMU",
+        "license": "",
+        "classifiers": []
+      },
+      "proteinmotion": {
+        "version": "0.15.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pycparser": {
+        "version": "3.12",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "rendercanvas": {
+        "version": "3.1.2",
+        "expression": null,
+        "license": "",
+        "classifiers": []
+      },
+      "scikit-image": {
+        "version": "0.26.0",
+        "expression": null,
+        "license": "Files: *\n Copyright: 2009-2022 the scikit-image team\n License: BSD-3-Clause\n\n Files: doc/source/themes/scikit-image/layout.html\n Copyright: 2007-2010 the Sphinx team\n License: BSD-3-Clause\n\n Files: skimage/feature/_canny",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "scipy": {
+        "version": "1.17.1",
+        "expression": null,
+        "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditio",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "tifffile": {
+        "version": "2026.3.3",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": []
+      },
+      "uharfbuzz": {
+        "version": "0.57.0",
+        "expression": null,
+        "license": "Apache License 2.0",
+        "classifiers": []
+      },
+      "wgpu": {
+        "version": "0.32.0",
+        "expression": null,
+        "license": "BSD 2-Clause License\n\nCopyright (c) 2019-2023, Almar Klein, Korijn van Golen\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the followin",
+        "classifiers": []
+      }
+    },
+    "science": {
+      "annotated-types": {
+        "version": "0.8.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "biopython": {
+        "version": "1.88",
+        "expression": "LicenseRef-Biopython-License-Agreement",
+        "license": "",
+        "classifiers": []
+      },
+      "cloudpickle": {
+        "version": "3.1.3",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "colorama": {
+        "version": "0.4.6",
+        "expression": null,
+        "license": "",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "contourpy": {
+        "version": "1.3.3",
+        "expression": null,
+        "license": "BSD 3-Clause License\n\n Copyright (c) 2021-2025, ContourPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following co",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "cycler": {
+        "version": "0.12.1",
+        "expression": null,
+        "license": "Copyright (c) 2015, matplotlib project\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributio",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "filelock": {
+        "version": "4.6.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "fonttools": {
+        "version": "4.69.1",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": []
+      },
+      "GridDataFormats": {
+        "version": "1.2.0",
+        "expression": "LGPL-3.0-or-later",
+        "license": "",
+        "classifiers": []
+      },
+      "hypothesis": {
+        "version": "6.174.1",
+        "expression": "MPL-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "iniconfig": {
+        "version": "2.3.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "joblib": {
+        "version": "1.6.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "kiwisolver": {
+        "version": "1.5.1",
+        "expression": null,
+        "license": "=========================\n The Kiwi licensing terms\n=========================\nKiwi is licensed under the terms of the Modified BSD License (also known as\nNew or Revised BSD), as follows:\n\nCopyright (c) 2013-2026, Nucleic",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "matplotlib": {
+        "version": "3.11.2",
+        "expression": null,
+        "license": "License agreement for matplotlib versions 1.3.0 and later\n =========================================================\n\n 1. This LICENSE AGREEMENT is between the Matplotlib Development Team\n (\"MDT\"), and the Individual or ",
+        "classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ]
+      },
+      "MDAnalysis": {
+        "version": "2.11.0",
+        "expression": null,
+        "license": "==========================================================================\nLicensing of the MDAnalysis library\n==========================================================================\n\nThe MDAnalyis library is packaged",
+        "classifiers": [
+          "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)"
+        ]
+      },
+      "MDAnalysisTests": {
+        "version": "2.11.0",
+        "expression": null,
+        "license": "==========================================================================\nLicensing of the MDAnalysis library\n==========================================================================\n\nThe MDAnalyis library is packaged",
+        "classifiers": [
+          "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)"
+        ]
+      },
+      "mda-xdrlib": {
+        "version": "0.2.0",
+        "expression": null,
+        "license": "MDA-XDRLIB LICENSING\n====================\n\nThe MDA-XDRLIB package is a mostly vendored implementation of the\ncpython xdrlib module as released in cpython version 3.10.8.\n\nAs such the package is released under the same li",
+        "classifiers": [
+          "License :: OSI Approved :: Python Software Foundation License"
+        ]
+      },
+      "mdtraj": {
+        "version": "1.11.1.post2",
+        "expression": null,
+        "license": "LGPLv2.1+",
+        "classifiers": [
+          "License :: OSI Approved :: GNU Lesser General Public License v2 or later (LGPLv2+)"
+        ]
+      },
+      "mmtf-python": {
+        "version": "1.1.3",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "mrcfile": {
+        "version": "1.5.4",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "msgpack": {
+        "version": "1.2.4",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "numpy": {
+        "version": "2.4.6",
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license": "",
+        "classifiers": []
+      },
+      "packaging": {
+        "version": "26.4",
+        "expression": "Apache-2.0 OR BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "pillow": {
+        "version": "13.0.0",
+        "expression": "MIT-CMU",
+        "license": "",
+        "classifiers": []
+      },
+      "pluggy": {
+        "version": "1.7.0",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "psutil": {
+        "version": "7.2.2",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": []
+      },
+      "pydantic": {
+        "version": "2.14.4",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pydantic_core": {
+        "version": "2.50.5",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "Pygments": {
+        "version": "2.21.0",
+        "expression": "BSD-2-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "pyparsing": {
+        "version": "3.3.3",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "pytest": {
+        "version": "9.2.0",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "python-dateutil": {
+        "version": "4.0.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "PyYAML": {
+        "version": "6.0.5",
+        "expression": null,
+        "license": "MIT",
+        "classifiers": [
+          "License :: OSI Approved :: MIT License"
+        ]
+      },
+      "scipy": {
+        "version": "1.17.1",
+        "expression": null,
+        "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditio",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "sortedcontainers": {
+        "version": "2.4.0",
+        "expression": null,
+        "license": "Apache 2.0",
+        "classifiers": [
+          "License :: OSI Approved :: Apache Software License"
+        ]
+      },
+      "threadpoolctl": {
+        "version": "3.8.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "tqdm": {
+        "version": "4.70.1",
+        "expression": null,
+        "license": "MPL-2.0 AND MIT",
+        "classifiers": []
+      },
+      "typing_extensions": {
+        "version": "4.16.0",
+        "expression": "PSF-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "typing-inspection": {
+        "version": "0.4.5",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "tzdata": {
+        "version": "2026.6",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      }
+    },
+    "simularium": {
+      "flexcache": {
+        "version": "0.3",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "flexparser": {
+        "version": "0.4",
+        "expression": null,
+        "license": "BSD-3-Clause",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "numpy": {
+        "version": "2.4.6",
+        "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license": "",
+        "classifiers": []
+      },
+      "pandas": {
+        "version": "3.1.2",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "Pint": {
+        "version": "0.25.3",
+        "expression": null,
+        "license": "BSD",
+        "classifiers": [
+          "License :: OSI Approved :: BSD License"
+        ]
+      },
+      "platformdirs": {
+        "version": "4.15.1",
+        "expression": "MIT",
+        "license": "",
+        "classifiers": []
+      },
+      "python-dateutil": {
+        "version": "4.0.0",
+        "expression": "BSD-3-Clause",
+        "license": "",
+        "classifiers": []
+      },
+      "simulariumio": {
+        "version": "1.13.0",
+        "expression": null,
+        "license": "Apache Software License 2.0",
+        "classifiers": []
+      },
+      "typing_extensions": {
+        "version": "4.16.0",
+        "expression": "PSF-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "tzdata": {
+        "version": "2026.6",
+        "expression": null,
+        "license": "Apache-2.0",
+        "classifiers": []
+      }
+    },
+    "webcheck": {
+      "greenlet": {
+        "version": "3.5.6",
+        "expression": "MIT AND PSF-2.0",
+        "license": "",
+        "classifiers": []
+      },
+      "playwright": {
+        "version": "1.66.0",
+        "expression": "Apache-2.0",
+        "license": "",
+        "classifiers": []
+      }
+    }
+  },
+  "repository_license_files": {
+    "blender_gala": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\blender_gala\\LICENSE",
+        "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+        "first_lines": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware a"
+      }
+    ],
+    "cellpack": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\cellpack\\LICENSE",
+        "sha256": "7df41a2b3c8aa137e47224fddbc04219c0d500363217bf4198b4d58d63497d56",
+        "first_lines": "MIT License\n\nCopyright (c) 2021, Graham Johnson, Ludovic Autin, Megan Riel-Mehan, \n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of "
+      }
+    ],
+    "databpy": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\databpy\\LICENSE",
+        "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+        "first_lines": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware a"
+      }
+    ],
+    "mol-view-spec": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\mol-view-spec\\LICENSE",
+        "sha256": "e45cc15f7e2f6d830d1205eebd125723a20681fb4f09af9c0c4cd02197fdfe6f",
+        "first_lines": "The MIT License\n\n    Copyright (c) 2023 - now, Mol-view-spec contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Softw"
+      }
+    ],
+    "mol-view-stories": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\mol-view-stories\\LICENSE",
+        "sha256": "e0addaa7dd45d1f448d4cef28396356b78c4728288b1190f57bb0e05822bcba1",
+        "first_lines": "The MIT License\n\n    Copyright (c) 2025 - now, MolViewSpec contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Softwar"
+      }
+    ],
+    "MolecularNodes": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\MolecularNodes\\LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "first_lines": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware a"
+      },
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\MolecularNodes\\LICENSE.OLD",
+        "sha256": "ed20d9547e2e377c59fde2a869415fb4c21429fafbe3a2d5695635f1c0616472",
+        "first_lines": "This text is included pursuant to the obligations of an upstream licence and must be\nretained in any derivatives, but it is not the licence applicable to this code\n\nMIT License\n\nCopyright (c) 2022 Brady Johnston\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restrict"
+      }
+    ],
+    "Molecular_Animation": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\Molecular_Animation\\LICENSE",
+        "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+        "first_lines": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n     "
+      },
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\Molecular_Animation\\NOTICE",
+        "sha256": "12703a2b71a91089443a15e55daceba27c33e4cf793d8c413f307629ff8de04e",
+        "first_lines": "Molecular Animation\nCopyright 2026 AmadeusBio.ai\n\nThis product includes software developed at AmadeusBio.ai (https://github.com/AmadeusBio-ai).\nStructure files in assets/pdb/ and projects/website/pdb/ are from the RCSB Protein Data Bank (https://www.rcsb.org) and are in the public domain (CC0 1.0),\nexcept projects/website/pdb/AF-P04637-F1.cif, which is from the AlphaFold Protein Structure Database"
+      }
+    ],
+    "nodebpy": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\nodebpy\\LICENSE",
+        "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+        "first_lines": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware a"
+      }
+    ],
+    "proteinmotion": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\proteinmotion\\LICENSE",
+        "sha256": "492ea2a241efd49a02363609eca1cfb0bdca27dffdd4360915850ce9ea8c174f",
+        "first_lines": "MIT License\n\nCopyright (c) 2026 ProteinMotion contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to per"
+      }
+    ],
+    "simulariumio": [
+      {
+        "file": "D:\\projects\\molecular-animation\\pass1\\repositories\\simulariumio\\LICENSE",
+        "sha256": "82edd7e72548b2e3e9361952e485db1cc5a6bebcfd2fab068ed4fdd23e762234",
+        "first_lines": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n     "
+      }
+    ]
+  },
+  "utilities": {
+    "git": {
+      "path": "C:\\Program Files\\Git\\cmd\\git.EXE",
+      "version_output": "git version 2.44.0.windows.1\n"
+    },
+    "git-lfs": {
+      "path": "C:\\Program Files\\Git\\cmd\\git-lfs.EXE",
+      "version_output": "git-lfs/3.4.1 (GitHub; windows amd64; go 1.20.11; git 0898dcbc)\n"
+    },
+    "uv": {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\uv\\0.11.21\\uv.EXE",
+      "version_output": "uv 0.11.21 (5aa65dd7a 2026-06-11 x86_64-pc-windows-msvc)\n"
+    },
+    "node": {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\node.EXE",
+      "version_output": "v24.15.0\n"
+    },
+    "ffmpeg": {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+      "version_output": "ffmpeg version 8.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 15.2.0 (Rev11, Built by MSYS2 project)\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\nlibavutil      60. 26.100 / 60. 26.100\nlibavcodec     62. 28.100 / 62. 28.100\nlibavformat    62. 12.100 / 62. 12.100\nlibavdevice    62.  3.100 / 62.  3.100\nlibavfilter    11. 14.100 / 11. 14.100\nlibswscale      9.  5.100 /  9.  5.100\nlibswresample   6.  3.100 /  6.  3.100\n\nExiting with exit code 0\n"
+    },
+    "ffprobe": {
+      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+      "version_output": "ffprobe version 8.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 15.2.0 (Rev11, Built by MSYS2 project)\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\nlibavutil      60. 26.100 / 60. 26.100\nlibavcodec     62. 28.100 / 62. 28.100\nlibavformat    62. 12.100 / 62. 12.100\nlibavdevice    62.  3.100 / 62.  3.100\nlibavfilter    11. 14.100 / 11. 14.100\nlibswscale      9.  5.100 /  9.  5.100\nlibswresample   6.  3.100 /  6.  3.100\n"
+    }
+  },
+  "structure_files": {
+    "1UBQ.pdb": {
+      "bytes": 78570,
+      "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+      "source": "https://files.rcsb.org/download/1UBQ.pdb",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    },
+    "1UBQ.cif": {
+      "bytes": 103220,
+      "sha256": "056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6",
+      "source": "https://files.rcsb.org/download/1UBQ.cif",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    },
+    "4AKE.cif": {
+      "bytes": 381852,
+      "sha256": "fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9",
+      "source": "https://files.rcsb.org/download/4AKE.cif",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    },
+    "1AKE.cif": {
+      "bytes": 426810,
+      "sha256": "01f41b1b42318a1a5df7f650dbab881677aa0e8d825f7c42dd26ae16a94c0948",
+      "source": "https://files.rcsb.org/download/1AKE.cif",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    },
+    "4ZG4.cif": {
+      "bytes": 3321635,
+      "sha256": "97cc109c6f02bd014b381c0ae5ad810c90f4ae861b41d30c6a5190fadf0506d4",
+      "source": "https://files.rcsb.org/download/4ZG4.cif",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    },
+    "8H9T-assembly1.cif": {
+      "bytes": 4405573,
+      "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+      "source": "https://files.rcsb.org/download/8H9T-assembly1.cif",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    },
+    "1C3W.cif": {
+      "bytes": 281011,
+      "sha256": "460a1e18a378d4c48fa82d38fb56cec178ff3dfd271fcae73415e077a9162f44",
+      "source": "https://files.rcsb.org/download/1C3W.cif",
+      "terms": "RCSB/wwPDB data CC0; cite original authors"
+    }
+  },
+  "references": {
+    "RCSB": "https://www.rcsb.org/pages/policies",
+    "folding": "https://zenodo.org/records/6349893",
+    "ChimeraX": "https://github.com/RBVI/ChimeraX/blob/develop/License.md",
+    "BioScape": "https://github.com/sldyns/bioscape/blob/main/LICENSE"
+  },
+  "notes": [
+    "Metadata is a discovery aid. Missing or ambiguous fields require review of the distribution license.",
+    "ChimeraX installed with user approval for personal/academic noncommercial use; review terms before redistribution.",
+    "F03 MDAnalysisTests data is distributed with the matching package; review the package and upstream dataset attribution.",
+    "The Chignolin Zenodo deposit specifies CC BY 4.0; preserve attribution and identify transformations."
+  ]
+}

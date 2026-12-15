@@ -1,0 +1,35 @@
+{
+  "available_platforms": [
+    "Reference",
+    "CPU",
+    "OpenCL"
+  ],
+  "selected_platform": "CPU",
+  "steps": 100,
+  "potential_energy_kj_mol": 0.0910929642800291,
+  "initial_positions_nm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.2,
+      0.0,
+      0.0
+    ]
+  ],
+  "final_positions_nm": [
+    [
+      0.01825118661245034,
+      0.0,
+      0.0
+    ],
+    [
+      0.18174881338755633,
+      0.0,
+      0.0
+    ]
+  ],
+  "limitation": "synthetic harmonic bond, not force-field validation or molecular folding"
+}

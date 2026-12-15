@@ -1,0 +1,81 @@
+{
+  "F04": {
+    "file": "4ZG4.cif",
+    "sha256": "97cc109c6f02bd014b381c0ae5ad810c90f4ae861b41d30c6a5190fadf0506d4",
+    "all_atom_rows": 21924,
+    "ca_count": 712,
+    "chains": {
+      "A": "myosin-Vc",
+      "B": "myosin-Vc"
+    },
+    "selected_chains": [
+      "B"
+    ],
+    "assembly": "deposited asymmetric unit"
+  },
+  "F05": {
+    "file": "8H9T-assembly1.cif",
+    "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+    "all_atom_rows": 38255,
+    "ca_count": 4999,
+    "chains": {
+      "A": "ATP synthase F(0) complex subunit B1, mitochondrial",
+      "B": "ATP synthase-coupling factor 6, mitochondrial",
+      "C": "ATP synthase subunit d, mitochondrial",
+      "D": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "E": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "F": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "G": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "H": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "I": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "J": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "K": "ATP synthase F(0) complex subunit C1, mitochondrial",
+      "L": "ATP synthase subunit delta, mitochondrial",
+      "M": "ATP synthase subunit epsilon, mitochondrial",
+      "N": "ATP synthase subunit a",
+      "O": "ATP synthase subunit ATP5MJ, mitochondrial",
+      "P": "ATP synthase subunit f, mitochondrial",
+      "Q": "ATP synthase subunit g, mitochondrial",
+      "R": "ATP synthase subunit e, mitochondrial",
+      "S": "ATP synthase protein 8",
+      "T": "ATP synthase subunit alpha, mitochondrial",
+      "U": "ATP synthase subunit alpha, mitochondrial",
+      "V": "ATP synthase subunit alpha, mitochondrial",
+      "W": "ATP synthase subunit beta, mitochondrial",
+      "X": "ATP synthase subunit beta, mitochondrial",
+      "Y": "ATP synthase subunit gamma, mitochondrial",
+      "Z": "ATP synthase subunit O, mitochondrial",
+      "AA": "ATP synthase subunit beta, mitochondrial"
+    },
+    "selected_chains": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z",
+      "AA"
+    ],
+    "assembly": "RCSB biological assembly 1"
+  }
+}

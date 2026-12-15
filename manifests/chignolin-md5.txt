@@ -1,0 +1,8 @@
+
+
+Algorithm : MD5
+Hash      : 8DB494D229DF84635853811C2FB1D0BE
+Path      : D:\projects\molecular-animation\pass1\assets\Chignolin.zip
+
+
+

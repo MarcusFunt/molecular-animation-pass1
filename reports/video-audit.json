@@ -1,0 +1,262 @@
+{
+  "adk_deposited_md.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "adk_morph.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "adk_relaxed_motion.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 23,
+    "audio_streams": 0
+  },
+  "amadeus_channelrhodopsin.mp4": {
+    "codec": "h264",
+    "width": 480,
+    "height": 270,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "amadeus_cycle.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 96,
+    "duration_s": 4.0,
+    "unique_decoded_frames": 96,
+    "audio_streams": 0
+  },
+  "amadeus_f03.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "amadeus_hinge.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "amadeus_morph.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "benchmark_cycles.mp4": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "benchmark_eevee.mp4": {
+    "codec": "h264",
+    "width": 960,
+    "height": 540,
+    "fps": 24.0,
+    "frames": 48,
+    "duration_s": 2.0,
+    "unique_decoded_frames": 48,
+    "audio_streams": 0
+  },
+  "benchmark_workbench.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 48,
+    "duration_s": 2.0,
+    "unique_decoded_frames": 48,
+    "audio_streams": 0
+  },
+  "chignolin_folding.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "F04_illustrative.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "mechanical_cycle.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 96,
+    "duration_s": 4.0,
+    "unique_decoded_frames": 96,
+    "audio_streams": 0
+  },
+  "molstories_viewer.mp4": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 800,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "nodebpy_animation.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "openmm_trajectory.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 10,
+    "duration_s": 0.416667,
+    "unique_decoded_frames": 10,
+    "audio_streams": 0
+  },
+  "proteinblender_domain.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 23,
+    "audio_streams": 0
+  },
+  "proteinblender_morphset.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "proteinmotion.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "proteinmotion_cycle.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 96,
+    "duration_s": 4.0,
+    "unique_decoded_frames": 96,
+    "audio_streams": 0
+  },
+  "proteinmotion_f03.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "proteinmotion_hinge.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "proteinmotion_morph.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "simularium_viewer.mp4": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 800,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  },
+  "workbench.mp4": {
+    "codec": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "frames": 24,
+    "duration_s": 1.0,
+    "unique_decoded_frames": 24,
+    "audio_streams": 0
+  }
+}

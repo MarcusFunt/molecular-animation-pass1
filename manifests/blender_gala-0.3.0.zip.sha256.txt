@@ -1,0 +1,8 @@
+
+
+Algorithm : SHA256
+Hash      : C24BAB3232D675AE93C977CD827084F9ADEA7683BD96ECFA27F5B8FE95DFEC5F
+Path      : D:\projects\molecular-animation\pass1\software\blender_gala-0.3.0.zip
+
+
+
