@@ -1,7 +1,7 @@
 """Reopen saved Pass 1 scenes and verify persisted transforms and attributes."""
 import bpy,sys,json,importlib,importlib.metadata as md
 from pathlib import Path
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 args=sys.argv[sys.argv.index('--')+1:]
 mode=args[0]; out={}
 if mode=='inventory':

@@ -1,7 +1,7 @@
 import bpy
 from pathlib import Path
 from mathutils import Vector
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.molecularnodes')
 bpy.ops.wm.open_mainfile(filepath=str(p/'tests'/'nodebpy_databpy.blend'))
 default_cube=bpy.data.objects.get('Cube')

@@ -1644,19 +1644,19 @@
       "version_output": "git-lfs/3.4.1 (GitHub; windows amd64; go 1.20.11; git 0898dcbc)\n"
     },
     "uv": {
-      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\uv\\0.11.21\\uv.EXE",
+      "path": "<USER_HOME>\\AppData\\Local\\Programs\\uv\\0.11.21\\uv.EXE",
       "version_output": "uv 0.11.21 (5aa65dd7a 2026-06-11 x86_64-pc-windows-msvc)\n"
     },
     "node": {
-      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\node.EXE",
+      "path": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\node.EXE",
       "version_output": "v24.15.0\n"
     },
     "ffmpeg": {
-      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+      "path": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
       "version_output": "ffmpeg version 8.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 15.2.0 (Rev11, Built by MSYS2 project)\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\nlibavutil      60. 26.100 / 60. 26.100\nlibavcodec     62. 28.100 / 62. 28.100\nlibavformat    62. 12.100 / 62. 12.100\nlibavdevice    62.  3.100 / 62.  3.100\nlibavfilter    11. 14.100 / 11. 14.100\nlibswscale      9.  5.100 /  9.  5.100\nlibswresample   6.  3.100 /  6.  3.100\n\nExiting with exit code 0\n"
     },
     "ffprobe": {
-      "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+      "path": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
       "version_output": "ffprobe version 8.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 15.2.0 (Rev11, Built by MSYS2 project)\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\nlibavutil      60. 26.100 / 60. 26.100\nlibavcodec     62. 28.100 / 62. 28.100\nlibavformat    62. 12.100 / 62. 12.100\nlibavdevice    62.  3.100 / 62.  3.100\nlibavfilter    11. 14.100 / 11. 14.100\nlibswscale      9.  5.100 /  9.  5.100\nlibswresample   6.  3.100 /  6.  3.100\n"
     }
   },

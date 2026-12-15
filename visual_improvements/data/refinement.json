@@ -15,7 +15,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -29,7 +30,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -43,7 +45,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -57,7 +60,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -71,7 +75,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -85,7 +90,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -99,7 +105,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -113,7 +120,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -127,7 +135,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -141,7 +150,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -155,7 +165,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -169,7 +180,13 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "objective": 1.1466159786517278,
+        "iterations": 600
+      }
     },
     {
       "between_samples": [
@@ -183,7 +200,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -197,7 +215,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -211,7 +230,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -225,7 +245,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -239,7 +260,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -253,7 +275,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -267,7 +290,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -281,7 +305,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -295,7 +320,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -309,7 +335,8 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": null
     },
     {
       "between_samples": [
@@ -323,7 +350,13 @@
       "after": [
         0,
         0
-      ]
+      ],
+      "optimizer": {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "objective": 3.034529471513964,
+        "iterations": 600
+      }
     }
   ],
   "limitations": "Display interpolation. No validated pathway, solvent, forces or kinetics. Nonstandard bonds and hydrogens excluded."

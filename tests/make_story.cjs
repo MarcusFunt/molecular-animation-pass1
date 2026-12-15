@@ -1,5 +1,5 @@
 const fs=require('fs'),z=require('zlib'),crypto=require('crypto');
-const P='D:/projects/molecular-animation/pass1',B=P+'/repositories/mol-view-stories';
+const P=require('path').resolve(__dirname, '..'),B=P+'/repositories/mol-view-stories';
 const {encodeMsgPack}=require(B+'/node_modules/molstar/lib/commonjs/mol-io/common/msgpack/encode.js');
 const {decodeMsgPack}=require(B+'/node_modules/molstar/lib/commonjs/mol-io/common/msgpack/decode.js');
 const xyz=fs.readFileSync(P+'/assets/1UBQ.pdb','utf8').split(/\r?\n/).filter(s=>s.startsWith('ATOM')).map(s=>[+s.slice(30,38),+s.slice(38,46),+s.slice(46,54)]);

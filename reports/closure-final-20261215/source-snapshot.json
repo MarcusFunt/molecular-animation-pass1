@@ -1,0 +1,529 @@
+{
+  "code_commit": "45753473bf89dce70b7856bc340ccfe68b143ac8",
+  "scope": "Git-tracked Python and JavaScript/TypeScript source",
+  "extensions": [
+    ".cjs",
+    ".js",
+    ".mjs",
+    ".py",
+    ".ts",
+    ".tsx"
+  ],
+  "normalization": "CRLF converted to LF before SHA-256",
+  "file_count": 128,
+  "files": [
+    {
+      "path": "tests/add_amadeus_challenges.py",
+      "sha256_lf": "de2953c47123424a52bbf4db1bd2a1e8dbe665e2f281b8efc201db07c2c2a087"
+    },
+    {
+      "path": "tests/add_amadeus_review_sheets.py",
+      "sha256_lf": "a9833c5712fd823da3035798cbb86b565005838233df0242a5c66933f0973726"
+    },
+    {
+      "path": "tests/add_motion_challenges.py",
+      "sha256_lf": "babe6c5a5651169ca168f86c9d1f3c0eb5ec62ab6f90e6bbe6856a42a9b04f29"
+    },
+    {
+      "path": "tests/adk_covalent_screen.py",
+      "sha256_lf": "e9ab31cfcc5b895dae03ece38f7d2ef86d0fbbfec577f9f20a1c6bf0f344134d"
+    },
+    {
+      "path": "tests/adk_full_metrics.py",
+      "sha256_lf": "3e432c3b1fa00a878421bbb00f192e2e4100ea6c44117f00902735b7a2caa386"
+    },
+    {
+      "path": "tests/adk_heavy_atom_metrics.py",
+      "sha256_lf": "f2538562434c1bcc72673774f03e0cdd864cf4c441a360e8f3176d26db72d6f8"
+    },
+    {
+      "path": "tests/adk_morph_mn.py",
+      "sha256_lf": "f930c1b0e8625529e3380c49160e4b2dedc503789c81a75ab467fb0bf5bceeea"
+    },
+    {
+      "path": "tests/adk_relaxed_morph.py",
+      "sha256_lf": "92bda5e0779b8067abafa7d5bf92dfd77a6f31616ede2c2dedeba2dd5f0f61c2"
+    },
+    {
+      "path": "tests/adk_relaxed_render.py",
+      "sha256_lf": "cac3cc5d7862033adc9b624a5e118ec5e30dfa24c26db6c72a042ad3f05aac9a"
+    },
+    {
+      "path": "tests/adk_relaxed_validate.py",
+      "sha256_lf": "198f89418e39a4b09c07eb50bbd9746ebf2bcd0731b1f5cd6121d295d8346ddc"
+    },
+    {
+      "path": "tests/amadeus_challenges_prepare.py",
+      "sha256_lf": "897dc9f8c25b56cd478d08d25ad8a78c359330a434ef4ff2f497d358863fabab"
+    },
+    {
+      "path": "tests/amadeus_challenges_render.py",
+      "sha256_lf": "f43fc9880f697a12273aaa8e05c7b415edaec16076f63190e44b80be10aaa569"
+    },
+    {
+      "path": "tests/audit_distribution.py",
+      "sha256_lf": "7412087c06925921e3d2986f8b3f8493da6b312c532872531e7c9f6dcb49e62d"
+    },
+    {
+      "path": "tests/build_portable_manifest.py",
+      "sha256_lf": "ea29f9271f1b1d7b4db6a4d8b181fab6f08753f7d98ade36281c8ef1b34706c7"
+    },
+    {
+      "path": "tests/build_visual_inventory.py",
+      "sha256_lf": "f2726e5459407ffa00f6e61dfd203d8417a06000cea5ffc29564b03f3ef5a0cd"
+    },
+    {
+      "path": "tests/capture_environment.py",
+      "sha256_lf": "265d4bc8c2e78e42f6035f3dd9c6927d30c0043cc04776343c9ea218dab2629c"
+    },
+    {
+      "path": "tests/capture_licenses.py",
+      "sha256_lf": "90290c21e5cd6a793bc1d814f1d57f146a59ebaec1993d1be78d10b6e1e71b63"
+    },
+    {
+      "path": "tests/cellpack_geometry_check.py",
+      "sha256_lf": "34341f96c4e7ce2f07c08bf3c54a28ba63b577ad8776d7e108dd606e0d251ca1"
+    },
+    {
+      "path": "tests/chimerax_alignment.py",
+      "sha256_lf": "33815280e71ea3bf772936f8f79aca2ef6a415ca52d4a7c15b9c946cf4ad289c"
+    },
+    {
+      "path": "tests/chimerax_comparison_image.py",
+      "sha256_lf": "7c7af5d5dcda59c69ff6618e5affa7b533eaebc61d09af8f30636fd7a8373a8c"
+    },
+    {
+      "path": "tests/databpy_reopen.py",
+      "sha256_lf": "0abaa40b0e382a3b23ec211ec36a8d7f00ec39f7904360c3784f930851e91828"
+    },
+    {
+      "path": "tests/export_review_transport.py",
+      "sha256_lf": "d0a31aec22315be33ebc1e8e2b5dae7bc91570c450e1549d06e13c8c8b0c5356"
+    },
+    {
+      "path": "tests/exr_review.py",
+      "sha256_lf": "a5772a0288bbb966a78a2719733960190fd524ce29e44553a5bf25ca68ddd4e8"
+    },
+    {
+      "path": "tests/extension_enable.py",
+      "sha256_lf": "ee01eeeaf76d2e475a9caa7a6f5e9fd7536fb99009223eec05bbad25b2573b25"
+    },
+    {
+      "path": "tests/f03_trajectory_mn.py",
+      "sha256_lf": "ad52c5914b7a24ac19bb41e5cd37cff2dd2ee88a2fe75e2bef7bfa57455204ef"
+    },
+    {
+      "path": "tests/final_pass1_addendum.py",
+      "sha256_lf": "80d3f6bd0579d1c56e160d961aa73d7b3b62103bcb9b02119dbf7bae3d1904d1"
+    },
+    {
+      "path": "tests/finalize_pass1_report.py",
+      "sha256_lf": "269e6af1bcf9e75601884bb1a0fe95fccc760c29e4cc1a59e28a96b74a119788"
+    },
+    {
+      "path": "tests/fixture_inventory.py",
+      "sha256_lf": "077a509a1a1a0537a937f3ae85b9f0bfe65b8754f1f105fc820beb183507971b"
+    },
+    {
+      "path": "tests/fixture_render.py",
+      "sha256_lf": "fc7d614b5d3897dc955a50181daf591dbd9b3508c9f39a9b31bfe81498bf2b83"
+    },
+    {
+      "path": "tests/fixture_server.py",
+      "sha256_lf": "86ad3ef3fe9be42b55c50485efa6cf559c22b5ec6eb8c70935f08b12b0255521"
+    },
+    {
+      "path": "tests/folding_geometry_check.py",
+      "sha256_lf": "3abff358b0e5d8ca827e5816bad0f9a55e0d95b82f24ba6472c982da31c5488f"
+    },
+    {
+      "path": "tests/folding_probe.py",
+      "sha256_lf": "51dca61aa2471eb392a81c7f168b211bedd4994620329afb6e09734d5f697784"
+    },
+    {
+      "path": "tests/folding_render.py",
+      "sha256_lf": "79b8089486316db9d666a8b095ac885bfb552fc2b1eddde85dab3edd009ccb7a"
+    },
+    {
+      "path": "tests/folding_segment.py",
+      "sha256_lf": "69cc89157f4f0adef9ab2a635160fb0234361f0181e41e5c6010cfe7f1d35848"
+    },
+    {
+      "path": "tests/gala_annotation.py",
+      "sha256_lf": "425e485f06f6d362a37f31a759ebfb5c5c61c5f158b2326cbbddc915ecdcb163"
+    },
+    {
+      "path": "tests/gala_membrane.py",
+      "sha256_lf": "1a0db02509a4c909f251421793d9538996d90d7711f6629b70145a03ee6f7fd6"
+    },
+    {
+      "path": "tests/gala_test.py",
+      "sha256_lf": "2d3647962103e010cf2703f402c71526517054ca76cccaea0e2191a4383ed91a"
+    },
+    {
+      "path": "tests/inspect_gala_label.py",
+      "sha256_lf": "326785f73c25947dd3ef463a9d93d52502dd11ef70f12993221d344409ba3ded"
+    },
+    {
+      "path": "tests/inspect_membrane.py",
+      "sha256_lf": "5b2babe674f643fe44b381f7158a3d96f373816911a1150d288368cc0e1d518e"
+    },
+    {
+      "path": "tests/inspect_pack.py",
+      "sha256_lf": "bb177c4516a00142c6cb0356c652285f11272bf30fb272353047be170a45bf51"
+    },
+    {
+      "path": "tests/inspect_story.cjs",
+      "sha256_lf": "1d762f6a60f499a5e38408e4ec8a5adb5f3810e8f6355976151396d617eb8db4"
+    },
+    {
+      "path": "tests/large_molecular_benchmark.py",
+      "sha256_lf": "ef64f5b13c2bafa32555c31f074073968a6adb643a0d8472e9d0d69329a161d7"
+    },
+    {
+      "path": "tests/lossless_encode.py",
+      "sha256_lf": "a908f6b4a3c3d7b37a7537d7c874b4534df32b5b1a687cb7d14ae951b005117c"
+    },
+    {
+      "path": "tests/make_story.cjs",
+      "sha256_lf": "8f96b39c4b9e4211c3cab78253ea6f501abe49f9c49597d167ebd871d09411f3"
+    },
+    {
+      "path": "tests/mechanical_cycle.py",
+      "sha256_lf": "42298ed6646f71c5c784ea5bbe1966fc04cf1746c88323db358da3e9f8a2c2e1"
+    },
+    {
+      "path": "tests/molecular_benchmark.py",
+      "sha256_lf": "32eca9deebe6888288585bf503bc60428cc6602dbd0b42e07685f0caa8e2fd1f"
+    },
+    {
+      "path": "tests/molecularnodes_mmcif.py",
+      "sha256_lf": "1e1b36badad873de023875925c23f1764a43ce08a5dd6f083f8e7fbd3979387e"
+    },
+    {
+      "path": "tests/molecularnodes_test.py",
+      "sha256_lf": "e8e13338b06bcb3ecdb2314e5945fbf5f632ba5d2fdfd87119702f28feb299bc"
+    },
+    {
+      "path": "tests/molstories_viewer.py",
+      "sha256_lf": "edf33c940bb4be5f308195b9699f9e813420d8cd2fd26638b173fae9a4451687"
+    },
+    {
+      "path": "tests/molviewspec_test.py",
+      "sha256_lf": "d89992a4c0041795f83a4497b704cf9b4845d7a4c42b96570ee17402fda55bdf"
+    },
+    {
+      "path": "tests/nodebpy_animated.py",
+      "sha256_lf": "4f83d31e6d3b3848d0383061a665b94338edec4b659c674bd91d82157cc54de7"
+    },
+    {
+      "path": "tests/nodebpy_databpy.py",
+      "sha256_lf": "ea5285e531bae709a843ab0d13251e7dd19f8d459990b3acec4b3a2931091dcf"
+    },
+    {
+      "path": "tests/openmm_independent.py",
+      "sha256_lf": "adee393319aee0253b0ddd77e23ccbd2ce0040f5ea210d9f0fe682e78ee97769"
+    },
+    {
+      "path": "tests/openmm_trajectory_mn.py",
+      "sha256_lf": "b1a69468248ee4a7bc9f8222edae0ffd38c1eb9fdc23dc8d8ae50adc22117d2c"
+    },
+    {
+      "path": "tests/openmm_ubiquitin.py",
+      "sha256_lf": "ba9133dab0a5fde7ba8e6415f5196fcabc2c480bb6f59dee01f241b05fd18222"
+    },
+    {
+      "path": "tests/pack_coordinates.py",
+      "sha256_lf": "08f0212bbdcda7c3d08c8f03a9884f4b9d60ed1ea2cd71ab813aa6b0f18690ae"
+    },
+    {
+      "path": "tests/pass1_extended.py",
+      "sha256_lf": "04c63ba8c0644764e7ca51e6813b5a210f781dc531015ed8a614456aa5287acc"
+    },
+    {
+      "path": "tests/pass1_fingerprint.py",
+      "sha256_lf": "c6a6c6e8b36f4ba75f2d7010864f4755180915bf7378f415dc2186c85ef2a861"
+    },
+    {
+      "path": "tests/pass1_render_evidence.py",
+      "sha256_lf": "da7ea36a98f6d2a38cc978c986c3b6f637f22e004130dd2cc0947fc9bc322642"
+    },
+    {
+      "path": "tests/prepare_f03.py",
+      "sha256_lf": "7fcc2bf9e0a7dd48b75b7f9ea3b9da11c45c6d4f5fa852e3b7856a6c46a50bac"
+    },
+    {
+      "path": "tests/prepare_proteinmotion_f03.py",
+      "sha256_lf": "232b0296bca19959e7aa95cb80b78c0e699b2346dba7734c7de469d40077a895"
+    },
+    {
+      "path": "tests/production_segment.py",
+      "sha256_lf": "570dc3cef04cb06a3164d271a6a1920067e316cea3c0c02ade3f153930622426"
+    },
+    {
+      "path": "tests/production_segment_review.py",
+      "sha256_lf": "7effe9396984d75ad051b123fdbb2de856db12ca80c2131e9d29c2a7e34109dd"
+    },
+    {
+      "path": "tests/prody_test.py",
+      "sha256_lf": "923b036ed298f89d5bb45f02eaa27427eb0ed05cc2c759fe4375acb5bd3e3a8b"
+    },
+    {
+      "path": "tests/proteinblender_domain.py",
+      "sha256_lf": "3d55b00d1be7e8c96ca4b46b88ee439dd057d0000efa74cf6be208bc05cda6f7"
+    },
+    {
+      "path": "tests/proteinblender_domain_render.py",
+      "sha256_lf": "a6d77b22fdec6c8132d46079552b611bfb479d2773676c579c0d0fef110ab435"
+    },
+    {
+      "path": "tests/proteinblender_morphset.py",
+      "sha256_lf": "6804d7800569350e7ebf25ed84cb40d8a09c7bedd93ef28227b672e1f2e05e5e"
+    },
+    {
+      "path": "tests/proteinblender_morphset_render.py",
+      "sha256_lf": "1ab12a025c20579a5daccb0d9deb84ae6403791ed5fb2e12f821617108478d3b"
+    },
+    {
+      "path": "tests/proteinmotion_cycle.py",
+      "sha256_lf": "4381f7d0d9ffdd0a6c34c4162d02f78094382169e4d4cbe167891324995557b4"
+    },
+    {
+      "path": "tests/proteinmotion_f03.py",
+      "sha256_lf": "5c75fc54b31f4dc12c5802febf44860d4a46bc9bd086660764cc7b0dae118b9d"
+    },
+    {
+      "path": "tests/proteinmotion_hinge.py",
+      "sha256_lf": "8480677d0a4e3ee6a52e237fd674e75315e54958f769f0acc5eb9189378a6527"
+    },
+    {
+      "path": "tests/proteinmotion_morph.py",
+      "sha256_lf": "2afb7676b64ce497fc841d61367f5133f2189f88ef333ae28f70807f1ed8c763"
+    },
+    {
+      "path": "tests/proteinmotion_test.py",
+      "sha256_lf": "25b86f2e6bf64bd4ba8f63ad6b02a335c52050900e8a48a15b46343a80de4de3"
+    },
+    {
+      "path": "tests/renderer_benchmark.py",
+      "sha256_lf": "fde8e17910506692361a36dce76cf25f32306af455bd51c3c8e3155a8c326588"
+    },
+    {
+      "path": "tests/reproduce_blender_profile.py",
+      "sha256_lf": "2989975b9b38284a609cabc8b4318a1c88fbc9ddd39fcab13210f48bb371079c"
+    },
+    {
+      "path": "tests/reproduce_python.py",
+      "sha256_lf": "a50185d784deb725135866151da4b4ed86363ffeb080e5f6762917132a79c265"
+    },
+    {
+      "path": "tests/review_montage.py",
+      "sha256_lf": "1fff1488fef8341ec3ecaec6d61cefc5942c3e970792f1751e646587577bb1f4"
+    },
+    {
+      "path": "tests/review_proteinmotion_challenges.py",
+      "sha256_lf": "27744f48ef4a044374cd0de7e66828486acfb31fa105dcdaa2c32b80702489ee"
+    },
+    {
+      "path": "tests/review_sheets.py",
+      "sha256_lf": "4a4133362aff4ac3ed80465e29149450454707d1416a10a03ef92c056fd671d2"
+    },
+    {
+      "path": "tests/run_closure_checks.py",
+      "sha256_lf": "75c3b24eda88af9fc515280e916fdaebf0ff1c6e8586913214e8512667887831"
+    },
+    {
+      "path": "tests/run_pass1.py",
+      "sha256_lf": "057f40df39bc4b54bea118c2acc018f6c807ff803a31eaaed435d5781ad34d3d"
+    },
+    {
+      "path": "tests/science_independent.py",
+      "sha256_lf": "3d0f1085b994c3cc60f6b50d547ca483d990d7cf80f2c22c572dc8489308aafc"
+    },
+    {
+      "path": "tests/simularium_generate.py",
+      "sha256_lf": "f209b92c84199eb3f175cb576655655426951ebf1ae2f2e955e467dd79d0fa54"
+    },
+    {
+      "path": "tests/simularium_playback.py",
+      "sha256_lf": "1e227304193296aaf33e196cf03d050924aedb16e24062a4997d6b8132a795f0"
+    },
+    {
+      "path": "tests/simularium_probe.py",
+      "sha256_lf": "d565624e8fa4ecb4f348774115586025ed769f16a5a7e260557d197bcdca14be"
+    },
+    {
+      "path": "tests/simularium_ui_probe.py",
+      "sha256_lf": "5892c19c0f3c5e3c885cc45375d72b65a06f0662b629aec20d7b678766349e53"
+    },
+    {
+      "path": "tests/simularium_viewer.py",
+      "sha256_lf": "f57b2ad30ae5c03ec36f67269f9dc97736297167a2bec6196fa660eaafe971fa"
+    },
+    {
+      "path": "tests/structure_morph.py",
+      "sha256_lf": "b912d6e9f7a7cacc5a770f4cfdfc9484d6fcb462c4c149fbcfd94aac46faf34b"
+    },
+    {
+      "path": "tests/test_closure_checks.py",
+      "sha256_lf": "8954593feb5057ffe1eceb07295d380d38bcd883a355bfc6dbd723efbc6a9bb0"
+    },
+    {
+      "path": "tests/test_coordinate_sampling.py",
+      "sha256_lf": "5487f277fb294c2d8544e68028e95c7f809f6655bbed5b8500936cb759ed4c82"
+    },
+    {
+      "path": "tests/test_pass1_evidence.py",
+      "sha256_lf": "fc1fd309b4366ec18545d9d71743804e5eb7821015b7b65b2b5ab0662e2ea7c7"
+    },
+    {
+      "path": "tests/test_pass1_utilities.py",
+      "sha256_lf": "19c273e30013a30d8fc8333e0b7f95f2593c398223888846c5d6706df90ec044"
+    },
+    {
+      "path": "tests/trajectory_csv.py",
+      "sha256_lf": "e0113517bdce234374a252d0a6bafe485016611fcace6f64ce959ff0d4363d68"
+    },
+    {
+      "path": "tests/verify_closure_outputs.py",
+      "sha256_lf": "5f159f115e3b380eddd5bbab0c4955631cf262fabf701981b9e31f7845221671"
+    },
+    {
+      "path": "tests/verify_mn_profile.py",
+      "sha256_lf": "8a1114f2fb1b6462260b17dd0813840bffb43e1e815dfc39c4899dd9f5b6def2"
+    },
+    {
+      "path": "tests/verify_saved_scene.py",
+      "sha256_lf": "cdaa78deef981ed1fa313b95983a376dc2dd3259ea370f4fb2a15266f6bfdfd0"
+    },
+    {
+      "path": "tests/video_audit.py",
+      "sha256_lf": "ad432940691bc8571e81ef909acf39828c29953b990acba536ea1fbb9b3a9525"
+    },
+    {
+      "path": "tests/workbench_rotation.py",
+      "sha256_lf": "95f183ffd49a6c4c4d6d2971af0d1a729341cb2ce4bb1badd6d1f8a243f9ff2f"
+    },
+    {
+      "path": "tests/write_pass1_evidence.py",
+      "sha256_lf": "570a61035d7facd9d90771d8269556e4b2d9408fdd5b0ceaa9bd9ad632878473"
+    },
+    {
+      "path": "visual_improvements/assembly_review.py",
+      "sha256_lf": "7f63142cd13e778b8c315d08bcd40fccfd53b309f4aa7d3d8ae48e845605890d"
+    },
+    {
+      "path": "visual_improvements/audit_scientific_sources.py",
+      "sha256_lf": "452d7ce7e2f59c21ef10ec2b515a85e7c7b6a65fcbfa7f7f6fb1cd31bf079fa3"
+    },
+    {
+      "path": "visual_improvements/benchmark.py",
+      "sha256_lf": "ecb109b9211a108c25511d087d4f788fc92cccdc0532013c42b434794b6a7a61"
+    },
+    {
+      "path": "visual_improvements/compose.py",
+      "sha256_lf": "2535a50f262dcd8773b5428bf91aa350219a1442b7476d72ad498b322305e6d9"
+    },
+    {
+      "path": "visual_improvements/compose_extras.py",
+      "sha256_lf": "8f5ecca471bdbb04bd5af639a37bb2d037272fd1d244d1e031675d62ddc3cc94"
+    },
+    {
+      "path": "visual_improvements/coordinate_sampling.py",
+      "sha256_lf": "7a21eae593f6c58a762cd69385681f082a77362d5cb27bb600895b4728b74ec8"
+    },
+    {
+      "path": "visual_improvements/exr_inspect.py",
+      "sha256_lf": "480923af14a7b62680f47c1802b14f251203a28d41b4e358a4fa7e4b671f1f8a"
+    },
+    {
+      "path": "visual_improvements/extract_rig.py",
+      "sha256_lf": "09094794d6f3aca61b1080c9db388b167a2d6dbb0646439a24f55f7c7decff8e"
+    },
+    {
+      "path": "visual_improvements/inventory_instances.py",
+      "sha256_lf": "df4afcfe1cb2b7d7aec8928817f46574a726945b4f464c5e96fd3edb95093f20"
+    },
+    {
+      "path": "visual_improvements/inventory_proteinblender_scene.py",
+      "sha256_lf": "ca990bb902397b337f31eea75979c1b8cef17e584ad204bb7d593fb516db2ea5"
+    },
+    {
+      "path": "visual_improvements/make_report.py",
+      "sha256_lf": "b119a208a0d01152af0bf6de824c3558ee29a6654bef4f153c3a4bde42d887ac"
+    },
+    {
+      "path": "visual_improvements/membrane_review.py",
+      "sha256_lf": "843ba17fa2c111e713cb1bba5706e0d6a168af322f2b6d1c8447062ad81942d1"
+    },
+    {
+      "path": "visual_improvements/prepare.py",
+      "sha256_lf": "262f5efeeae0c5748f00bc15326e1d2913ad26ae54e0b00d591dc7d08594daa5"
+    },
+    {
+      "path": "visual_improvements/prepare_f02_mn.py",
+      "sha256_lf": "2f7ad32992ae7099c48c87d6015de5ff3e4399ab0b3243d55adf3c9be34240a3"
+    },
+    {
+      "path": "visual_improvements/prepare_science.py",
+      "sha256_lf": "80df1c3904ee40844c52cd78ee04a9f0fb71f873f95c8fa24c1e9c084c804cab"
+    },
+    {
+      "path": "visual_improvements/refine_path.py",
+      "sha256_lf": "66482630cc83ee3c9f42ccfeb76877cc2eba0ac5f4b38a9c35838b0d89520207"
+    },
+    {
+      "path": "visual_improvements/render.py",
+      "sha256_lf": "685c08981ef93116eaa1897c4498416ef9e12f796572f14dd321592de127eb1a"
+    },
+    {
+      "path": "visual_improvements/render_f02_mn.py",
+      "sha256_lf": "fa80dbc703a2293ce95432c5f5fbd182bbdf273e91d8af26209f22588c07774e"
+    },
+    {
+      "path": "visual_improvements/render_saved_scene.py",
+      "sha256_lf": "dd93c813e44033f37ab57612bf56f19f332ecf3f91f7da553aaee9e1c027d1a9"
+    },
+    {
+      "path": "visual_improvements/rotor_review.py",
+      "sha256_lf": "2c386065f43f2db49a2c2f924d85d08f3c62b5f6ba969f3e59e5b5de9834f335"
+    },
+    {
+      "path": "visual_improvements/side_view.py",
+      "sha256_lf": "acd0b677352bb388a965c8f299acfa03e93a707b249d3e5fcfe5d80f2bae7db7"
+    },
+    {
+      "path": "visual_improvements/validate.py",
+      "sha256_lf": "37a522ca227849a4c04540074f4ac370e480680af69cc53dc2469f6e86688b99"
+    },
+    {
+      "path": "visual_improvements/validate_closure_media.py",
+      "sha256_lf": "4140a55c6e63cfd6ff03173f4ee94d2be158db31a8d2f96f64c7ab3246a2d1d6"
+    },
+    {
+      "path": "visual_improvements/validate_rig_display.py",
+      "sha256_lf": "737998081f30ae7460e99867714f7a3b425dc7da6ea97343d6ab34cd27ff375a"
+    },
+    {
+      "path": "visual_improvements/validate_science.py",
+      "sha256_lf": "8fd9255b2431186af88e48883a675216f53486fcef422bfaa83c430e1c192f68"
+    },
+    {
+      "path": "visual_improvements/validation_checks.py",
+      "sha256_lf": "329f539eaa656d55962ad590e353140cc95225e10b935f9fa26715b97ab35d48"
+    },
+    {
+      "path": "visual_improvements/verify_assembly_scene.py",
+      "sha256_lf": "4a19b282cfb60eacc5358d2b117516f0b8963c6ed2f1b2138c3fa04451d20ef7"
+    },
+    {
+      "path": "visual_improvements/verify_f02_mn.py",
+      "sha256_lf": "746f24a442a1a11a54e635419731319e00d940468ef6e77e8de4dce5ff6c6904"
+    },
+    {
+      "path": "visual_improvements/verify_proteinblender_controls.py",
+      "sha256_lf": "945f7a624d5469863f8d3ddc334659d2f77782910da15e11d5f61e07e085ebc7"
+    }
+  ],
+  "note": "The following documentation commit does not change these source files."
+}

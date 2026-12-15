@@ -1,7 +1,7 @@
 from prody import parsePDB, ANM
 import numpy as np,json
 from pathlib import Path
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 atoms=parsePDB(str(p/'assets'/'1UBQ.pdb'),subset='ca')
 anm=ANM('ubiquitin'); anm.buildHessian(atoms); anm.calcModes(n_modes=5)
 v=anm[0].getArray()

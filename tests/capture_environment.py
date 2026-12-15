@@ -2,7 +2,9 @@
 from pathlib import Path
 import hashlib, json, os, shutil, subprocess, sys, tomllib
 import yaml
-P=Path(r'D:\projects\molecular-animation\pass1')
+if '--allow-local-capture' not in sys.argv:
+    raise SystemExit('Local capture overwrites the manifest. Use only in a disposable workspace.')
+P=Path(__file__).resolve().parents[1]
 M=P/'manifests'
 def command(args):
     try:
@@ -34,7 +36,7 @@ for f in (P/'software'/'profiles').rglob('blender_manifest.toml'):
                          'license':d.get('license'),'blender_min':d.get('blender_version_min')})
     except Exception as e:profiles.append({'path':str(f),'error':str(e)})
 envs={}
-for d in sorted((P/'environments').iterdir()):
+for d in sorted(Path(os.environ.get("PASS1_ENV_ROOT",P/"environments")).iterdir()):
     py=d/'Scripts'/'python.exe'
     if not py.exists():continue
     code="import sys,json,importlib.metadata as m;print(json.dumps({'python':sys.version,'executable':sys.executable,'packages':sorted([(x.metadata['Name'],x.version) for x in m.distributions() if x.metadata['Name']])}))"
@@ -46,7 +48,7 @@ for name,flags in [('git',['--version']),('uv',['--version']),('node',['--versio
     exe=shutil.which(name);r=command([exe,*flags]) if exe else {'error':'not on PATH'}
     if 'output' in r:r['output']=r['output'].splitlines()[0]
     tools[name]={'path':exe,**r}
-b=Path(r'D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe')
+b=Path(os.environ.get('PASS1_BLENDER',shutil.which('blender') or 'blender'))
 tools['blender']={'path':str(b),**command([b,'--version'])}
 chx=list((P/'software'/'chimerax').rglob('ChimeraX.exe'))
 tools['chimerax']={'path':str(chx[0]) if chx else None,'version':'1.13',

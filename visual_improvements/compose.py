@@ -124,12 +124,25 @@ def frame(kind,folder,i):
         detail='No rotation cycle, proton transfer or ATP synthesis is modeled.'
         progress=f'Frame {i+1} / 47'
     elif kind=='rig':
+        projection=folder/'pivot-projection.json'
+        if projection.exists():
+            for n,(x,y) in enumerate(json.loads(projection.read_text(encoding='utf-8'))):
+                px=max(8,min(940,int(x*960)));py=max(95,min(615,int(86+(1-y)*540)))
+                lx=max(5,min(910,px+18));ly=max(90,min(596,py+(-24 if n==0 else 12)))
+                d.line((px,py,lx+12,ly+9),fill=colors[3],width=2)
+                d.rounded_rectangle((lx,ly,lx+38,ly+22),radius=4,fill=panel,outline=colors[3],width=1)
+                txt(d,(lx+4,ly+2),f'P{n+1}',15,ink,True)
         txt(d,(984,139),'Controller selections',19,ink,True)
         legend(d,170,[('Fixed 60–214',colors[0]),('Controller 2',colors[1]),
                       ('Controller 1',colors[2]),('Pivot',colors[3])])
-        txt(d,(984,300),'Source frame',19,ink,True)
-        txt(d,(984,330),f"{1+i/2:.1f}",24,ink,True)
-        wrap(d,(984,380),'Actual saved controller transforms applied to Cα positions for display. Linker geometry is unconstrained.',270,17)
+        txt(d,(984,274),'Cα boundary distance (Å)',19,ink,True)
+        xyz=np.array(data['rig']['xyz'])
+        ids=data['rig']['residue']
+        series=[np.linalg.norm(xyz[:,ids.index(r)]-xyz[:,ids.index(r+1)],axis=1).tolist() for r in (29,59)]
+        low=min(map(min,series))*.9;high=max(map(max,series))*1.1
+        graph(d,(989,322,1252,430),[(series[0],colors[2]),(series[1],colors[1])],i,low,high,('1','24'))
+        txt(d,(984,465),f'{series[0][i]:.2f} / {series[1][i]:.2f} Å',19,ink,True)
+        wrap(d,(984,505),'Gold 29–30. Teal 59–60. Boundaries are unconstrained.',265,17)
         foot='4AKE  •  controller 1: residues 1–29  •  controller 2: 30–59'
         detail='Independent illustrative rotations. Pink markers show controller pivots. The trace is a display reconstruction.'
         progress=f'Frame {i+1} / 47'
@@ -139,11 +152,15 @@ def frame(kind,folder,i):
         pairs=f['contact_pairs'];state=[np.linalg.norm(q[x]-q[y])<8 for x,y in pairs]
         txt(d,(984,139),'Native contacts',19,ink,True)
         txt(d,(984,168),f'{sum(state)} / {len(state)}',24,'#65d8ca',True)
+        txt(d,(984,188),'Cα site indices',15,muted)
         # Upper triangle shows only reference pairs; color means currently satisfied.
         n=len(q);cell=20;ox=995;oy=214
         for y in range(n):
             for x in range(n):
                 d.rectangle((ox+x*cell,oy+y*cell,ox+x*cell+cell-2,oy+y*cell+cell-2),fill='#26384b')
+        for k in range(n):
+            txt(d,(ox+k*cell+3,oy-18),str(k+1),15,muted)
+            txt(d,(ox-16,oy+k*cell),str(k+1),15,muted)
         for (x,y),ok in zip(pairs,state):
             d.rectangle((ox+x*cell,oy+y*cell,ox+x*cell+cell-2,oy+y*cell+cell-2),
                         fill='#21c4b5' if ok else '#704657')
@@ -171,8 +188,9 @@ def encode(kind,folder,name):
     try:
         for i in range(47):
             im=frame(kind,folder,i)
-            if i in (0,23,46):
-                col=(0,23,46).index(i)
+            sheet_indices=(0,12,35) if kind=='prody' else (0,23,46)
+            if i in sheet_indices:
+                col=sheet_indices.index(i)
                 sheet.paste(im.resize((W//2,H//2),Image.Resampling.LANCZOS),(col*W//2,0))
             proc.stdin.write(im.tobytes())
         proc.stdin.close()

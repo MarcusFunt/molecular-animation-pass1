@@ -1,7 +1,7 @@
 from pathlib import Path
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 import json,numpy as np,hashlib
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 out={}
 for name,filename in [('F04','4ZG4.cif'),('F05','8H9T-assembly1.cif')]:
  path=P/'assets'/filename;d=MMCIF2Dict(str(path))

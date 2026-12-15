@@ -1,7 +1,7 @@
 from pathlib import Path
 import subprocess,shutil,json
 from PIL import Image,ImageDraw
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 out=P/'reports/visual_review'
 for name,n in [('proteinmotion_f03',24),('proteinmotion_hinge',24),('proteinmotion_cycle',96)]:
     inds=sorted(set(round(i*(n-1)/5) for i in range(6)))

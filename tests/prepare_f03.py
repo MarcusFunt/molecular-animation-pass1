@@ -2,7 +2,7 @@ from pathlib import Path
 import shutil,json,numpy as np
 import MDAnalysis as mda
 from MDAnalysisTests.datafiles import PSF,DCD
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 u=mda.Universe(PSF,DCD);indices=np.rint(np.linspace(0,len(u.trajectory)-1,24)).astype(int)
 shutil.copy2(PSF,P/'assets'/'f03.psf')
 u.trajectory[0]

@@ -1,0 +1,126 @@
+[
+  {
+    "video": "visual_improvements/deliverables/openmm_amplified.mp4",
+    "video_sha256": "111670336ab233ccf6dbdca64eb4bc9fc48b561a9639e509325405bcc599f32d",
+    "frames": 47,
+    "sheets": [
+      {
+        "path": "openmm_amplified-01.png",
+        "first_frame": 1,
+        "last_frame": 12,
+        "sha256": "4a931fb425d9814e607c1f819b4516eca06278d397e80b2550b0c67866554ab1"
+      },
+      {
+        "path": "openmm_amplified-13.png",
+        "first_frame": 13,
+        "last_frame": 24,
+        "sha256": "031765f3ac8c71b11b43776856c28a91cd2b83b59a7033c75bc1a5a9cc7297a0"
+      },
+      {
+        "path": "openmm_amplified-25.png",
+        "first_frame": 25,
+        "last_frame": 36,
+        "sha256": "2c214ac8194e6c7fe75a3bbdeb32c950ece0519358a0bd93fd86cfb584de8f6b"
+      },
+      {
+        "path": "openmm_amplified-37.png",
+        "first_frame": 37,
+        "last_frame": 47,
+        "sha256": "1ea8e8e6d578dca12051027940e284e82eae1f9a7625798b779a6729fcd6ae26"
+      }
+    ]
+  },
+  {
+    "video": "visual_improvements/deliverables/assembly_orbit.mp4",
+    "video_sha256": "fdaf35ed404e1a95c96507502bc601a1029aa53807a8910377e59da704fe2035",
+    "frames": 47,
+    "sheets": [
+      {
+        "path": "assembly_orbit-01.png",
+        "first_frame": 1,
+        "last_frame": 12,
+        "sha256": "67fa455b737369dac000f231fdd237145e1f8715cebcbb2135be6f2c03e526c7"
+      },
+      {
+        "path": "assembly_orbit-13.png",
+        "first_frame": 13,
+        "last_frame": 24,
+        "sha256": "97ba434816d976085b44f1f49b56f9ca145ebd86095c278905b6117c4d8bd37f"
+      },
+      {
+        "path": "assembly_orbit-25.png",
+        "first_frame": 25,
+        "last_frame": 36,
+        "sha256": "2d40ea12afb378b893a5e117fc36b6dc58985b6633e0c3a191c53f980e30363a"
+      },
+      {
+        "path": "assembly_orbit-37.png",
+        "first_frame": 37,
+        "last_frame": 47,
+        "sha256": "dac07e80c279952cd63a51f6ff6b6660a2dacac9983adec9df8881b894a2b113"
+      }
+    ]
+  },
+  {
+    "video": "visual_improvements/deliverables/proteinblender_controllers.mp4",
+    "video_sha256": "530f50a7b92d15f48c495fbafcc31e9aab778df18469cb97f6582c1cffe47aaf",
+    "frames": 47,
+    "sheets": [
+      {
+        "path": "proteinblender_controllers-01.png",
+        "first_frame": 1,
+        "last_frame": 12,
+        "sha256": "f01a524a53f7d491a19bd58120901560c1654e4501dfacf360887b435b048e1d"
+      },
+      {
+        "path": "proteinblender_controllers-13.png",
+        "first_frame": 13,
+        "last_frame": 24,
+        "sha256": "495a6b83e98a783fd399e0716a635c0d06df322a2041f9808f92af7119905da1"
+      },
+      {
+        "path": "proteinblender_controllers-25.png",
+        "first_frame": 25,
+        "last_frame": 36,
+        "sha256": "77edb9d3f4295673ef1c62ff2751a1b2f8c0eb5ec00a2975d2fc074b2282c394"
+      },
+      {
+        "path": "proteinblender_controllers-37.png",
+        "first_frame": 37,
+        "last_frame": 47,
+        "sha256": "cb55f8559080dea8d3e21467b0a3b9e0b477e91ca0201fb30024fe5b02473d15"
+      }
+    ]
+  },
+  {
+    "video": "visual_improvements/deliverables/f02_molecularnodes.mp4",
+    "video_sha256": "845e24e718545ec0ca37060ca8bb0d62a5b2ba666c7b45fd59eb90add7f33ac0",
+    "frames": 47,
+    "sheets": [
+      {
+        "path": "f02_molecularnodes-01.png",
+        "first_frame": 1,
+        "last_frame": 12,
+        "sha256": "b4cf0fb347c75fd5545e3f19056d1e4b2bfb1e981c42ef49f4beb5557612d98b"
+      },
+      {
+        "path": "f02_molecularnodes-13.png",
+        "first_frame": 13,
+        "last_frame": 24,
+        "sha256": "7dba96b838c672b1b0cb9eec3be0b6cfd24b7665182711ff327c22ee65d364f3"
+      },
+      {
+        "path": "f02_molecularnodes-25.png",
+        "first_frame": 25,
+        "last_frame": 36,
+        "sha256": "bdef64ad784fdb0f8fc232b4b059871fce324842ce2697f14235b3b52d21946f"
+      },
+      {
+        "path": "f02_molecularnodes-37.png",
+        "first_frame": 37,
+        "last_frame": 47,
+        "sha256": "f9698c7699225bb2945a356b84851db22731f521f6eb37971a3ab504e9b22b5e"
+      }
+    ]
+  }
+]

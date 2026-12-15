@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "version": "10.33.4",
+  "commands": [
+    [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\node.EXE",
+      "<EVIDENCE>\\node-tools\\node_modules\\pnpm\\bin\\pnpm.cjs",
+      "install",
+      "--frozen-lockfile",
+      "--ignore-scripts",
+      "--store-dir",
+      "<EVIDENCE>\\pnpm-store"
+    ]
+  ]
+}

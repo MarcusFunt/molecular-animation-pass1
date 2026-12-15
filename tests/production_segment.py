@@ -3,7 +3,7 @@ import bpy,time,json,statistics,subprocess,threading,os,ctypes,math
 from pathlib import Path
 from mathutils import Vector
 start=time.perf_counter()
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.molecularnodes')
 from bl_ext.pass1local import molecularnodes as mn
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)

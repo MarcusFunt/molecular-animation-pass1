@@ -2,7 +2,7 @@ import bpy,json
 from pathlib import Path
 from mathutils import Vector
 from biotite.structure.io.pdb import PDBFile
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.molecularnodes')
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.blender_gala')
 from bl_ext.pass1local import molecularnodes as mn, blender_gala as gala

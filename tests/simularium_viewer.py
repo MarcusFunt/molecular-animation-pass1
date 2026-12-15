@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,time
 from playwright.sync_api import sync_playwright
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 file=P/'assets'/'simularium_synthetic.simularium'
 with sync_playwright() as pw:
  b=pw.chromium.launch(headless=True,executable_path=r'C:\Program Files\Google\Chrome\Application\chrome.exe',

@@ -1,3 +1,4 @@
+from pathlib import Path
 import bpy, math, os
 bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False)
 bpy.ops.mesh.primitive_cube_add()
@@ -12,7 +13,7 @@ scene.render.engine='BLENDER_WORKBENCH'
 scene.render.resolution_x=640;scene.render.resolution_y=360;scene.render.resolution_percentage=100
 scene.frame_start=1;scene.frame_end=24;scene.render.fps=24
 scene.render.image_settings.file_format='PNG'
-scene.render.filepath=r'D:\projects\molecular-animation\pass1\renders\workbench\frame_'
+scene.render.filepath=str(Path(__file__).resolve().parents[1] / 'renders/workbench/frame_')
 os.makedirs(os.path.dirname(scene.render.filepath),exist_ok=True)
-bpy.ops.wm.save_as_mainfile(filepath=r'D:\projects\molecular-animation\pass1\tests\workbench_rotation.blend')
+bpy.ops.wm.save_as_mainfile(filepath=str(Path(__file__).resolve().parents[1] / 'tests/workbench_rotation.blend'))
 bpy.ops.render.render(animation=True)

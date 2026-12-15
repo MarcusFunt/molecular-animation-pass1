@@ -1,3 +1,4 @@
+throw 'Historical installer. Use the pinned reproduction runbook in reports/PASS1_CLOSURE_REVIEW.md.'
 # User-space extraction of the verified UCSF installer. No system changes.
 $ErrorActionPreference='Stop'
 $root='D:\projects\molecular-animation\pass1'

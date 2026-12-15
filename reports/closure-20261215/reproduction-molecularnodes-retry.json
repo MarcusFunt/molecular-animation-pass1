@@ -1,0 +1,48 @@
+{
+  "archive": "<EVIDENCE>\\reproduction-molecularnodes\\molecularnodes-local-snapshot.zip",
+  "sha256": "1dde6d261bc0db7c4681e4a0bbab6f780088e2e4a7dd7891e6b92c2b9ca5f591",
+  "source": "verified archive",
+  "steps": [
+    {
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "--command",
+        "extension",
+        "repo-add",
+        "pass1local",
+        "--name",
+        "Pass1Local",
+        "--directory",
+        "<EVIDENCE>\\reproduction-molecularnodes-retry\\profile\\extensions\\pass1local"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "--command",
+        "extension",
+        "install-file",
+        "--repo",
+        "pass1local",
+        "<EVIDENCE>\\reproduction-molecularnodes\\molecularnodes-local-snapshot.zip"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<CANDIDATE>\\tests\\verify_mn_profile.py",
+        "--",
+        "<BASELINE>\\assets\\1UBQ.pdb",
+        "<EVIDENCE>\\reproduction-molecularnodes-retry\\smoke"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "status": "passed"
+}

@@ -2,7 +2,7 @@
 import bpy,math,json
 from pathlib import Path
 from mathutils import Vector
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 def sphere(name,loc,r,color):
  bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=12,radius=r,location=loc)

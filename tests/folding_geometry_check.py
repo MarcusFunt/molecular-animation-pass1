@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,numpy as np,MDAnalysis as mda
 from MDAnalysis.lib.distances import minimize_vectors
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 d=json.loads((P/'reports/chignolin-segment.json').read_text())
 u=mda.Universe(str(P/'assets/chignolin/nvt_prod_2.tpr'),str(P/'assets/chignolin/nvt_prod_2.xtc'))
 ca=u.select_atoms('protein and name CA')

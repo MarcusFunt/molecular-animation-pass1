@@ -1,3 +1,4 @@
+from pathlib import Path
 import bpy,numpy as np,json
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.molecularnodes')
 import databpy as db
@@ -15,6 +16,6 @@ with g.tree('Pass1NodeTree') as tree:
 ng=bpy.data.node_groups['Pass1NodeTree']
 assert len(ng.nodes)>0 and len(ng.links)>0
 ng.use_fake_user = True
-bpy.ops.wm.save_as_mainfile(filepath=r'D:\projects\molecular-animation\pass1\tests\nodebpy_databpy.blend')
+bpy.ops.wm.save_as_mainfile(filepath=str(Path(__file__).resolve().parents[1] / 'tests/nodebpy_databpy.blend'))
 print('PASS',json.dumps({'ids':ids.tolist(),'nodes':len(ng.nodes),'links':len(ng.links)}))
 

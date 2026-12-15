@@ -1,0 +1,11 @@
+{
+  "selected_atoms": 212,
+  "pivot_A": [
+    -6.191999912261963,
+    -9.217000007629395,
+    -6.380000114440918
+  ],
+  "max_radius_error_A": 1.9073486328125e-06,
+  "max_displacement_A": 5.97566032409668,
+  "classification": "illustrative rigid domain; linkers not constrained"
+}

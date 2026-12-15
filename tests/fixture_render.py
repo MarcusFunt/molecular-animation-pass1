@@ -2,7 +2,7 @@
 import bpy,json,math,time,statistics
 from pathlib import Path
 from mathutils import Vector,Matrix
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 for tag in ('F04','F05'):
  rows=json.loads((P/'assets'/f'{tag}-ca.json').read_text())
  coords=[Vector(r['xyz'])*.1 for r in rows]

@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "runner_sha256": "3558eb5f803a4f0efa702e409c5922091142eef8413aed092fa536437fc95808",
+  "method": "Real runner resume parser and step logic with isolated synthetic inputs",
+  "runs": [
+    {
+      "run": "20261215-180948-011868",
+      "steps": [
+        {
+          "id": "amadeus_doctor",
+          "status": "passed",
+          "reuse_decision": "no eligible previous pass",
+          "reused": false,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180948-011868\\logs\\amadeus_doctor.log",
+          "log_text": "doctor v1"
+        },
+        {
+          "id": "saved_scene_domains",
+          "status": "passed",
+          "reuse_decision": "no eligible previous pass",
+          "reused": false,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180948-011868\\logs\\saved_scene_domains.log",
+          "log_text": "scene v1"
+        }
+      ]
+    },
+    {
+      "run": "20261215-180949-191345",
+      "steps": [
+        {
+          "id": "amadeus_doctor",
+          "status": "passed",
+          "reuse_decision": "matching fingerprint and output hashes",
+          "reused": true,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180948-011868\\logs\\amadeus_doctor.log",
+          "log_text": "doctor v1"
+        },
+        {
+          "id": "saved_scene_domains",
+          "status": "passed",
+          "reuse_decision": "matching fingerprint and output hashes",
+          "reused": true,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180948-011868\\logs\\saved_scene_domains.log",
+          "log_text": "scene v1"
+        }
+      ]
+    },
+    {
+      "run": "20261215-180950-161877",
+      "steps": [
+        {
+          "id": "amadeus_doctor",
+          "status": "passed",
+          "reuse_decision": "input fingerprint changed or missing",
+          "reused": false,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180950-161877\\logs\\amadeus_doctor.log",
+          "log_text": "doctor v2"
+        },
+        {
+          "id": "saved_scene_domains",
+          "status": "passed",
+          "reuse_decision": "matching fingerprint and output hashes",
+          "reused": true,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180948-011868\\logs\\saved_scene_domains.log",
+          "log_text": "scene v1"
+        }
+      ]
+    },
+    {
+      "run": "20261215-180951-185378",
+      "steps": [
+        {
+          "id": "amadeus_doctor",
+          "status": "passed",
+          "reuse_decision": "matching fingerprint and output hashes",
+          "reused": true,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180950-161877\\logs\\amadeus_doctor.log",
+          "log_text": "doctor v2"
+        },
+        {
+          "id": "saved_scene_domains",
+          "status": "passed",
+          "reuse_decision": "input fingerprint changed or missing",
+          "reused": false,
+          "log": "<EVIDENCE>\\resume-sandbox\\runs\\20261215-180951-185378\\logs\\saved_scene_domains.log",
+          "log_text": "scene v2"
+        }
+      ]
+    }
+  ]
+}

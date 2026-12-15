@@ -1,3 +1,4 @@
+throw 'Historical installer. Use the pinned reproduction runbook in reports/PASS1_CLOSURE_REVIEW.md.'
 $ErrorActionPreference = 'Stop'
 Set-Location 'D:\projects\molecular-animation\pass1'
 $installer = Join-Path (Get-Location) 'software\utilities\ChimeraX-1.13.exe'

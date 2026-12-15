@@ -3,7 +3,9 @@ import bpy,sys,json,math
 from pathlib import Path
 import numpy as np
 from mathutils import Vector
-datafile,outdir=sys.argv[sys.argv.index('--')+1:]
+args=sys.argv[sys.argv.index('--')+1:]
+datafile,outdir=args[:2]
+scene_only='--scene-only' in args[2:]
 out=Path(outdir);out.mkdir(parents=True,exist_ok=True)
 data=json.loads(Path(datafile).read_text(encoding='utf-8'))['assembly']
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
@@ -44,8 +46,28 @@ def position(f):
  t=(f-1)/46*math.pi/2
  cam.location=c+Vector((math.sin(t)*r*4,-math.cos(t)*r*4,r*1.1))
  cam.rotation_euler=(c-cam.location).to_track_quat('-Z','Y').to_euler()
-position(1);bpy.context.preferences.filepaths.save_version=0
-bpy.ops.wm.save_as_mainfile(filepath=str(out/'assembly.blend'))
+# Persist the complete orbit before saving. Rendering uses the saved animation.
+cam.rotation_mode='QUATERNION'
+previous=None
 for f in range(1,48):
- position(f);s.render.filepath=str(out/f'frame_{f:04d}.png');bpy.ops.render.render(write_still=True)
+ position(f)
+ quat=cam.rotation_euler.to_quaternion()
+ if previous is not None and previous.dot(quat)<0:
+  quat.negate()
+ cam.rotation_quaternion=quat
+ cam.keyframe_insert(data_path='location',frame=f)
+ cam.keyframe_insert(data_path='rotation_quaternion',frame=f)
+ previous=quat.copy()
+action=cam.animation_data.action
+try:
+ curves=action.layers[0].strips[0].channelbag(cam.animation_data.action_slot).fcurves
+except (AttributeError,IndexError):
+ curves=action.fcurves
+for fc in curves:
+ for key in fc.keyframe_points:key.interpolation='LINEAR'
+(out/'orbit_spec.json').write_text(json.dumps({'center':list(c),'radius':r,'frames':47,'angle_radians':math.pi/2},indent=2),encoding='utf-8')
+s.frame_set(1);bpy.context.preferences.filepaths.save_version=0
+bpy.ops.wm.save_as_mainfile(filepath=str(out/'assembly.blend'))
+for f in ([] if scene_only else range(1,48)):
+ s.frame_set(f);s.render.filepath=str(out/f'frame_{f:04d}.png');bpy.ops.render.render(write_still=True)
 print('PASS assembly orbit',len(data),'sites',len(chains),'chains')

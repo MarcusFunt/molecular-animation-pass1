@@ -154,7 +154,7 @@
       "id": "workbench_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -182,7 +182,7 @@
       "id": "workbench_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -209,7 +209,7 @@
       "id": "workbench_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -255,7 +255,7 @@
       "id": "mechanical_cycle_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -283,7 +283,7 @@
       "id": "mechanical_cycle_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -310,7 +310,7 @@
       "id": "mechanical_cycle_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -374,7 +374,7 @@
       "id": "nodebpy_animation_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -402,7 +402,7 @@
       "id": "nodebpy_animation_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -429,7 +429,7 @@
       "id": "nodebpy_animation_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -531,7 +531,7 @@
       "id": "proteinblender_morphset_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -559,7 +559,7 @@
       "id": "proteinblender_morphset_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -586,7 +586,7 @@
       "id": "proteinblender_morphset_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -632,7 +632,7 @@
       "id": "adk_morph_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -660,7 +660,7 @@
       "id": "adk_morph_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -687,7 +687,7 @@
       "id": "adk_morph_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -733,7 +733,7 @@
       "id": "openmm_trajectory_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -761,7 +761,7 @@
       "id": "openmm_trajectory_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -788,7 +788,7 @@
       "id": "openmm_trajectory_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -852,7 +852,7 @@
       "id": "proteinblender_domain_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -880,7 +880,7 @@
       "id": "proteinblender_domain_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -907,7 +907,7 @@
       "id": "proteinblender_domain_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -958,7 +958,7 @@
       "id": "proteinmotion_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -990,7 +990,7 @@
       "id": "proteinmotion_morph_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -1076,7 +1076,7 @@
       "id": "benchmark_workbench_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -1104,7 +1104,7 @@
       "id": "benchmark_workbench_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -1131,7 +1131,7 @@
       "id": "benchmark_workbench_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",
@@ -1149,7 +1149,7 @@
       "id": "benchmark_eevee_encode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-y",
@@ -1177,7 +1177,7 @@
       "id": "benchmark_eevee_probe",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
         "-v",
         "error",
         "-select_streams",
@@ -1204,7 +1204,7 @@
       "id": "benchmark_eevee_decode",
       "status": "passed",
       "command": [
-        "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
         "-v",
         "error",
         "-i",

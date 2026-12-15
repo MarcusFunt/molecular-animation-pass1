@@ -1,0 +1,36 @@
+{
+  "rig": {
+    "status": "passed",
+    "frames": 47,
+    "native_resolution": [
+      960,
+      540
+    ],
+    "encoded_resolution": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "decoded": true,
+    "video_sha256": "530f50a7b92d15f48c495fbafcc31e9aab778df18469cb97f6582c1cffe47aaf",
+    "viewport_min_fraction": 0.14057291666666666,
+    "viewport_edge_frames": []
+  },
+  "f02": {
+    "status": "passed",
+    "frames": 47,
+    "native_resolution": [
+      640,
+      360
+    ],
+    "encoded_resolution": [
+      640,
+      360
+    ],
+    "fps": 24,
+    "decoded": true,
+    "video_sha256": "40838ff8f9f226ae76f4158ca3590b05961dbbde4f441ddffe2e13f647e50986",
+    "viewport_min_fraction": 0.11747395833333334,
+    "viewport_edge_frames": []
+  }
+}

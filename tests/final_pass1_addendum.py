@@ -1,6 +1,6 @@
 from pathlib import Path
 import json
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 run=P/'runs/20261215-115735'
 records=json.loads((run/'results.json').read_text(encoding='utf-8'))['results']
 assert sum(r['status']=='passed' for r in records)==145

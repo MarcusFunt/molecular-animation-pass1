@@ -1,6 +1,6 @@
 from pathlib import Path
 from proteinmotion import Protein,ProteinScene,PlayTrajectory
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 class F03(ProteinScene):
     def construct(self):
         p=Protein.from_file(str(P/'assets/f03_proteinmotion.pdb')).cartoon().center()

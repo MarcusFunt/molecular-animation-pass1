@@ -1,7 +1,7 @@
 """Build the plan-to-evidence index from the recorded Pass 1 run."""
 from pathlib import Path
 import json
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 run=P/'runs/20261215-115735'
 data=json.loads((run/'results.json').read_text(encoding='utf-8'))
 records={x['id']:x for x in data['results']}

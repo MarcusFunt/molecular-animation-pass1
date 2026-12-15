@@ -57,6 +57,7 @@ out=[];records=[]
 for k in range(23):
     left,right=src[k],src[k+1];target=(left+right)/2
     before=screen(target);q=target.copy()
+    optimizer=None
     if any(before):
         bl=(lengths(left,ij)+lengths(right,ij))/2
         al=(lengths(left,ang)+lengths(right,ang))/2
@@ -70,8 +71,10 @@ for k in range(23):
         opt=minimize(fun,q.ravel(),jac=True,method='L-BFGS-B',
                      options={'maxiter':600,'ftol':1e-11,'maxcor':12})
         q=opt.x.reshape(n,3)
+        optimizer={'success':bool(opt.success),'message':str(opt.message),
+                   'objective':float(opt.fun),'iterations':int(opt.nit)}
     after=screen(q)
-    records.append({'between_samples':[k,k+1],'before':before,'after':after})
+    records.append({'between_samples':[k,k+1],'before':before,'after':after,'optimizer':optimizer})
     out.extend([left,q])
     print(k,before,after,flush=True)
 out.append(src[-1]);out=np.array(out)

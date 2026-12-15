@@ -1,0 +1,3817 @@
+{
+  "schema": 1,
+  "run_id": "20261215-161940-113161",
+  "results": [
+    {
+      "id": "science_trajectory_alignment",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\science_independent.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\science_trajectory_alignment.log",
+      "elapsed_s": 3.834,
+      "exit_code": 0,
+      "validation": {
+        "subtests": [
+          "MDAnalysis_and_MDTraj_trajectory",
+          "numpy_scipy_alignment"
+        ]
+      },
+      "log_sha256": "f21f5627ba350d4f5ca6f24e130283f8803375fdba1eada578fc75e2dddd1ca8",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\science-test-results.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\science-test-results.json": "99571362014aceb21409c75029e56492707510eb80d73cfe9086b17fc7512d9c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "81ec9a1d18d169cc3bf4c50cfc086f98e1c632cba898827ac525e30a120ca1ba"
+    },
+    {
+      "id": "biopython_and_adk_morph",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\structure_morph.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\biopython_and_adk_morph.log",
+      "elapsed_s": 1.596,
+      "exit_code": 0,
+      "log_sha256": "c64bd2f4b388a9bcddacaa150e5cf94c180bac4b2533bce8ccc35e5403202a65",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\structure-morph-result.json",
+        "<EVIDENCE>\\verification-workspace\\assets\\adk_ca_morph_24.pdb"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\adk_ca_morph_24.pdb": "3f91dc10be6ea2758d435cf8369d8660cff0c41b862e2db0384aa9fbdc4b2c60",
+        "<EVIDENCE>\\verification-workspace\\reports\\structure-morph-result.json": "a5099f60a19dd2d9ac00f1839e0f1ad24c4f0ef0be3540632c5c259a32a63e0f"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "bbe5d9bb343b98439752f9a6917f68615aa5d1951d1ed3bc794452f462090d25"
+    },
+    {
+      "id": "adk_bond_screen",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_heavy_atom_metrics.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_bond_screen.log",
+      "elapsed_s": 0.735,
+      "exit_code": 0,
+      "log_sha256": "6c3b70a63e40b9a83945ba532518e4c565fe3ddfadaeb2ae6fd7bc0d25573cbf",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\adk_heavy_atom_metrics.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\adk_heavy_atom_metrics.json": "aa2622ef8faee8efa46f581abdba1d46b2ab75e1094def0ba4f13b2f7d3c9907"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "a41762ea87fc53bf6ce74bdcfbd01f80efc00803725e901a2d3af23a59aaf8e5"
+    },
+    {
+      "id": "prody_modes",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\prody\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\prody_test.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\prody_modes.log",
+      "elapsed_s": 3.797,
+      "exit_code": 0,
+      "log_sha256": "bee6cd7cca34c3e650db95f6e0679b5c5c230a1c5777143730d90e37c008aab4",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\prody-result.json",
+        "<EVIDENCE>\\verification-workspace\\reports\\prody_mode1.npy"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\prody-result.json": "0801c17ce47eba01761d37a64a41227e7d70bd1fd594e390a84869ba73f4f165",
+        "<EVIDENCE>\\verification-workspace\\reports\\prody_mode1.npy": "5f6d79cab1d51c30d7a461edbc10e581b0f3a694b1cdf3e2c6bc616ed6df83f2"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "97c88e97fc9550905cea7d42dd63c5ff575c4ca263fb2bcb51447373aac4f891"
+    },
+    {
+      "id": "molviewspec_serialization",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\molviewspec\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\molviewspec_test.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molviewspec_serialization.log",
+      "elapsed_s": 0.621,
+      "exit_code": 0,
+      "log_sha256": "67aac6a8b68a9a5e97a9295ba561de6297149d0ef2e657e4838bc58eea5ed2f8",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\assets\\1ubq_molviewspec.mvsj"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\1ubq_molviewspec.mvsj": "073bc855a187ebaa0a62efbec36385f4cd2a39ac954f9e8b562d60495f3cfb57"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "2ee0bb70c390fcc5b9f127ad7718de0ac2ebb7942532ea0158b33f3e64c7daf3"
+    },
+    {
+      "id": "openmm_cpu",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\openmm\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\openmm_independent.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_cpu.log",
+      "elapsed_s": 1.049,
+      "exit_code": 0,
+      "log_sha256": "eaa5530c3d7a0d88e7acdc9e1424e9384d7727a27d38de6df29c352e12281873",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\openmm-test.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\openmm-test.json": "26e5ac898721ab03e624017dfd8b2331fe9625ed704a16470185280d2743f45a"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "b3cf58f41346cab68a0f5213103ce037d6778d3a59ae3636d27102d8f307ca0b"
+    },
+    {
+      "id": "openmm_cuda_ubiquitin",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\openmm-cuda\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\openmm_ubiquitin.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_cuda_ubiquitin.log",
+      "elapsed_s": 2.317,
+      "exit_code": 0,
+      "log_sha256": "fa5b76fcfe26858bc57220dc0e06ade299f95d37e39fb63541ad627ceff9cd30",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\openmm-ubiquitin.json",
+        "<EVIDENCE>\\verification-workspace\\assets\\1ubq_openmm_short.dcd"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\1ubq_openmm_short.dcd": "14a637ac50c7f0a52c5c7aa079481d3b35e9ef424c5ccef26209dac61d56c4b9",
+        "<EVIDENCE>\\verification-workspace\\reports\\openmm-ubiquitin.json": "d547a5cf4339eb485163132074aa741530f4e5a8179f15b212907e706382ad2c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "96f4a928e4a989842d1b86eb8268377cde1189ff5db1084ca518ad57d6bf49bb"
+    },
+    {
+      "id": "openmm_platform_check",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\openmm-cuda\\Scripts\\python.exe",
+        "-m",
+        "openmm.testInstallation"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_platform_check.log",
+      "elapsed_s": 3.918,
+      "exit_code": 0,
+      "log_sha256": "89bbbe62bb8895566b98715a3dc73756f1e481143dcd6cfc30ca438b938ec0a4",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "4b95ca515e9ba9343ff50c70f9a81783860201f201ce831611f3978354dc40e2"
+    },
+    {
+      "id": "blender_workbench",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\workbench_rotation.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\blender_workbench.log",
+      "elapsed_s": 2.611,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          155,
+          93,
+          486,
+          360
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "17ce6914e0cd83cef85038ec9433cbe8ddf5dd639bcb4072c50f74e6714562cb",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\workbench_rotation.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\workbench_rotation.blend": "3a593cb0171911a62433b561a682eac22a5fbba110e943aa3b0ec7a7948edecf"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "bac1a9a97be1bbf7326d466075c392b392ace6aa70396243c74b41b97b67d6e9"
+    },
+    {
+      "id": "workbench_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\workbench\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\workbench.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\workbench_encode.log",
+      "elapsed_s": 0.12,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\workbench.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\workbench.mp4": "7269027e9ccf938a2d9453df05cd5956c09c1c684fce854c9d9381c3828c0874"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "6ec8295b50fc38e06a0f940b94fc9e04eec7858222ccc6c76b49609a05976359"
+    },
+    {
+      "id": "workbench_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\workbench.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\workbench_probe.log",
+      "elapsed_s": 0.044,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "7ff38b1ae3919faedafbc2df37ceb8c92518c367aa0cdfdbbbfa8f208f76dd86"
+    },
+    {
+      "id": "workbench_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\workbench.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\workbench_decode.log",
+      "elapsed_s": 0.051,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "bc1c8fbe64bc1a66d7731c62b441686ca595e0b5045b890dfb683a5b3fbca9eb"
+    },
+    {
+      "id": "mechanical_repeating_cycle",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\mechanical_cycle.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\mechanical_repeating_cycle.log",
+      "elapsed_s": 3.913,
+      "exit_code": 0,
+      "validation": {
+        "frames": 96,
+        "first_last_difference_bbox": [
+          355,
+          158,
+          523,
+          223
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "0ba6d164f0f2d79aae5a762f9a7795b19ddd29596214b8037025634e9262c9f0",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\mechanical_cycle.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\mechanical_cycle.blend": "7bd534f8f4de0220ed07939d226eaa8a5431609353f30196a1d0c6109ed7f7e3"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "1b5af5912a8f567a929b8c787b061906362a250d193a7bda947f5bea69268240"
+    },
+    {
+      "id": "mechanical_cycle_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\mechanical_cycle\\frame_%04d.png",
+        "-frames:v",
+        "96",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\mechanical_cycle.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\mechanical_cycle_encode.log",
+      "elapsed_s": 0.173,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\mechanical_cycle.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\mechanical_cycle.mp4": "1e8f307010621740cfc64503b43c13303c3c06f23df5cc74f6ea63e826cdf94e"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "bee4117d97ca94dd911220745fe13914a02dcbb8152344f4796d0d26c323207a"
+    },
+    {
+      "id": "mechanical_cycle_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\mechanical_cycle.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\mechanical_cycle_probe.log",
+      "elapsed_s": 0.046,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "96"
+      },
+      "log_sha256": "7425ea4e3a0c246e05310f304b85e6a4224d123ff06e180e62e23376190c78df",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "bfacc4e17c636875d32b50b75a42b603fdabd13f63234462667775139fbb0493"
+    },
+    {
+      "id": "mechanical_cycle_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\mechanical_cycle.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\mechanical_cycle_decode.log",
+      "elapsed_s": 0.055,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ae0cf08e90cbe1e22c9da5449d4219725b176e632872cc922cfa1cb5466b8f1b"
+    },
+    {
+      "id": "nodebpy_databpy",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\nodebpy_databpy.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\nodebpy_databpy.log",
+      "elapsed_s": 13.988,
+      "exit_code": 0,
+      "log_sha256": "99d9c61417ee56eecb42b99556cc392f8b75e144a3fa6d89a5df11fc7d52fd06",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\nodebpy_databpy.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\nodebpy_databpy.blend": "abf84c20727d3bc2d9ba7bd72dec567f134da70115065c3d9a12705a384142ef"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "d1e1aba3841093f68bb65e2d6d37a6f9b409ccfd15b5237a8330cba88cf8097f"
+    },
+    {
+      "id": "nodebpy_databpy_reopen_animation",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\nodebpy_animated.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\nodebpy_databpy_reopen_animation.log",
+      "elapsed_s": 6.162,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          166,
+          44,
+          465,
+          347
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "ebfd5b2d6d36586d4bb21e63c67504a4f17ab760474eed4af3c58ae1a427ea34",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\nodebpy_animated.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\nodebpy_animated.blend": "3c136b3791bb5f1e3e10c6a9759c5a3b862444d7a31b2785439bfbed5b34c331"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "4d38aecf75bddae32e247c89910e07e44cfc84c0a6e8d7922812a95a0367e839"
+    },
+    {
+      "id": "nodebpy_animation_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\nodebpy_animation\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\nodebpy_animation.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\nodebpy_animation_encode.log",
+      "elapsed_s": 0.125,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\nodebpy_animation.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\nodebpy_animation.mp4": "a172da058984596db15a1f15f570c04bfb103b138ddb834574ce205ba0fac425"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "231df69df95da902cce04babbb5422b8e3fda7b5d7e59475ab883f09a4743010"
+    },
+    {
+      "id": "nodebpy_animation_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\nodebpy_animation.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\nodebpy_animation_probe.log",
+      "elapsed_s": 0.045,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "609381c662cf12d9c34acd58e3ac8b3ef256a4583909ce1735e1a41918e77e54"
+    },
+    {
+      "id": "nodebpy_animation_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\nodebpy_animation.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\nodebpy_animation_decode.log",
+      "elapsed_s": 0.057,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "258d5d9f9196ee9aa409540084613cea576205b497fb6c63a288b2646a5d3f8c"
+    },
+    {
+      "id": "molecular_nodes_ubiquitin",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecularnodes_test.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molecular_nodes_ubiquitin.log",
+      "elapsed_s": 7.238,
+      "exit_code": 0,
+      "log_sha256": "f745650f84300b582aa1f04f5aa4af7be7617b5eb607722fbb191624eac00a6d",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\molecularnodes-ubiquitin.png",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecularnodes_ubiquitin.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\molecularnodes-ubiquitin.png": "451141bcd2d8514ed107dab6c9483dafde90a9847eb093775c50ff5fafd6ab1f",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecularnodes_ubiquitin.blend": "ac40b6f3c80818ef209347fde2b106b20fc0760ce48e594b8d2abac0039eea38"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "2730b638e2436b20a7d397024bb429f1441c6a8f66b51fbf603f62c1060a8952"
+    },
+    {
+      "id": "molecular_nodes_mmcif",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecularnodes_mmcif.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molecular_nodes_mmcif.log",
+      "elapsed_s": 7.062,
+      "exit_code": 0,
+      "log_sha256": "fcc49628863ed1f19326598ea87fba3afe1619f30137f0d108a579fb62f3ff1d",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\molecularnodes-ubiquitin-cif.png",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecularnodes_ubiquitin_cif.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\molecularnodes-ubiquitin-cif.png": "eff2afc56b53da1a30806da5e3a9b07551517019941f9d327ca5e3e7f5a8c581",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecularnodes_ubiquitin_cif.blend": "73bb6bb04c262d6c7cb114e67b4bf339ce86e46d23147a619a8559b355a6f338"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "34384ac315709c520352c982c8b0dd000f65e1e41e303b6234eed5b8354f75e8"
+    },
+    {
+      "id": "proteinblender_morphsets",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_morphset.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_morphsets.log",
+      "elapsed_s": 11.997,
+      "exit_code": 0,
+      "log_sha256": "d8be4e2675fe0cb882c60cacc1201732f06fa6a06acf0c79e0460c174249a898",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_morphset.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_morphset.blend": "b31821d300aca33e644b79ba091d9ea238cee01b42168b27fb2f9e74578ba276"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "fb505e7baf4129fa73ea58fa3697dd447d2e591fd520bb3ce1c42cf97ace8366"
+    },
+    {
+      "id": "proteinblender_morphset_render",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_morphset_render.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_morphset_render.log",
+      "elapsed_s": 5.753,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          153,
+          51,
+          285,
+          213
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "b865ce831a2d3db3eeff778f3caf9cde840eba12d58f5d9da1defd87e41cfe5f",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_morphset_render.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_morphset_render.blend": "d5140d4d853a1603efcea0db3ddbc3682a9d2dfa6b1eafc4c58955d31eb9fd85"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "1059db383e5a7b8bf73cf2653a65885e81fcdcd9945ac66d069f00c10f2df7c8"
+    },
+    {
+      "id": "proteinblender_morphset_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinblender_morphset\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_morphset.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_morphset_encode.log",
+      "elapsed_s": 0.099,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_morphset.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_morphset.mp4": "89e7053b50bc63ab5f33aceb34ce486c8765359d70af7f7c4974ccbfc2576af7"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "8ca464cf8a1508744f0614c290b9c73f6633aaf2daf5e7f928087b94ccfdaeaa"
+    },
+    {
+      "id": "proteinblender_morphset_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_morphset.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_morphset_probe.log",
+      "elapsed_s": 0.045,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "d2581a02a76daf0e67b8bb0db396f798b89d2f3dd94a0c22592fdd89e3274f07"
+    },
+    {
+      "id": "proteinblender_morphset_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_morphset.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_morphset_decode.log",
+      "elapsed_s": 0.058,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "0ebceced3d8aaa30b674f8b800fdcf11c3e8f8b71b5fca20c618c52ef6ff8cae"
+    },
+    {
+      "id": "adk_molecular_motion",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_morph_mn.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_molecular_motion.log",
+      "elapsed_s": 7.278,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          224,
+          54,
+          403,
+          274
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "3fc62e439149a769d99aad45abd377257b493864bab4455aaec42c49004b4e86",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_morph_mn.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_morph_mn.blend": "3f614fa7c72852bac1010640b16c25adb3eff781e40ca71e179a4dcc36241cbb"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ea92dd048c75dc8f2724785d1e86f4fc7fb94a072785e89e3b0d04a369ea97e2"
+    },
+    {
+      "id": "adk_morph_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\adk_morph\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_morph.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_morph_encode.log",
+      "elapsed_s": 0.141,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_morph.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_morph.mp4": "c6a99fcdf1268bc4c0b3d87ccddbe228785064e384d8a5ce00c7cf849c4b3f55"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "48d4d5dd34a7f9a4ac3e432bc3ba6e838cc064855ad3545a73d6f7f536c5f2d8"
+    },
+    {
+      "id": "adk_morph_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_morph.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_morph_probe.log",
+      "elapsed_s": 0.043,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "9927a5d43d60d5735388c2b2cc57c76f35b371f82c68c828d38d3f43c7137326"
+    },
+    {
+      "id": "adk_morph_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_morph.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_morph_decode.log",
+      "elapsed_s": 0.055,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "fa10ed886ada3f2da127d894a5ad137ccdd5f80faefac9a376049e1a109baec4"
+    },
+    {
+      "id": "openmm_trajectory_playback",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\openmm_trajectory_mn.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_trajectory_playback.log",
+      "elapsed_s": 6.584,
+      "exit_code": 0,
+      "validation": {
+        "frames": 10,
+        "first_last_difference_bbox": [
+          227,
+          49,
+          416,
+          275
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "d0503fd879ba7772a66dca8d81b3554cd809f6088922559eab0a0a65ec1c0673",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\openmm_trajectory_mn.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\openmm_trajectory_mn.blend": "2fefd28a45f45a66f0f7c2774c0002fe1681bc7d00a05c9b84e3ea6ce2509b06"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "d7388d09d44fb4450ffaad556f8a0edafc81af7f178ab9ac7cd9a6f07708ae2f"
+    },
+    {
+      "id": "openmm_trajectory_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\openmm_trajectory\\frame_%04d.png",
+        "-frames:v",
+        "10",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\openmm_trajectory.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_trajectory_encode.log",
+      "elapsed_s": 0.076,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\openmm_trajectory.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\openmm_trajectory.mp4": "4782c1634697a8cf1c28db02b6bbaf9329f931d79f2f5c95b5bb4c99b6f7b3ef"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "d72e64db0b296d7f9e4cca754225027cb8a51652043c7bf668738668fb96a91a"
+    },
+    {
+      "id": "openmm_trajectory_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\openmm_trajectory.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_trajectory_probe.log",
+      "elapsed_s": 0.046,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "10"
+      },
+      "log_sha256": "af94786663217159943b3d0218bd86bd8d81ebad8a5d2f5cadc28417b2fbcb31",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "cf9c40de3c2ca7e988b30f548ec435c0b8e6deace15b0914dcc38bd4c5db2d32"
+    },
+    {
+      "id": "openmm_trajectory_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\openmm_trajectory.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\openmm_trajectory_decode.log",
+      "elapsed_s": 0.05,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "6ad9174ffaea81aaee72cc34556b5880edd4f4f9e28b545d89798e7c773c469d"
+    },
+    {
+      "id": "proteinblender_domain",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_domain.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_domain.log",
+      "elapsed_s": 5.454,
+      "exit_code": 0,
+      "log_sha256": "5ac4ad3aad544473bd797c9905beba2b90cee1011a5db31ee8eb7857e3875e65",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_domain.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_domain.blend": "3158e4b7f5da151bf63e9e8f37a1d1172d522b33b4d0871ef4357b5512002173"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "a3f364881abe4ff01521ae51047b053bd26f0549ed602e375320b10d9d8e6b64"
+    },
+    {
+      "id": "proteinblender_domain_render",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_domain_render.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_domain_render.log",
+      "elapsed_s": 5.781,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          272,
+          146,
+          351,
+          259
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "8a874a2ede4230e1ecf7833525287ee857873b10721a270e5f0ac886f3531acc",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_domain_render.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinblender_domain_render.blend": "10e1d31dea96cdcd52bb364c88633cada988f6b57771972d68e30a89a2ca1fdf"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "9627f997757676688e2d2755e9ddc79411fe2a287163d5125293fb82f6ceb65a"
+    },
+    {
+      "id": "proteinblender_domain_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinblender_domain\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_domain.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_domain_encode.log",
+      "elapsed_s": 0.096,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_domain.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_domain.mp4": "0cbd0a5da58bf10fab51e08ce2597e045023713d0b688d8d0ef8bbe56e81118b"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "1048275610da751ce42fff8225a39bd82c53f41c276e0307a958ac5ed3660603"
+    },
+    {
+      "id": "proteinblender_domain_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_domain.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_domain_probe.log",
+      "elapsed_s": 0.044,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "41cd17bbf84fa0d7e52feeda0d6c735b559b453926e623cbf1f03e5a6fcda0d4"
+    },
+    {
+      "id": "proteinblender_domain_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinblender_domain.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinblender_domain_decode.log",
+      "elapsed_s": 0.054,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "d0e7048b568b006dc17622cf8518730bf0416452bfaf75c5343f1045f1242ed6"
+    },
+    {
+      "id": "gala_scene",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_test.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\gala_scene.log",
+      "elapsed_s": 16.794,
+      "exit_code": 0,
+      "log_sha256": "94967c52f6de662ca7a36c645f07e8e978324bbfd22be3eb8158292bcf2825e6",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\gala_ubiquitin.png",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_ubiquitin.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\gala_ubiquitin.png": "0e591f0acabc483d48fbe2023f59d7274d1fb6f5412060801ffadf64373810c7",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_ubiquitin.blend": "25ddf2737b679cc17f982367d545af1027973f065a37bd4520d4aaacc1d83516"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "78b378d691f06b41063bd21b717df3c7ca93e11e9ea14277d1ba6deb23f28c5c"
+    },
+    {
+      "id": "proteinmotion",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\proteinmotion\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinmotion_test.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion.log",
+      "elapsed_s": 5.594,
+      "exit_code": 0,
+      "log_sha256": "691824bf2bb72da587ed8dc7964295e2d431fc44bf90501655d1c41f0c28952a",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion.mp4": "c42634ed0e484f7c6b3dd1b6ac383a18bf6a227bbd60b7a711af59b13d556fa2"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "66c28e21d1d304f18b85cd3cd589f9116ec48364d82a9aad54cd849528290df2"
+    },
+    {
+      "id": "proteinmotion_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinmotion.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_decode.log",
+      "elapsed_s": 0.061,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "5de000ab1e07b5a2a350f86dbd2d4ea47ac5191ab058dd0a2161e51cebf3030e"
+    },
+    {
+      "id": "proteinmotion_conformational_motion",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\proteinmotion\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinmotion_morph.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_conformational_motion.log",
+      "elapsed_s": 3.7,
+      "exit_code": 0,
+      "log_sha256": "5f16f1db6e0685414bde6867c2738a70fde0331f8c3629deddf4545d4f0b79ad",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_morph.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_morph.mp4": "281c7114e83664965cb36338a420949bc546db30a9f37fee5a43ae398dd6361b"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "fe952cb89ae97c5cbf801353d8ed1f7cc806486bb6062e31c9074959e5ad2d04"
+    },
+    {
+      "id": "proteinmotion_morph_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinmotion_morph.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_morph_decode.log",
+      "elapsed_s": 0.064,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "1d4b6555ef0f382a9a4b2eea6b73435190d55ea5b79cd35621ad107b0ef29eb2"
+    },
+    {
+      "id": "render_benchmark",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\renderer_benchmark.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\render_benchmark.log",
+      "elapsed_s": 7.254,
+      "exit_code": 0,
+      "validation": {
+        "engines": [
+          "BLENDER_WORKBENCH",
+          "CYCLES",
+          "BLENDER_EEVEE"
+        ],
+        "devices": [
+          {
+            "name": "NVIDIA GeForce RTX 3060",
+            "type": "CUDA",
+            "enabled": false
+          },
+          {
+            "name": "13th Gen Intel Core i5-13600K",
+            "type": "CPU",
+            "enabled": false
+          },
+          {
+            "name": "NVIDIA GeForce RTX 3060",
+            "type": "OPTIX",
+            "enabled": true
+          }
+        ]
+      },
+      "log_sha256": "11c1ef9327a2fd4c43581ec1121b0076f4bd562cacb883de27255a70db34399f",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\renderer-results.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\renderer-results.json": "eb00f73a32635ab95a14b20651efeec9ee6e4932f5b4807671602c3a94688982"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "137919048619322e2a72a94b51faa221477f0cad9dd98c3898eb5e34d68744a8"
+    },
+    {
+      "id": "molecular_benchmark",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\molecular_benchmark.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molecular_benchmark.log",
+      "elapsed_s": 32.148,
+      "exit_code": 0,
+      "validation": {
+        "engines": [
+          "BLENDER_WORKBENCH",
+          "BLENDER_EEVEE",
+          "CYCLES"
+        ],
+        "observed_peak_gpu_mib": 11460
+      },
+      "log_sha256": "8bb7133cd54aee9963e81f2cd7baed0f1c61c70d7b066603cafa826d5af60bff",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\molecular-benchmark.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\molecular-benchmark.json": "56c9ca01436fbbc8f36b75321c446b44a5abfcc4d4e59287af9b72414adaab75"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "06d0f5983d279d8de3b2f05301a4bce7d3fafb7d463474a51f0ddb46d9db157e"
+    },
+    {
+      "id": "benchmark_workbench_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\BLENDER_WORKBENCH\\frame_%04d.png",
+        "-frames:v",
+        "48",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_workbench.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_workbench_encode.log",
+      "elapsed_s": 0.136,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_workbench.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_workbench.mp4": "569ed7614c696370303d867e769fc122fbc58e7cf6a769c3ead7e9f9525bed7b"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "63e20fb406929e942e9b04d9951eb1608e16b6a4fb52348b1bb501d36632750b"
+    },
+    {
+      "id": "benchmark_workbench_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_workbench.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_workbench_probe.log",
+      "elapsed_s": 0.047,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "48"
+      },
+      "log_sha256": "f6119d0dd75356338a36f6670a94f3f027d9742b91b41532763e7502f4510d4a",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "23ec68a0b5f19ff771acee6a608b884b508b858616fae2ec7d8adc376d9a92f7"
+    },
+    {
+      "id": "benchmark_workbench_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_workbench.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_workbench_decode.log",
+      "elapsed_s": 0.055,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "6d57e80e3afdae8cabd6b531514889d9ba0ea90fd4e6774711ab0fdf93ad20c7"
+    },
+    {
+      "id": "benchmark_eevee_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\BLENDER_EEVEE\\frame_%04d.png",
+        "-frames:v",
+        "48",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_eevee.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_eevee_encode.log",
+      "elapsed_s": 0.172,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_eevee.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_eevee.mp4": "1b6b25aa9e72697497f7468021b146361053cb1071e3c571857e611c431af695"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c562d641efefb94bcf2629bcc15775b3734b9d4fdcab5879d8c6b419090f4c72"
+    },
+    {
+      "id": "benchmark_eevee_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_eevee.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_eevee_probe.log",
+      "elapsed_s": 0.044,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "48"
+      },
+      "log_sha256": "e7da65b54c8621a98f7e3e94e6cb6d10fe4fe3bd2a86991243aa113e28c8e2c5",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "123734c12978ad8c78b80b6dd01070f3db5462cd3be7ef779762bce5e761e037"
+    },
+    {
+      "id": "benchmark_eevee_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_eevee.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_eevee_decode.log",
+      "elapsed_s": 0.06,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "fa91bc5e2327f4aa0303d20928fd5bbff677e5fc65f4280eb05ec3b3412e17e3"
+    },
+    {
+      "id": "fixture_inventory",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\fixture_inventory.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\fixture_inventory.log",
+      "elapsed_s": 1.669,
+      "exit_code": 0,
+      "log_sha256": "6e28b16388eaff2ed38c1d16ee914de0baa53fbd6d75a447b9010389a4238475",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\fixture-inventory.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\fixture-inventory.json": "928c4560511aff32df63c6577e9b92e2d71839fac707b9151d4889d718f340ff"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "4c429353311bf67b2356d08a31781716fc85a88b809fa9770e586ecb43652001"
+    },
+    {
+      "id": "f03_prepare",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\prepare_f03.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\f03_prepare.log",
+      "elapsed_s": 2.206,
+      "exit_code": 0,
+      "log_sha256": "a5357f34af67c4a7cb2caff627755e7f551f7b1ebb547cfb08bef073c073ad40",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\assets\\f03_24.dcd",
+        "<EVIDENCE>\\verification-workspace\\reports\\f03-mapping.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\f03_24.dcd": "a43fea56c8ea2ce5693eee80dc0f585b4c2f19d1c381a263158b8802ecee72da",
+        "<EVIDENCE>\\verification-workspace\\reports\\f03-mapping.json": "675b18958a14fb1e66376bff95843672d76cff85fc8723dea5d2aca8e16ac9ea"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "2683e1900c6551ddfa52a44f5c83ac74adc78f0c48969a9a68650ba25e8c3a3d"
+    },
+    {
+      "id": "chignolin_probe",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\folding_probe.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chignolin_probe.log",
+      "elapsed_s": 2.479,
+      "exit_code": 0,
+      "log_sha256": "10a7ce789b599eb3574a3b495caa123061745754dadea465295dc88637595f2f",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\chignolin-probe.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\chignolin-probe.json": "9b6b01e1eaa8ba962a7914777428914d58c7f0b79a1175c98d6046c6f8afa541"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "8cc52c1221a21297cb5c6f69d153e9559d74d27da6b0a98a3c4d01f3ef91d794"
+    },
+    {
+      "id": "chignolin_segment",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\folding_segment.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chignolin_segment.log",
+      "elapsed_s": 1.845,
+      "exit_code": 0,
+      "log_sha256": "7eaeee15167b8048bef5833e2292e94c1178f11c6fdc6cbde025cb7c24ff5715",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\chignolin-segment.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\chignolin-segment.json": "77f1e5df971df46b40edd16f5267c9c620ca337136d943074f8a754c32ce155c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "017f0b2ab734b22c18c9ed8d78f7d1ede9f05e5710f8d5e5f1c9b7e7e2e25c32"
+    },
+    {
+      "id": "folding_geometry_check",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\folding_geometry_check.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\folding_geometry_check.log",
+      "elapsed_s": 1.695,
+      "exit_code": 0,
+      "log_sha256": "7e40ec318a74acd4f2c95b694d682d5ac30e0c2eb79f7615e4ceebfd578ce6f6",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\folding-geometry-check.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\folding-geometry-check.json": "54912143e5347cdb9af2b2e7daa84a8d985f6dd0b77bb03840af33653232e012"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "e6772af499a59d690bb0dce1dca2638545bb44b9cdad765d98f6935b5a49d9dd"
+    },
+    {
+      "id": "trajectory_csv",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\trajectory_csv.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\trajectory_csv.log",
+      "elapsed_s": 2.422,
+      "exit_code": 0,
+      "log_sha256": "7b28962e08149f3603429186e5ca0e8075fef2f28f248c861a2e0cbd6808b333",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\trajectory-analysis.csv",
+        "<EVIDENCE>\\verification-workspace\\reports\\trajectory-csv-check.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\trajectory-analysis.csv": "f7753bc102c01b04c0209483de735ddd91538ff4ba7ed08893bcc7786085cffc",
+        "<EVIDENCE>\\verification-workspace\\reports\\trajectory-csv-check.json": "1fb82e51e275c790c4a93173a905641fc4e38a33b1801a5206ca32e6cb2bd36f"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c4c37b99c3b2669e9616f3883227b09e46661b4c5869b1acad014d3432478e40"
+    },
+    {
+      "id": "adk_covalent_screen",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_covalent_screen.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_covalent_screen.log",
+      "elapsed_s": 0.722,
+      "exit_code": 0,
+      "log_sha256": "5ba1c16ea4dc8b8cc6473267be3891fff1cb0ed85a92b26b4171196d982f1c0b",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-covalent-screen.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-covalent-screen.json": "b80c61693d29ecdba9b053799a5f9d37c9ace0674f8e1240d930e9d6c960ba9a"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "67c8f5bacc95180957d8beae3637ad878ce8691f9adaa07425817dc45a0e8ae2"
+    },
+    {
+      "id": "lossless_encode",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\lossless_encode.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\lossless_encode.log",
+      "elapsed_s": 0.51,
+      "exit_code": 0,
+      "log_sha256": "0df1215c8fa4a34025bf14b4682e116857435ffa89d8891f3786b85a5b042849",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\lossless-encode.json",
+        "<EVIDENCE>\\verification-workspace\\renders\\workbench_lossless.mkv"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\workbench_lossless.mkv": "18ae32c7cd683e3964b4b4775571502f2d23d142c855bbb62530dc1b3f4e9888",
+        "<EVIDENCE>\\verification-workspace\\reports\\lossless-encode.json": "59e0fa7636a2fff296a6a61f7cc187156353847d74b1f584e02feeea7835b6e3"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ff3b51991c6936be638f88a5979291e0664ea8a3f4574bdc3eb0f990e3c3970f"
+    },
+    {
+      "id": "adk_geometry_screen",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_full_metrics.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_geometry_screen.log",
+      "elapsed_s": 1.334,
+      "exit_code": 0,
+      "log_sha256": "e082886c755fa5d95313ac75706febe1f1206d2b52c8716c98f65e518a72454a",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-full-metrics.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-full-metrics.json": "7cb0cb6592a77df723c88497ead896a4abeb0933355af5affa7f215dabc20138"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "b33c91996c4884ce3f73a7f5ff5822dee2909e4718f1762f4f0bcfb167985288"
+    },
+    {
+      "id": "adk_relaxed_prepare",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_relaxed_morph.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_relaxed_prepare.log",
+      "elapsed_s": 9.421,
+      "exit_code": 0,
+      "log_sha256": "5ebe4ead378182231101b3dedd0e8ae499fb64e54271cb566dd8bdfd06928012",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\assets\\adk_relaxed_ca.pdb",
+        "<EVIDENCE>\\verification-workspace\\assets\\adk_relaxed_heavy.npz",
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-relaxed-metrics.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\adk_relaxed_ca.pdb": "d8eef088d10d740e2e7cf78f424bac563793995210d05c0b652353a473775a5a",
+        "<EVIDENCE>\\verification-workspace\\assets\\adk_relaxed_heavy.npz": "88d9e41a90af16d8bb60b1f774ac6d80e3e1a4a9a52097a1656bc9909141fc63",
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-relaxed-metrics.json": "4614270f319a19aa005db94cd5abb31d3349b038d3b38df357aa17d366637521"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "a5e45ec9b3010eb95e653481052f99c42c8421933c6f4f959f5a24aaf38660ff"
+    },
+    {
+      "id": "adk_relaxed_validate",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_relaxed_validate.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_relaxed_validate.log",
+      "elapsed_s": 1.335,
+      "exit_code": 0,
+      "log_sha256": "17ff2cf3ecc043cc8e0a2241b999e70540b79da7ac96341b4133b9a039ffbb2e",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-relaxed-validation.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\adk-relaxed-validation.json": "dcce4bc9c47e20ae4a1017ad051b57ee97f4c69020f412867a7401518b56aa2c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "eafadbefc1bfddea5ec875b02c08829a66f103b8b40c084a24eda5f9b6605c90"
+    },
+    {
+      "id": "adk_relaxed_motion",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_relaxed_render.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_relaxed_motion.log",
+      "elapsed_s": 7.506,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          224,
+          54,
+          403,
+          274
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "559114e8e0adedc3c86803b08b21a93c7229943e5c8cfe4c40d2e42f8363af59",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_relaxed_mn.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\adk_relaxed_mn.blend": "11ed3f10f973cbf1354e1bdeb238eb5682929c854486e0c77a3d342a59909dcd"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ee16847ab42759662fc53397dfe7b646e82329d5524a3fa35cdf519feeaed27a"
+    },
+    {
+      "id": "adk_relaxed_motion_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\adk_relaxed\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_relaxed_motion.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_relaxed_motion_encode.log",
+      "elapsed_s": 0.124,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_relaxed_motion.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_relaxed_motion.mp4": "17d8c7e1ff37b6f6b050d4299785ac72850abf6f007334b0f21da266e8948607"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "7d2c53fbc07425adde30feca18282fe8169732d31572c29f54c30fe366033db6"
+    },
+    {
+      "id": "adk_relaxed_motion_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_relaxed_motion.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_relaxed_motion_probe.log",
+      "elapsed_s": 0.042,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "0b1562811fcdd565c158c39d6267af276e64790763d73d3a26eb335e5cc08752"
+    },
+    {
+      "id": "adk_relaxed_motion_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_relaxed_motion.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_relaxed_motion_decode.log",
+      "elapsed_s": 0.051,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "dc2d02bd5bcc1c43660816114c5bb70c6458bd5b4ac2fccdcb78202e1705f8a2"
+    },
+    {
+      "id": "adk_deposited_md",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\f03_trajectory_mn.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_deposited_md.log",
+      "elapsed_s": 7.362,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          150,
+          85,
+          443,
+          302
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "d0ee4b38f49c8e05a71a5e8852a7ed9b80ac9c37421628cff9c217660354c868",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\f03_trajectory.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\f03_trajectory.blend": "6f0731bbac1116cbb20c0c5f1053d4bfefd91543720806e8a8a7ad3251dd6382"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c79dd0f651eb521103166c4655700a09f418135267dc327b0693bf09ac9fb2b5"
+    },
+    {
+      "id": "adk_deposited_md_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\f03_trajectory\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_deposited_md.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_deposited_md_encode.log",
+      "elapsed_s": 0.118,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_deposited_md.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_deposited_md.mp4": "913d40d802164791a85f6a4f0c19fce3682036e53963467c61a59352c5705ae8"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "519a6974bac66f794ce6aea0f233d31c68493881f27d9677c75c35653af14f7c"
+    },
+    {
+      "id": "adk_deposited_md_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_deposited_md.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_deposited_md_probe.log",
+      "elapsed_s": 0.044,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "03c41267a1db6415ba033289240f8c7151c5ebe78f9031c1edfe5a8bce4d1c19"
+    },
+    {
+      "id": "adk_deposited_md_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\adk_deposited_md.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\adk_deposited_md_decode.log",
+      "elapsed_s": 0.056,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "30649516ae00b6a609427cd38c7941921c7509c767a594d1acaaa4f354be941b"
+    },
+    {
+      "id": "chignolin_folding",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\folding_render.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chignolin_folding.log",
+      "elapsed_s": 2.762,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          177,
+          38,
+          459,
+          347
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "99142d865cb3424524aedf7fdc10e1e93ab8ffe073387fd43d678087ac599971",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\chignolin_folding.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\chignolin_folding.blend": "7179a3e404d35f797e53f35f9b4af8fc5f67d6c56b305368c3f14af527d3fac3"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "9899343383c1ef99c0d46bf8a14e328f6edc4f39a238413a6149bc292084a0c5"
+    },
+    {
+      "id": "chignolin_folding_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\chignolin_folding\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\chignolin_folding.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chignolin_folding_encode.log",
+      "elapsed_s": 0.113,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\chignolin_folding.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\chignolin_folding.mp4": "fb1616c2e56ac02fa429e5813cf2d6d77d5f42b4e12f20c1ec59d6cef99abb7c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "88d349c3a3d52bcbe68492e695d0be9aa5f7b5f542c965ff757609ba9a2bbfa5"
+    },
+    {
+      "id": "chignolin_folding_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\chignolin_folding.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chignolin_folding_probe.log",
+      "elapsed_s": 0.043,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "710715032f17d721c4fffcc6081806fd3578839f7ec92ccf900680d36a820b5a"
+    },
+    {
+      "id": "chignolin_folding_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\chignolin_folding.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chignolin_folding_decode.log",
+      "elapsed_s": 0.052,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "933e6d2d8027a84530cfb9858ac8f6bb58a4da4fd5c5a7502c9132fd3545b55e"
+    },
+    {
+      "id": "fixture_scale",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\fixture_render.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\fixture_scale.log",
+      "elapsed_s": 2.971,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          277,
+          80,
+          347,
+          198
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "8757ada37f0b26b33b220363da22f1dca52ee59313fb56222c1a54546fbccc19",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\F04.blend",
+        "<EVIDENCE>\\verification-workspace\\tests\\F05.blend",
+        "<EVIDENCE>\\verification-workspace\\reports\\F04-render.json",
+        "<EVIDENCE>\\verification-workspace\\reports\\F05-render.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\F04-render.json": "34be95f7e6851ca63178ec83333059fe42348f4bc0bb19c4184ed170f1d2e440",
+        "<EVIDENCE>\\verification-workspace\\reports\\F05-render.json": "0ae8474b836b8830412ffb0af51694c462c95849022006fbf3a5712e4ee584de",
+        "<EVIDENCE>\\verification-workspace\\tests\\F04.blend": "23bd9b6eab8d46273062521f591458b10d8d0cd8751f92e979f1e25948e7112f",
+        "<EVIDENCE>\\verification-workspace\\tests\\F05.blend": "eca6d4b9a0eaebc8de43c4564402ef886f1f696c810d05ce7b651288de0541ef"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "4fcda72567a9d8df1ed953aeb8dc506ed2034c63b9c88f3b869e50e4f3447a54"
+    },
+    {
+      "id": "F04_illustrative_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\F04\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\F04_illustrative.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\F04_illustrative_encode.log",
+      "elapsed_s": 0.102,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\F04_illustrative.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\F04_illustrative.mp4": "e9a721a33f14f9e0a677e0c4ff4cfcecdc7654b91a0aecc9657cb3b158eb3cb4"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "89d1232a1d227f46da771e64121c4a287930f5f84303ebf641f71e561a1bef36"
+    },
+    {
+      "id": "F04_illustrative_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\F04_illustrative.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\F04_illustrative_probe.log",
+      "elapsed_s": 0.045,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "3af26ee6af73466114b8f0978b3d86edae7cfe702ffe5f11d3189dcab7a8d6dc"
+    },
+    {
+      "id": "F04_illustrative_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\F04_illustrative.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\F04_illustrative_decode.log",
+      "elapsed_s": 0.141,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "87cbfb74088dcd49e1aeb01f66193ccb93c08e7e919c931bfa1edf6d7cfa2ce9"
+    },
+    {
+      "id": "gala_annotated",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_annotation.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\gala_annotated.log",
+      "elapsed_s": 7.571,
+      "exit_code": 0,
+      "log_sha256": "7605e70690bc39479678a1b61fd8ef440d1fcaa60f89aac9e728ca5d4c0be313",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\gala_annotated.png",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_annotated.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\gala_annotated.png": "c44594acab5816a20dc55b80bfa83c8eb23b2b591db2e4d16a9e38c1054971e8",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_annotated.blend": "dbaebacd56bd760460efc9e2b3e7dfd24d95a465d5d94930b7b55b3d5337eaf9"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "e5d468f5c3d91dc5b9b2d2f906106265adfe1a0ab4f0aa933f84c9bb75ec75db"
+    },
+    {
+      "id": "gala_membrane",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_membrane.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\gala_membrane.log",
+      "elapsed_s": 11.497,
+      "exit_code": 0,
+      "log_sha256": "5122544c5985229a6a826d840aa747ef83f2730fc664a0d0dc15b26726a84a04",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\gala_membrane.png",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_membrane.blend",
+        "<EVIDENCE>\\verification-workspace\\reports\\gala-membrane.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\gala_membrane.png": "e184b42f5e0a8ef904d1e88459f84e49e1e92196290fbb9161c0dd46c72f5735",
+        "<EVIDENCE>\\verification-workspace\\reports\\gala-membrane.json": "88f296be345b8a79fada02e6d80e0c06213381f257c534cffe4214a23006503c",
+        "<EVIDENCE>\\verification-workspace\\tests\\gala_membrane.blend": "0db478229cdefa14c91e242d0b96598a8344e3750c4aeeab2e914be91e2317f4"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "b4fc0fb13f6ae232e0a39aeddb6ed5d756bc35d08002dc6774af226eff321d0f"
+    },
+    {
+      "id": "simularium_conversion",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\simularium\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\simularium_generate.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\simularium_conversion.log",
+      "elapsed_s": 2.309,
+      "exit_code": 0,
+      "log_sha256": "948e14fd2e5f55a3a796d488f72e49727898ae55d86483d05efecdafb2819606",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\assets\\simularium_synthetic.simularium"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\simularium_synthetic.simularium": "79145131e618d7d52e350fbe165719bb6cb36e249a7833840052b8cb6f097889"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ab044189031a257a852bd00f97211819d09b666e3c3c4a249c698c66f64d834e"
+    },
+    {
+      "id": "simularium_viewer",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\webcheck\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\simularium_viewer.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\simularium_viewer.log",
+      "elapsed_s": 25.442,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          465,
+          14,
+          1125,
+          780
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "244213198ad992878e50dac3ea7839f671338defecea4e11ab98b7012cc5c6a8",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\simularium-viewer-status.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\simularium-viewer-status.json": "614ecc4f11dca6c7e4844b360af56dccc92689321c04a5603d6b48e55cd9d78c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "8e6f79ea7edb9ed1d7ec891216b8d5b5d60631b8c8614fd8556198cae1c208d5"
+    },
+    {
+      "id": "simularium_viewer_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\simularium_viewer\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\simularium_viewer.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\simularium_viewer_encode.log",
+      "elapsed_s": 0.142,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\simularium_viewer.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\simularium_viewer.mp4": "14049872fdd6d5ca3a7562dc03c4a98e791e1fcbe315229eb6870ef0bb4f747e"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "80dfefe5dba37d1842ccef13eb4613d76bff94d696d314258287a3db598474aa"
+    },
+    {
+      "id": "simularium_viewer_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\simularium_viewer.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\simularium_viewer_probe.log",
+      "elapsed_s": 0.069,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 800,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "592c6a42fc34316955448961fc994103d110ff740f9f94596482953ad60d13f5",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "83abf007f58c46fa1da7275b8fe8d4a28b774a1b3ac9e39b7670e2a368c0754f"
+    },
+    {
+      "id": "simularium_viewer_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\simularium_viewer.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\simularium_viewer_decode.log",
+      "elapsed_s": 0.065,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "fb54f9bc06d3b99ac5228cb10a911e4b974edbaf21d164a137f7f0c1eddfce4a"
+    },
+    {
+      "id": "molstories_author",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\node.EXE",
+        "<EVIDENCE>\\verification-workspace\\tests\\make_story.cjs"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molstories_author.log",
+      "elapsed_s": 0.134,
+      "exit_code": 0,
+      "log_sha256": "ed03f677c2e2d98c05de54c087562a1cf3de636ffa9fde02f56dc7da6d66d0f7",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\assets\\pass1-ubiquitin.mvstory"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\pass1-ubiquitin.mvstory": "371443b73e0102340687da27c85e1b9da83113d720092b3668a4853416f185f8"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "a1f14477efddb333fd8b353c12739933754ffed32dbfde8f361faeda6a742189"
+    },
+    {
+      "id": "molstories_viewer",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\webcheck\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\molstories_viewer.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molstories_viewer.log",
+      "elapsed_s": 65.756,
+      "exit_code": 0,
+      "validation": {
+        "frames": 24,
+        "first_last_difference_bbox": [
+          33,
+          138,
+          1176,
+          800
+        ],
+        "note": "Pixel change does not establish physical correctness or visual quality."
+      },
+      "log_sha256": "10c4e6db6b870d34bd6944fc21d0c257eb85b75ea79bd2deef94d723ab0ca873",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\molstories-viewer-result.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\molstories-viewer-result.json": "1d25293740dd396a9d8c05eed9d66b6935ea411fb60721b55ca3beeecd0c69b8"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "0a908f58b669a6c0e874dedccef100223ee007ea09ca1ad717e945d57042a253"
+    },
+    {
+      "id": "molstories_viewer_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\molstories_viewer\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\molstories_viewer.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molstories_viewer_encode.log",
+      "elapsed_s": 0.171,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\molstories_viewer.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\molstories_viewer.mp4": "64aec7976ba0e2a309c353f939e9f360ef86052253dfc9979a22881ac00aad03"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c0edd684c58fd4523c87cd1f9b53a9a79387c60f3ca4a54295e3a917c6e62651"
+    },
+    {
+      "id": "molstories_viewer_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\molstories_viewer.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molstories_viewer_probe.log",
+      "elapsed_s": 0.049,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 800,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "592c6a42fc34316955448961fc994103d110ff740f9f94596482953ad60d13f5",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "54dd59351ddfabc34e5f2508b110c268615dc92482ff6e7973e630781d35a6a0"
+    },
+    {
+      "id": "molstories_viewer_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\molstories_viewer.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\molstories_viewer_decode.log",
+      "elapsed_s": 0.067,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "892925cf4f52951ec4a5827212a20e9fbb0ab5fc9bd616230e29f0cc46ba00fa"
+    },
+    {
+      "id": "chimerax_alignment",
+      "status": "passed",
+      "command": [
+        "<EVIDENCE>\\verification-workspace\\software\\chimerax\\{app}\\bin\\ChimeraX.exe",
+        "--nogui",
+        "--exit",
+        "--script",
+        "<EVIDENCE>\\verification-workspace\\tests\\chimerax_alignment.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chimerax_alignment.log",
+      "elapsed_s": 5.089,
+      "exit_code": 0,
+      "log_sha256": "dacfe71341914eea1c64bfcda461f53d36df94a1a600a8edcb1ed34628fc3a9a",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\chimerax-alignment.json",
+        "<EVIDENCE>\\verification-workspace\\tests\\chimerax-aligned.cxs"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\chimerax-alignment.json": "48c9e4cb563bca95313129746a3e5a4ccb3b55c7793ec14a93a72e37c67c0fcb",
+        "<EVIDENCE>\\verification-workspace\\tests\\chimerax-aligned.cxs": "abc027f6d6da3532e0f78cf903bb24ba8b7f722a3b82d6d8b6c79cf764313808"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c34e4fbbaa452a78cdd38d2d74722590af4719004bbe85ff95b7731595f6eda9"
+    },
+    {
+      "id": "chimerax_comparison_image",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\chimerax_comparison_image.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\chimerax_comparison_image.log",
+      "elapsed_s": 0.527,
+      "exit_code": 0,
+      "log_sha256": "17311100e09005b183ce0a970d3a099707361b3162d1116af874ca862af47f9e",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\chimerax-aligned.png"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\chimerax-aligned.png": "069fd3f2391449d82a53ff05b7c82af3ca91ba6ab050e496eaad4c00a70ee31e"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c8cf50d7c455fc55236bde7335164daf1e31c4802a06182bdaa5c2726214df21"
+    },
+    {
+      "id": "amadeus_doctor",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "doctor"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_doctor.log",
+      "elapsed_s": 3.536,
+      "exit_code": 0,
+      "log_sha256": "b173c7c9cba7c92d84d241e3b67f17d1b6dab18a8c53e79704a91545dc8f8570",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "874605a0d1f6fd2c779ad0ab2f9d80f4dc6da12345ba6957c85eb1edf5690e55"
+    },
+    {
+      "id": "amadeus_smoke",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "smoke",
+        "channelrhodopsin"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_smoke.log",
+      "elapsed_s": 39.152,
+      "exit_code": 0,
+      "log_sha256": "4544be67241965f082ce93fb254ea3817874b569cfe746004d3d1b37226a335f",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "111bcf37197a5fbbef8fa9efac4cfea2919fffa724ea3faffc13bd8ff14e4c95"
+    },
+    {
+      "id": "amadeus_lint",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "lint",
+        "examples/channelrhodopsin"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_lint.log",
+      "elapsed_s": 0.304,
+      "exit_code": 0,
+      "log_sha256": "c8bb77798b466652b00e3a271d31ef359dec56d0457af5fa28f508da0a74858c",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "66462ababc2710f9d8d48b4d766b43d8ddff2b9773c024709cca6877c1f98ed9"
+    },
+    {
+      "id": "amadeus_build",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "build",
+        "channelrhodopsin"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_build.log",
+      "elapsed_s": 34.992,
+      "exit_code": 0,
+      "log_sha256": "88527a313dab0a60dd259a0e96812f2f0aeed6d9d00a74d671331338c2a9b567",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\renders\\channelrhodopsin\\build-result.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\renders\\channelrhodopsin\\build-result.json": "d85e29c59730e3616d44c8169fa354be58c8a80499925d5f40e37c0e623220ec"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "227d64069ef562a6e54641103b998dd860e22e76f7cb23ccdf116c13b4e1f829"
+    },
+    {
+      "id": "amadeus_preview",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "preview",
+        "channelrhodopsin",
+        "--frames",
+        "1-24",
+        "--step",
+        "1",
+        "--percent",
+        "25",
+        "--samples",
+        "16"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_preview.log",
+      "elapsed_s": 18.952,
+      "exit_code": 0,
+      "log_sha256": "c67040e1d41891d76ea3981516aeb008d644ff98e5faa6ed2e708944c2c8e7ce",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "e2e559a61c407069e3b29a1a3c41c125551fd8cea1cb0e62dfbc87a88d97ac58"
+    },
+    {
+      "id": "amadeus_motion",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "motion",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\renders\\channelrhodopsin\\preview-03"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_motion.log",
+      "elapsed_s": 0.63,
+      "exit_code": 0,
+      "log_sha256": "22779ff7a7a19f2fc45e73741182a4080f83c82c349775ed5842134c9f0c0613",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "1b164b01c2174ada0d8609bbcc88836884ef8af2b71d86289ccb232f868f635f"
+    },
+    {
+      "id": "amadeus_render",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\repositories\\Molecular_Animation\\pipeline.py",
+        "render",
+        "channelrhodopsin",
+        "--take",
+        "take-97",
+        "--frames",
+        "1-24",
+        "--step",
+        "1",
+        "--percent",
+        "25",
+        "--samples",
+        "16"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_render.log",
+      "elapsed_s": 18.337,
+      "exit_code": 0,
+      "log_sha256": "951f3b9c75c63fa3d530382b652187215eeaeadb031c9f962982a6fbadcea7e8",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "1df174f79c525721b87be391386d1342256f269c2906bbc57481d1a3c9e6dba7"
+    },
+    {
+      "id": "amadeus_channelrhodopsin_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\amadeus-frames\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_channelrhodopsin.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_channelrhodopsin_encode.log",
+      "elapsed_s": 0.142,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_channelrhodopsin.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_channelrhodopsin.mp4": "e68a235fe68a3764d9a89ee8e5f1b68af25be3a2e293b2d2e033c8c9d4a3ae01"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "70cde4ee7c9241288f31a21d9c1fdcb0234929d735ed5afe56f90c79e5aa993d"
+    },
+    {
+      "id": "amadeus_channelrhodopsin_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_channelrhodopsin.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_channelrhodopsin_probe.log",
+      "elapsed_s": 0.043,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 480,
+        "height": 270,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "e27442f971d1601e56adcf95f0cce8e0fdcf0712bd925d263a5ebfb64e170af8",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "3ad00425243f55677de78cf0b59bb2a6928e5d3aff8e439d0ebd68fa5d1bc3f9"
+    },
+    {
+      "id": "amadeus_channelrhodopsin_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_channelrhodopsin.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_channelrhodopsin_decode.log",
+      "elapsed_s": 0.073,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ad0c2bff02404583f8bf2a007c75fa285b6cc510e6313edbea4f0d967e037eaa"
+    },
+    {
+      "id": "cellpack_spheres",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\cellpack\\Scripts\\pack.exe",
+        "-r",
+        "examples/recipes/v2/spheres_in_a_box.json"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\cellpack_spheres.log",
+      "elapsed_s": 22.978,
+      "exit_code": 0,
+      "log_sha256": "029ab9f3c729172ae4015fc7a9a5e80a07f8014f2953bd0d25241ae6279504c6",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\repositories\\cellpack\\out\\spheres_in_a_box\\spheresSST\\results_spheres_in_a_box_default_1.0.0_seed_0.simularium"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\repositories\\cellpack\\out\\spheres_in_a_box\\spheresSST\\results_spheres_in_a_box_default_1.0.0_seed_0.simularium": "237dbf19a02a74abea770255567b010d474610b6a5cb837202aff94e400ff65f"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "36709b5626a8158375ef638c34dbbac7bc9ad6fd21aca3f66e9053deaf494fe2"
+    },
+    {
+      "id": "cellpack_geometry_check",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\cellpack_geometry_check.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\cellpack_geometry_check.log",
+      "elapsed_s": 1.114,
+      "exit_code": 0,
+      "log_sha256": "bce96a37cfe2cc36c5eb43fa714a7f99003efc66ade49ab8defea9caa92cee6c",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\cellpack-geometry.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\cellpack-geometry.json": "f2d87f9186bc47ff6f5587e039cc796b9bfcd7b504b08c163b937fbc0fa54eb2"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "e8e90d7399d0dd1f9a465de3d67ddebe1a1d58809b272b12fcb691bf1bd1c474"
+    },
+    {
+      "id": "cycles_exr_review",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\exr_review.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\cycles_exr_review.log",
+      "elapsed_s": 1.586,
+      "exit_code": 0,
+      "log_sha256": "ccd8382b80025436c3ded4f9a9b488e39ee5e7456c6fe3a5d2d85574b37dd3a6",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\CYCLES_review\\frame_0001.png",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\CYCLES_review\\frame_0002.png",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\CYCLES_review\\frame_0003.png"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\CYCLES_review\\frame_0001.png": "be4fc89d9afd8e4c4ee02066dbb2fe9efb12faf07576fce4df5e80bd0c8f423a",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\CYCLES_review\\frame_0002.png": "4258dd70033a65ba1f4df91711c0e458eb6168f2fe9aa5aa5b468274c7bbcefb",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_benchmark\\CYCLES_review\\frame_0003.png": "3860180539d7c9f8b2d59da0aa28a59773ec3a9a05327111b17089bcfc876f2e"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "a997161ce2f35d4aee309aacbc17da6e5e0ba1b54cb7cfbe747381978fbd20ea"
+    },
+    {
+      "id": "saved_scene_inventory",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\verify_saved_scene.py",
+        "--",
+        "inventory"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\saved_scene_inventory.log",
+      "elapsed_s": 5.575,
+      "exit_code": 0,
+      "log_sha256": "1a9525f25a11b3d8dfb296d597b75b5bbcbc092db2eb833f5982cca05acecf85",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\saved-scene-inventory.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\saved-scene-inventory.json": "2c5aed78fca43c40fc7e85c7aa80ee9e11b9ee322bcb1ea1c5a65b70431a046c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "067289d99f2f9bde3e89ba197ef5c6c8bd87794f1fbd403010541a59d8af085e"
+    },
+    {
+      "id": "saved_scene_rotation",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\verify_saved_scene.py",
+        "--",
+        "rotation"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\saved_scene_rotation.log",
+      "elapsed_s": 1.202,
+      "exit_code": 0,
+      "log_sha256": "7acbd9c91b6583872943329ce62ec441b373a25405e7dbfa2c11a1186ad7f591",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\saved-scene-rotation.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\saved-scene-rotation.json": "f9b44f88bc4d68fbf16b202b9c0e23cf20f32f30c651bf8c255e0d47106a7dd6"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "2f12589b8ceacf0f770ffa33b52ea7e94121e6a6af64b29c96b2275a28409c7e"
+    },
+    {
+      "id": "saved_scene_domains",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\verify_saved_scene.py",
+        "--",
+        "domains"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\saved_scene_domains.log",
+      "elapsed_s": 4.881,
+      "exit_code": 0,
+      "log_sha256": "bc9c447c5752c6812fb3761928f92df0b26740c1947d1de1e46196ab1aac4bbd",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\saved-scene-domains.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\saved-scene-domains.json": "ed00f726ce7edb78a41171917fd9ce2d38c99a7c189cf80d69ea390da8c8b30c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "24e1964ad50996bdec4fe2fc58f5d4ddba55564f7a0e6e2003c592d251d662ef"
+    },
+    {
+      "id": "databpy_reopen",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\databpy_reopen.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\databpy_reopen.log",
+      "elapsed_s": 5.747,
+      "exit_code": 0,
+      "log_sha256": "0152ec079a5f059c58f85370a048dce49ccdeb82923701fffb27163f177d0cf0",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\databpy_diagnostic.png",
+        "<EVIDENCE>\\verification-workspace\\reports\\databpy-reopen.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\databpy_diagnostic.png": "2d9ff42ee475320bbf54045df8d6fa932d3a234cab4f2035dddf2c3182a27994",
+        "<EVIDENCE>\\verification-workspace\\reports\\databpy-reopen.json": "4105cacc4999e83a9ab43cacfd54351d57ba93a8d5237ac235f1f52225de79b8"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "cb9d8be0aa664ad6d7c53329023d9b1309cf7de11ddc86dfec2d9a6871904b8b"
+    },
+    {
+      "id": "production_segment",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\production_segment.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\production_segment.log",
+      "elapsed_s": 124.609,
+      "exit_code": 0,
+      "log_sha256": "0e676b0da8b0938507fe832f52c0951eb39af8e31902f1e5b4131f396d7e19c8",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\molecular-production-segment.json",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_production_segment\\CYCLES\\frame_0024.exr"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\molecular-production-segment.json": "c20cb24448941e7c2f068fe7cacee10777021e5cd049e7207615a88e98dd3ab2",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_production_segment\\CYCLES\\frame_0024.exr": "d98034ff973b30293f05e5c79a6a518a78bf53bcf8196b9327246afa4be4d990"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "363cdeb8ba3d733d3e70309762bdde87f5397ffe388ae0d2a00e1fd82240d2ae"
+    },
+    {
+      "id": "production_segment_review",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\production_segment_review.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\production_segment_review.log",
+      "elapsed_s": 2.565,
+      "exit_code": 0,
+      "log_sha256": "0d87d06785dece2c77af6d9ad4270a7364528350e1b8ff262f6e51eaee46c54b",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_production_segment\\CYCLES_review\\frame_0024.png"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_production_segment\\CYCLES_review\\frame_0024.png": "1381417da24a5c7fa7e9b77cbb3d049f4e266b92cf2ffce04526cbad5d257fd0"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "a8d1c8c6bb831f7e7e934d46a09e9feedd88c1648d5359dc5d2b803d6437f1a9"
+    },
+    {
+      "id": "benchmark_cycles_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\molecular_production_segment\\CYCLES_review\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_cycles.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_cycles_encode.log",
+      "elapsed_s": 0.24,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_cycles.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_cycles.mp4": "028e828a5729488f8482d6160dc015626cc5ad93033d25f95f056213aeba0f54"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "f7a8d781f3d1343c6af29fa83aaf968a13add302867eb83d0e3d7e2c0a5fa92b"
+    },
+    {
+      "id": "benchmark_cycles_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_cycles.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_cycles_probe.log",
+      "elapsed_s": 0.048,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "407cdbca00981ee03e446261c8e18c250663f9ec2a8e40977e41e06ad17bd03a",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "0d45db2aa5651e622031182a07b3d30a8ae638a78db0d80bb7f3695fef4f3f10"
+    },
+    {
+      "id": "benchmark_cycles_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\benchmark_cycles.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\benchmark_cycles_decode.log",
+      "elapsed_s": 0.079,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "2133ca95cd6a93a1c4419126b08d4860a8a2b998db1f60b2f25efeee3a2ab2b8"
+    },
+    {
+      "id": "large_molecular_benchmark",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\large_molecular_benchmark.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\large_molecular_benchmark.log",
+      "elapsed_s": 25.855,
+      "exit_code": 0,
+      "log_sha256": "74d99a049dc35bd3ecd592954b7d233e28075d489677832b965941656e653f1d",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\large-molecular-benchmark.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\benchmarks\\large-molecular-benchmark.json": "1a4a7f76553c09ba562c80b0a226303dae250e93a94e356388062e53400b7870"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "f50a5d45c7af6a43f88644a515e608e687414202269ef88d3a0c086b70de831d"
+    },
+    {
+      "id": "pytest_utilities",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "<EVIDENCE>\\verification-workspace\\tests\\test_pass1_utilities.py",
+        "--junitxml=<EVIDENCE>\\verification-workspace\\reports\\pytest-pass1.xml"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\pytest_utilities.log",
+      "elapsed_s": 2.505,
+      "exit_code": 0,
+      "log_sha256": "851661acdcde1e6d19e89f69d232a28ff226b658255b21317c65d1ba01cf502f",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\pytest-pass1.xml"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\pytest-pass1.xml": "49abff53b44508a765be2943fd3c5140ff5516980fb2ab4daf56160bef5637b9"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "35d24ff19c2dff4c062296a328e5c6ba41955362e78ddab8506cdd5144b2b920"
+    },
+    {
+      "id": "proteinmotion_f03_prepare",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\prepare_proteinmotion_f03.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_f03_prepare.log",
+      "elapsed_s": 2.407,
+      "exit_code": 0,
+      "log_sha256": "2fe12722b92e7b5e3de0bd34023cb279b5a86d3c0526532a4cf3b51d08d32911",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\assets\\f03_proteinmotion.pdb",
+        "<EVIDENCE>\\verification-workspace\\reports\\proteinmotion-f03-source.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\f03_proteinmotion.pdb": "829da32082ea77ab1deaf39a154a195d713f4fe24e56ad74c82309a9b6550e90",
+        "<EVIDENCE>\\verification-workspace\\reports\\proteinmotion-f03-source.json": "7da3d84595329a322e4e4e0f069ebdd8f619a16573e58738d19b25c0607aaed5"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "78dccd3d7acc13cf32ce926794dbd7230079b9dd98771089e69835b0b3adc1f8"
+    },
+    {
+      "id": "proteinmotion_f03",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\proteinmotion\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinmotion_f03.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_f03.log",
+      "elapsed_s": 4.063,
+      "exit_code": 0,
+      "log_sha256": "3308c57d7153d9b4f580d2b91902bef254b5f0e12ef3d4cc084b152dd07bdc24",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_f03.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_f03.mp4": "d09cad5fe8b1b597703f86da6a8dad16883d192e7bdbcf9177aa7deaee6be8d8"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "e7c86becdd214269580d888dedb900dbc99c0e250d1db7de591a3bff7f1c6657"
+    },
+    {
+      "id": "proteinmotion_f03_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinmotion_f03.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_f03_decode.log",
+      "elapsed_s": 0.061,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "4f581f23c4cc20c0027d7f12afe1063ed0684fc49907c95c68f4868ce6ad8e65"
+    },
+    {
+      "id": "proteinmotion_hinge",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\proteinmotion\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinmotion_hinge.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_hinge.log",
+      "elapsed_s": 3.741,
+      "exit_code": 0,
+      "log_sha256": "7418703afaec9c923b5196e0e60ccd5b67f3da80dc2a64d6d4377d06a6dd653b",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_hinge.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_hinge.mp4": "9cf5b740a1321919d3c54adf5fcfdd1e1ee013c6e3458e2db4842ce45242805f"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "53a4028768e4fa531826e4bcaabb8aa6c11be4f68470d7f0ee744b7a0d9b824c"
+    },
+    {
+      "id": "proteinmotion_hinge_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinmotion_hinge.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_hinge_decode.log",
+      "elapsed_s": 0.057,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c9e8937fa70888eaf66b6e936065c14d22372c13a757bd02c84de4425b5e041e"
+    },
+    {
+      "id": "proteinmotion_cycle",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\proteinmotion\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\proteinmotion_cycle.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_cycle.log",
+      "elapsed_s": 3.724,
+      "exit_code": 0,
+      "log_sha256": "ab804c1fa193b82285b0071db70719b080819ed1b0021344c357feb7bbabc370",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_cycle.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\renders\\proteinmotion_cycle.mp4": "f3e0f059fc48ef93a2b0a0213a5cddd24dec0bf3d5085c418fb3fb23a957a68f"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "86f6e59bf64182b406698de9dd2d7f520ffb238e187309b9b7db83d8a841e9e9"
+    },
+    {
+      "id": "proteinmotion_cycle_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\proteinmotion_cycle.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\proteinmotion_cycle_decode.log",
+      "elapsed_s": 0.066,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "cd5d1fcce9f0112afabd67ff1162833b2bed5bd62f0aced98980ee8826d35c37"
+    },
+    {
+      "id": "amadeus_challenges_prepare",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_challenges_prepare.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_challenges_prepare.log",
+      "elapsed_s": 1.715,
+      "exit_code": 0,
+      "log_sha256": "0294a4421f5a2ef498e66dafef45130c7e1fc69d98acb767e4b2fde83e810193",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\amadeus-challenges.json",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_hinge.npz",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_morph.npz",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_f03.npz",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_cycle.npz"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_cycle.npz": "deb244305ebc2528f2daab6e680c23668a0aac5d65e34cfd30550fc958ee2ece",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_f03.npz": "063543fee4dc2491278b2f03883e5180537c570ada26d3f0f4f90cc1388fa1c7",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_hinge.npz": "b305e629f68e7b6a7efaa96de175ef27edf8b9eff2a14b3feaa98683b0f242c5",
+        "<EVIDENCE>\\verification-workspace\\assets\\amadeus_morph.npz": "7cb918124db32ddf7b9a6954dd4ff8cb9b90b1818764219d98dcbf478717b01c",
+        "<EVIDENCE>\\verification-workspace\\reports\\amadeus-challenges.json": "13e036d0182c691336be876632475071542845316cd49d006ad52bf12b8f521f"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "cdd194b1702bd83832b4c12dc0aba17819e15d026d6556344fee04a0b08e674a"
+    },
+    {
+      "id": "amadeus_challenges_render",
+      "status": "passed",
+      "command": [
+        "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+        "-b",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_challenges_render.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_challenges_render.log",
+      "elapsed_s": 6.258,
+      "exit_code": 0,
+      "log_sha256": "5db1c1791627335c7f9023643b3918e87d7a87ce9ef0fd39a2b99d5578d4c60a",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_hinge.blend",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_morph.blend",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_f03.blend",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_cycle.blend"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_cycle.blend": "90a1ed0714abe33b13155a1e79c34e5ce965d9cc0679284027e8049836a8f846",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_f03.blend": "6464cfdc2e098a7c7e37717b28703e2103aa3f4bb4c4cd41a3a78c4499ba6c06",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_hinge.blend": "83fffe317859657e3752a07357cae836cfedee5af3346fc0c2091e1814bcfd3d",
+        "<EVIDENCE>\\verification-workspace\\tests\\amadeus_morph.blend": "e0d5e6c76528bc431acba1931d52168f39156a6c044e2ca3713c34ffc973efa1"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "4aee08d45e578aa7436fe1c3a0efc983031bca2c7e32b86fa10123dff518b23a"
+    },
+    {
+      "id": "amadeus_hinge_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\amadeus_hinge\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_hinge.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_hinge_encode.log",
+      "elapsed_s": 0.102,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_hinge.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_hinge.mp4": "c4a23dea8235883ee7fcb43a5976a3546c74fec6b9e8816740212999e218ae49"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "18389eb4d857585d528b13a6f8df60b93056e7ce746967535c593b25cdd62437"
+    },
+    {
+      "id": "amadeus_hinge_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_hinge.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_hinge_probe.log",
+      "elapsed_s": 0.047,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "b3a3643b8e034f5a81c2757d7f5e376b07afecf36d9c288846b47d3db6d19506"
+    },
+    {
+      "id": "amadeus_hinge_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_hinge.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_hinge_decode.log",
+      "elapsed_s": 0.053,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "6a2d30989d908a18d31df3c035af8e7ba25c20e3ffa070d244c0c6137c53fea2"
+    },
+    {
+      "id": "amadeus_morph_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\amadeus_morph\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_morph.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_morph_encode.log",
+      "elapsed_s": 0.101,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_morph.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_morph.mp4": "2f6a44151faca9a2e0f40317376a6a59806c570ef89709748cdcbcd9bfa97c3c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "bbf7470dde34670525590554e0f2390bcc7f3e345c54a8348990624e64e03854"
+    },
+    {
+      "id": "amadeus_morph_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_morph.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_morph_probe.log",
+      "elapsed_s": 0.045,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "57567d64aa4b1caf1a7fbc5ee2f2ae2824a98ac2b1ddb3e364e09842ad92e348"
+    },
+    {
+      "id": "amadeus_morph_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_morph.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_morph_decode.log",
+      "elapsed_s": 0.056,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "5883b713ec3240cac3bc0a134bd4567d16524b3ff11958a42250981ba32c7fdd"
+    },
+    {
+      "id": "amadeus_f03_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\amadeus_f03\\frame_%04d.png",
+        "-frames:v",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_f03.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_f03_encode.log",
+      "elapsed_s": 0.109,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_f03.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_f03.mp4": "9995de9e0cfa4b0bca605fe5970da7e7ded3b24e44313e37cf3f95e1bd27ed4e"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "f82a87a025ccdceaa00c0c5210afee1e1564c97a4ef0548df0a13ad1fc5b64b8"
+    },
+    {
+      "id": "amadeus_f03_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_f03.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_f03_probe.log",
+      "elapsed_s": 0.044,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "24"
+      },
+      "log_sha256": "24446fde5c6ae25d8c9f1a584621b5a707ca07aebc945af9201835d162602249",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "aa7549ab9192f513fa7e8cc21534d83198d0ec06088a955aef9f3081d12692f7"
+    },
+    {
+      "id": "amadeus_f03_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_f03.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_f03_decode.log",
+      "elapsed_s": 0.056,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "ca972cba5c2fac41ac90ad86904ece7840862e5c90b1d6b43a0098719324940d"
+    },
+    {
+      "id": "amadeus_cycle_encode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-y",
+        "-framerate",
+        "24",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\renders\\amadeus_cycle\\frame_%04d.png",
+        "-frames:v",
+        "96",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-an",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_cycle.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_cycle_encode.log",
+      "elapsed_s": 0.172,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_cycle.mp4"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_cycle.mp4": "448271b560f17eb4c4cf099df762a81106a75578477552303703b31a84bda15a"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "116a844aa78ef18796904f3963e1d2f57318b1c2e8391dcd264fbad4bbb52be7"
+    },
+    {
+      "id": "amadeus_cycle_probe",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffprobe.EXE",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=codec_name,width,height,avg_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_cycle.mp4"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_cycle_probe.log",
+      "elapsed_s": 0.045,
+      "exit_code": 0,
+      "validation": {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "96"
+      },
+      "log_sha256": "7425ea4e3a0c246e05310f304b85e6a4224d123ff06e180e62e23376190c78df",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "104b5b53534c9d9ef37610d5302cf961c24ef55adb9b9e44262614720cf711d8"
+    },
+    {
+      "id": "amadeus_cycle_decode",
+      "status": "passed",
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+        "-v",
+        "error",
+        "-i",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\videos\\amadeus_cycle.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\amadeus_cycle_decode.log",
+      "elapsed_s": 0.06,
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_outputs": [],
+      "output_hashes": {},
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "530b2fc1b15f8d62d18b69f3fa2f522b76b636045766ec251e99365f2d4e48e2"
+    },
+    {
+      "id": "video_audit",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\video_audit.py",
+        "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\video_audit.log",
+      "elapsed_s": 2.884,
+      "exit_code": 0,
+      "log_sha256": "9b2e841181254fd7e0b9c2d6ae8709ea3ed1241891ff5174fad308c6b7a6ce44",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\video-audit.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\video-audit.json": "d454932185e0a650b82e1f7f9adc55931c13a28310c21c7b009c1b6dd4ae11bb"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "c3f1477e973593382248a29584608ae87c5f12045afe5f9f59916fd08ec81020"
+    },
+    {
+      "id": "visual_review_montage",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\review_montage.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\visual_review_montage.log",
+      "elapsed_s": 0.974,
+      "exit_code": 0,
+      "log_sha256": "352074a522f5a0a546de14ea2bcc76a379264572f478c256aa6418f201a51f66",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\visual_review\\folding.png"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\visual_review\\folding.png": "18db9f6302bd14720766de5085eaa81579c49adf8487f206bec0252faed1182b"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "8505c91c9153ca0513f63793d4549be7685126dc59845f1edebdf5bf030efad7"
+    },
+    {
+      "id": "visual_contact_sheets",
+      "status": "passed",
+      "command": [
+        "<BASELINE>\\environments\\science\\Scripts\\python.exe",
+        "<EVIDENCE>\\verification-workspace\\tests\\review_sheets.py"
+      ],
+      "log": "<EVIDENCE>\\verification-workspace\\runs\\20261215-161940-113161\\logs\\visual_contact_sheets.log",
+      "elapsed_s": 4.23,
+      "exit_code": 0,
+      "log_sha256": "ec5eff33ade21a97bc5a9d5e24365328010008e2922b0cee45d4d518e22a2366",
+      "expected_outputs": [
+        "<EVIDENCE>\\verification-workspace\\reports\\frame-review-metrics.json"
+      ],
+      "output_hashes": {
+        "<EVIDENCE>\\verification-workspace\\reports\\frame-review-metrics.json": "e180b5183f109fb7a2f678444962576625f167aa14efa646d4c4af50a877a43c"
+      },
+      "reuse_decision": "no eligible previous pass",
+      "fingerprint_sha256": "fb62e2b9a4dacbe7725882be7ebfb9ab4d5083e218911a958d23d02fa8dc9a35"
+    },
+    {
+      "id": "human_visual_approval",
+      "status": "not_verified",
+      "reason": "Human approval remains separate from automated checks and assistant inspection. See PASS1_FINAL_REVIEW.md."
+    }
+  ],
+  "raw_results_sha256": "6d35701d6d0a83480c6e8f98d4cc3f5b05c7f705b13768cef16079da2d55aa37",
+  "note": "Full input inventories and logs remain in the external evidence directory."
+}

@@ -4,7 +4,7 @@ import json
 import numpy as np
 from chimerax.core.commands import run
 from chimerax.atomic import AtomicStructure
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 def q(p): return '"' + p.as_posix() + '"'
 run(session,"open "+q(P/"assets"/"4AKE.cif"))
 run(session,"open "+q(P/"assets"/"1AKE.cif"))

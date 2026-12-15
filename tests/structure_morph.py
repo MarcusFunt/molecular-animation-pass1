@@ -2,7 +2,7 @@ from Bio.PDB import PDBParser, MMCIFParser, Superimposer
 from pathlib import Path
 import numpy as np, json
 from scipy.spatial.distance import pdist
-base=Path(r'D:\projects\molecular-animation\pass1')
+base=Path(__file__).resolve().parents[1]
 pdb=PDBParser(QUIET=True).get_structure('u',str(base/'assets/1UBQ.pdb'))
 cif=MMCIFParser(QUIET=True).get_structure('u',str(base/'assets/1UBQ.cif'))
 def count(s): return len(list(s.get_atoms())),len(list(s.get_residues())),[c.id for c in s.get_chains()]

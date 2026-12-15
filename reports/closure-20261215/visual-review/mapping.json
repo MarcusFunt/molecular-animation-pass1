@@ -1,0 +1,678 @@
+{
+  "scope": "One row per unique video hash, sampled first, middle and last decoded frames. Duplicate paths share content.",
+  "reviewer": "Assistant",
+  "date": "2026-12-15",
+  "full_speed_human_review": "not inspected",
+  "records": [
+    {
+      "sha256": "c6a99fcdf1268bc4c0b3d87ccddbe228785064e384d8a5ce00c7cf849c4b3f55",
+      "paths": [
+        "renders/adk_morph.mp4",
+        "runs/20261215-110022/videos/adk_morph.mp4",
+        "runs/20261215-110227/videos/adk_morph.mp4",
+        "runs/20261215-115735/videos/adk_morph.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-01.png",
+      "sheet_sha256": "e8acc4e44f1b894db5149a5011bf15e859d2535d365da8321ac9a982cec37990",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "c42634ed0e484f7c6b3dd1b6ac383a18bf6a227bbd60b7a711af59b13d556fa2",
+      "paths": [
+        "renders/proteinmotion.mp4",
+        "runs/20261215-110022/videos/proteinmotion.mp4",
+        "runs/20261215-110227/videos/proteinmotion.mp4",
+        "runs/20261215-115735/videos/proteinmotion.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-01.png",
+      "sheet_sha256": "e8acc4e44f1b894db5149a5011bf15e859d2535d365da8321ac9a982cec37990",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "f3e0f059fc48ef93a2b0a0213a5cddd24dec0bf3d5085c418fb3fb23a957a68f",
+      "paths": [
+        "renders/proteinmotion_cycle.mp4",
+        "runs/20261215-115735/videos/proteinmotion_cycle.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        47,
+        95
+      ],
+      "sheet": "page-01.png",
+      "sheet_sha256": "e8acc4e44f1b894db5149a5011bf15e859d2535d365da8321ac9a982cec37990",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "d09cad5fe8b1b597703f86da6a8dad16883d192e7bdbcf9177aa7deaee6be8d8",
+      "paths": [
+        "renders/proteinmotion_f03.mp4",
+        "runs/20261215-115735/videos/proteinmotion_f03.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-01.png",
+      "sheet_sha256": "e8acc4e44f1b894db5149a5011bf15e859d2535d365da8321ac9a982cec37990",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "9cf5b740a1321919d3c54adf5fcfdd1e1ee013c6e3458e2db4842ce45242805f",
+      "paths": [
+        "renders/proteinmotion_hinge.mp4",
+        "runs/20261215-115735/videos/proteinmotion_hinge.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-02.png",
+      "sheet_sha256": "a9f3560bdb8550ef91e012d842a22c584a3dc0137afb87a343d8046c43c0524b",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "281c7114e83664965cb36338a420949bc546db30a9f37fee5a43ae398dd6361b",
+      "paths": [
+        "renders/proteinmotion_morph.mp4",
+        "runs/20261215-115735/videos/proteinmotion_morph.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-02.png",
+      "sheet_sha256": "a9f3560bdb8550ef91e012d842a22c584a3dc0137afb87a343d8046c43c0524b",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "7269027e9ccf938a2d9453df05cd5956c09c1c684fce854c9d9381c3828c0874",
+      "paths": [
+        "renders/workbench-test.mp4",
+        "runs/20261215-110022/videos/workbench.mp4",
+        "runs/20261215-110227/videos/workbench.mp4",
+        "runs/20261215-115735/videos/workbench.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-02.png",
+      "sheet_sha256": "a9f3560bdb8550ef91e012d842a22c584a3dc0137afb87a343d8046c43c0524b",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "ee720b64a6b214a81558535840c0fd3c3f9a1a1d8357857f16fc44f6c2e2341b",
+      "paths": [
+        "runs/20261215-110022/videos/openmm_trajectory.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        4,
+        9
+      ],
+      "sheet": "page-02.png",
+      "sheet_sha256": "a9f3560bdb8550ef91e012d842a22c584a3dc0137afb87a343d8046c43c0524b",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "51b7d6c4e8b410c638559943477cd263a7b43e2f231b34362d56d788d986d90b",
+      "paths": [
+        "runs/20261215-110022/videos/proteinblender_domain.mp4",
+        "runs/20261215-110227/videos/proteinblender_domain.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-03.png",
+      "sheet_sha256": "f1522532ea11f9fb08fb3b5c3f656a55666dfc80692ef0b2b67caf6862bfbfc8",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "0443d8e15e5ef3becbe02562a0e98afd9c0a41c80dc83b355795335bb70f8827",
+      "paths": [
+        "runs/20261215-110227/videos/openmm_trajectory.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        4,
+        9
+      ],
+      "sheet": "page-03.png",
+      "sheet_sha256": "f1522532ea11f9fb08fb3b5c3f656a55666dfc80692ef0b2b67caf6862bfbfc8",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "e9a721a33f14f9e0a677e0c4ff4cfcecdc7654b91a0aecc9657cb3b158eb3cb4",
+      "paths": [
+        "runs/20261215-115735/videos/F04_illustrative.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-03.png",
+      "sheet_sha256": "f1522532ea11f9fb08fb3b5c3f656a55666dfc80692ef0b2b67caf6862bfbfc8",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "913d40d802164791a85f6a4f0c19fce3682036e53963467c61a59352c5705ae8",
+      "paths": [
+        "runs/20261215-115735/videos/adk_deposited_md.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-03.png",
+      "sheet_sha256": "f1522532ea11f9fb08fb3b5c3f656a55666dfc80692ef0b2b67caf6862bfbfc8",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "17d8c7e1ff37b6f6b050d4299785ac72850abf6f007334b0f21da266e8948607",
+      "paths": [
+        "runs/20261215-115735/videos/adk_relaxed_motion.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-04.png",
+      "sheet_sha256": "8e56cbcedc792af1bae0778eeaf3ef35479eb99b71f56855c9590e00dd7c20c9",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "3f2ddb84a588a2c4b0641e4d9862ddb28c8d3b08a93089c40f212cc1dff2b9fb",
+      "paths": [
+        "runs/20261215-115735/videos/amadeus_channelrhodopsin.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-04.png",
+      "sheet_sha256": "8e56cbcedc792af1bae0778eeaf3ef35479eb99b71f56855c9590e00dd7c20c9",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "448271b560f17eb4c4cf099df762a81106a75578477552303703b31a84bda15a",
+      "paths": [
+        "runs/20261215-115735/videos/amadeus_cycle.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        47,
+        95
+      ],
+      "sheet": "page-04.png",
+      "sheet_sha256": "8e56cbcedc792af1bae0778eeaf3ef35479eb99b71f56855c9590e00dd7c20c9",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "9995de9e0cfa4b0bca605fe5970da7e7ded3b24e44313e37cf3f95e1bd27ed4e",
+      "paths": [
+        "runs/20261215-115735/videos/amadeus_f03.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-04.png",
+      "sheet_sha256": "8e56cbcedc792af1bae0778eeaf3ef35479eb99b71f56855c9590e00dd7c20c9",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "c4a23dea8235883ee7fcb43a5976a3546c74fec6b9e8816740212999e218ae49",
+      "paths": [
+        "runs/20261215-115735/videos/amadeus_hinge.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-05.png",
+      "sheet_sha256": "c62afd2caf6923abd36833eaab8fbede888bee55943d4ba5c5cf75894d8d57cd",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "2f6a44151faca9a2e0f40317376a6a59806c570ef89709748cdcbcd9bfa97c3c",
+      "paths": [
+        "runs/20261215-115735/videos/amadeus_morph.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-05.png",
+      "sheet_sha256": "c62afd2caf6923abd36833eaab8fbede888bee55943d4ba5c5cf75894d8d57cd",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "aacefddf24ff049c20210008f7f9fb1e8a170dc6d62b87d72d815b38b67366bd",
+      "paths": [
+        "runs/20261215-115735/videos/benchmark_cycles.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-05.png",
+      "sheet_sha256": "c62afd2caf6923abd36833eaab8fbede888bee55943d4ba5c5cf75894d8d57cd",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "1b6b25aa9e72697497f7468021b146361053cb1071e3c571857e611c431af695",
+      "paths": [
+        "runs/20261215-115735/videos/benchmark_eevee.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        47
+      ],
+      "sheet": "page-05.png",
+      "sheet_sha256": "c62afd2caf6923abd36833eaab8fbede888bee55943d4ba5c5cf75894d8d57cd",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "569ed7614c696370303d867e769fc122fbc58e7cf6a769c3ead7e9f9525bed7b",
+      "paths": [
+        "runs/20261215-115735/videos/benchmark_workbench.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        47
+      ],
+      "sheet": "page-06.png",
+      "sheet_sha256": "87cd4c8c2cff7e8c8b91a89aa5de8ebc31d70a3d602a8d6bbe3683171a15a84c",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "fb1616c2e56ac02fa429e5813cf2d6d77d5f42b4e12f20c1ec59d6cef99abb7c",
+      "paths": [
+        "runs/20261215-115735/videos/chignolin_folding.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-06.png",
+      "sheet_sha256": "87cd4c8c2cff7e8c8b91a89aa5de8ebc31d70a3d602a8d6bbe3683171a15a84c",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "1e8f307010621740cfc64503b43c13303c3c06f23df5cc74f6ea63e826cdf94e",
+      "paths": [
+        "runs/20261215-115735/videos/mechanical_cycle.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        47,
+        95
+      ],
+      "sheet": "page-06.png",
+      "sheet_sha256": "87cd4c8c2cff7e8c8b91a89aa5de8ebc31d70a3d602a8d6bbe3683171a15a84c",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "db14a86ab79fb2cff6c3f8f4ef7427dcae4fb3c46054320c8ba207725f2199f5",
+      "paths": [
+        "runs/20261215-115735/videos/molstories_viewer.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-06.png",
+      "sheet_sha256": "87cd4c8c2cff7e8c8b91a89aa5de8ebc31d70a3d602a8d6bbe3683171a15a84c",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "a172da058984596db15a1f15f570c04bfb103b138ddb834574ce205ba0fac425",
+      "paths": [
+        "runs/20261215-115735/videos/nodebpy_animation.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-07.png",
+      "sheet_sha256": "143973ac2ff9c87237617e7046344bfcf402fe77efd485bd8322a1904a4f7bcf",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "f45c474ec16a1f272b1093d8fc6fff4913b02827ba95b97cbdf3275879ae58fe",
+      "paths": [
+        "runs/20261215-115735/videos/openmm_trajectory.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        4,
+        9
+      ],
+      "sheet": "page-07.png",
+      "sheet_sha256": "143973ac2ff9c87237617e7046344bfcf402fe77efd485bd8322a1904a4f7bcf",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "0cbd0a5da58bf10fab51e08ce2597e045023713d0b688d8d0ef8bbe56e81118b",
+      "paths": [
+        "runs/20261215-115735/videos/proteinblender_domain.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-07.png",
+      "sheet_sha256": "143973ac2ff9c87237617e7046344bfcf402fe77efd485bd8322a1904a4f7bcf",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "89e7053b50bc63ab5f33aceb34ce486c8765359d70af7f7c4974ccbfc2576af7",
+      "paths": [
+        "runs/20261215-115735/videos/proteinblender_morphset.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-07.png",
+      "sheet_sha256": "143973ac2ff9c87237617e7046344bfcf402fe77efd485bd8322a1904a4f7bcf",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "066bb3f5184d2d655ba0118083d21974c7af48c425e4d6349da6254bb1617a63",
+      "paths": [
+        "runs/20261215-115735/videos/simularium_viewer.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        11,
+        23
+      ],
+      "sheet": "page-08.png",
+      "sheet_sha256": "9c5c3f448347a2c6ccacbaa6ccbe693a280d0da990d1060bf6487c67c5af326a",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Historical diagnostic view. Small subjects or sparse point displays limit presentation detail. Retained as historical evidence."
+    },
+    {
+      "sha256": "847d1890a6e0e6285aca14082b6d8f229af55255cf8e56fc06a0b367d923fa87",
+      "paths": [
+        "visual_improvements/deliverables/adk_constrained.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-08.png",
+      "sheet_sha256": "9c5c3f448347a2c6ccacbaa6ccbe693a280d0da990d1060bf6487c67c5af326a",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    },
+    {
+      "sha256": "a86f0ec5ae72b3d5aa9b9e70511a9afaea3550975509f93f6cff593cf5538756",
+      "paths": [
+        "visual_improvements/deliverables/adk_constrained_side.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-08.png",
+      "sheet_sha256": "9c5c3f448347a2c6ccacbaa6ccbe693a280d0da990d1060bf6487c67c5af326a",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    },
+    {
+      "sha256": "acb34b34c93a11d15314391d9492ea95f679bb6abda585cd6cca734e7e800059",
+      "paths": [
+        "visual_improvements/deliverables/adk_dims.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-08.png",
+      "sheet_sha256": "9c5c3f448347a2c6ccacbaa6ccbe693a280d0da990d1060bf6487c67c5af326a",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    },
+    {
+      "sha256": "9473f71dd83c4b85a33077a974a010de382ed555904cb74b33c788b80d8e6d53",
+      "paths": [
+        "visual_improvements/deliverables/adk_dims_side.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-09.png",
+      "sheet_sha256": "801637d664de2e5c97ea7605bb77f6e248ba1304f90ec5574616b683fb828dca",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    },
+    {
+      "sha256": "a714869d6b9f811f708de2c59db0a6adc249fbfc5a9435b190dad1c2077d7846",
+      "paths": [
+        "visual_improvements/deliverables/adk_linear.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-09.png",
+      "sheet_sha256": "801637d664de2e5c97ea7605bb77f6e248ba1304f90ec5574616b683fb828dca",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Retained failure example. The graph exposes distortion that the silhouette can hide."
+    },
+    {
+      "sha256": "fdaf35ed404e1a95c96507502bc601a1029aa53807a8910377e59da704fe2035",
+      "paths": [
+        "visual_improvements/deliverables/assembly_orbit.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-09.png",
+      "sheet_sha256": "801637d664de2e5c97ea7605bb77f6e248ba1304f90ec5574616b683fb828dca",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Static assembly remains visible across the sampled orbit."
+    },
+    {
+      "sha256": "00428c7a9e48fbfcca5122d27cd050a7e8d280a9061d53e4631ce7da698855a8",
+      "paths": [
+        "visual_improvements/deliverables/chignolin.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-09.png",
+      "sheet_sha256": "801637d664de2e5c97ea7605bb77f6e248ba1304f90ec5574616b683fb828dca",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    },
+    {
+      "sha256": "845e24e718545ec0ca37060ca8bb0d62a5b2ba666c7b45fd59eb90add7f33ac0",
+      "paths": [
+        "visual_improvements/deliverables/f02_molecularnodes.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-10.png",
+      "sheet_sha256": "7ee8f48718c9ef7f543378129d9e5f9652b339270afcb76185ac7085ac8aec24",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Sparse C-alpha points show the modeled transition. The display is useful for replay validation and limited for surface interpretation."
+    },
+    {
+      "sha256": "111670336ab233ccf6dbdca64eb4bc9fc48b561a9639e509325405bcc599f32d",
+      "paths": [
+        "visual_improvements/deliverables/openmm_amplified.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-10.png",
+      "sheet_sha256": "7ee8f48718c9ef7f543378129d9e5f9652b339270afcb76185ac7085ac8aec24",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Subject remains in frame. Endpoint continuity was additionally checked using consecutive frames and numerical validation."
+    },
+    {
+      "sha256": "2f7ed631a2bf3ee544893efbf27f7f1a4abc5532d7dec6740cd70234ac5f33fa",
+      "paths": [
+        "visual_improvements/deliverables/prody_mode.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-10.png",
+      "sheet_sha256": "7ee8f48718c9ef7f543378129d9e5f9652b339270afcb76185ac7085ac8aec24",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    },
+    {
+      "sha256": "530f50a7b92d15f48c495fbafcc31e9aab778df18469cb97f6582c1cffe47aaf",
+      "paths": [
+        "visual_improvements/deliverables/proteinblender_controllers.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        23,
+        46
+      ],
+      "sheet": "page-10.png",
+      "sheet_sha256": "7ee8f48718c9ef7f543378129d9e5f9652b339270afcb76185ac7085ac8aec24",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Colored domains and labeled pivots are visible. Linker plot is explicitly unconstrained. Consecutive native frames were also inspected."
+    },
+    {
+      "sha256": "869a472494504cf1e14c00a8e659ea2fb7715bb127e863eed1264f5bce33956d",
+      "paths": [
+        "visual_improvements/deliverables/rotor_contact.mp4"
+      ],
+      "frame_indices_zero_based": [
+        0,
+        47,
+        95
+      ],
+      "sheet": "page-11.png",
+      "sheet_sha256": "9056d58ac7c0f153fde4d33f5c7e59e668508a37b5ab61fd780495cf701d2e78",
+      "technical_review": "Sampled frames inspected by assistant on 2026-12-15",
+      "artistic_approval": "not inspected",
+      "finding": "Diagnostic subject and explanatory overlays were visible in the sampled frames."
+    }
+  ]
+}

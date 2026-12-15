@@ -1,0 +1,22 @@
+{
+  "source": "<EVIDENCE>\\verification-workspace-final\\repositories\\cellpack\\out\\spheres_in_a_box\\spheresSST\\results_spheres_in_a_box_default_1.0.0_seed_0.simularium",
+  "count": 585,
+  "box_size": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "units": {
+    "magnitude": 1.0,
+    "name": "nm"
+  },
+  "minimum_center_margin": 0.10176692108973384,
+  "fully_contained_in_original_box": 430,
+  "minimum_surface_margin_original_box": -19.70272428361536,
+  "original_box_crossing_count": 155,
+  "minimum_surface_gap": 0.00029804130140220764,
+  "overlapping_pairs": 0,
+  "display_padding_each_side": 20.0,
+  "minimum_padded_surface_margin": 0.29727571638463957,
+  "limitation": "The example constrains centers to the original box. Some spheres cross its faces."
+}

@@ -1,0 +1,7 @@
+{
+  "period_seconds": 2,
+  "cycles": 2,
+  "fps": 24,
+  "boundary_error": 7.105427357601002e-15,
+  "classification": "rigid rotation; contact tested separately in Blender rotor"
+}

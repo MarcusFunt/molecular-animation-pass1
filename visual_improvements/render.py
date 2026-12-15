@@ -132,6 +132,11 @@ bpy.ops.object.camera_add(location=c+normal*60)
 cam=bpy.context.object;cam.rotation_mode='QUATERNION';cam.rotation_quaternion=rot
 cam.data.type='ORTHO';cam.data.ortho_scale=max(xmax-xmin,(ymax-ymin)*16/9)*1.25
 cam.data.clip_end=250;scene.camera=cam
+if kind=='rig':
+    from bpy_extras.object_utils import world_to_camera_view
+    bpy.context.view_layer.update()
+    pivots=[world_to_camera_view(scene,cam,Vector(p)*.1) for p in data['rig']['pivots']]
+    (out/'pivot-projection.json').write_text(json.dumps([[p.x,p.y] for p in pivots]),encoding='utf-8')
 for pos,power,size,col in [
     (normal*18+up*10-right*8,1800,12,(.72,.87,1)),
     (normal*12-up*5+right*12,1400,10,(1,.72,.44)),
@@ -151,6 +156,9 @@ scene.render.image_settings.file_format='PNG';scene.render.fps=24
 scene.frame_start=1;scene.frame_end=47
 scene.frame_set(1)
 bpy.ops.wm.save_as_mainfile(filepath=str(out/(kind+'.blend')))
+if '--scene-only' in args:
+    print('SCENE_SAVED', kind, flush=True)
+    raise SystemExit(0)
 times=[]
 for f in range(1,48):
     scene.frame_set(f);scene.render.filepath=str(out/f'frame_{f:04d}.png')

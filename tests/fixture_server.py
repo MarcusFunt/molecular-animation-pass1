@@ -1,6 +1,6 @@
 from http.server import BaseHTTPRequestHandler,HTTPServer
 from pathlib import Path
-P=Path(r'D:\projects\molecular-animation\pass1')/'assets'
+P=Path(__file__).resolve().parents[1]/'assets'
 class Handler(BaseHTTPRequestHandler):
  def do_GET(self):
   name=self.path.split('?')[0].lstrip('/')

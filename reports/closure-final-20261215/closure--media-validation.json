@@ -1,0 +1,1091 @@
+{
+  "run": "<EVIDENCE>\\closure",
+  "clips": {
+    "openmm": {
+      "status": "passed",
+      "stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 24064,
+        "duration": "1.958333",
+        "bit_rate": "1263748",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "47",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc62.28.100 libx264"
+        }
+      },
+      "decoded": true,
+      "viewport_min_fraction": 0.1644945987654321,
+      "viewport_edge_frames": [],
+      "viewport_frames": [
+        {
+          "foreground_fraction": 0.1644945987654321,
+          "bounds_px": [
+            165,
+            33,
+            805,
+            480
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16457561728395062,
+          "bounds_px": [
+            165,
+            34,
+            804,
+            480
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16467399691358026,
+          "bounds_px": [
+            165,
+            34,
+            804,
+            481
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16477237654320986,
+          "bounds_px": [
+            164,
+            34,
+            803,
+            481
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16503086419753085,
+          "bounds_px": [
+            164,
+            34,
+            803,
+            482
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16511381172839507,
+          "bounds_px": [
+            164,
+            34,
+            802,
+            482
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16496527777777778,
+          "bounds_px": [
+            163,
+            34,
+            802,
+            482
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16489583333333332,
+          "bounds_px": [
+            162,
+            34,
+            802,
+            482
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16497685185185185,
+          "bounds_px": [
+            162,
+            35,
+            802,
+            482
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16528549382716048,
+          "bounds_px": [
+            161,
+            35,
+            802,
+            482
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1657079475308642,
+          "bounds_px": [
+            160,
+            35,
+            802,
+            483
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16576774691358026,
+          "bounds_px": [
+            159,
+            36,
+            802,
+            483
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16579668209876544,
+          "bounds_px": [
+            158,
+            36,
+            802,
+            484
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16591435185185185,
+          "bounds_px": [
+            157,
+            37,
+            801,
+            485
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16603780864197532,
+          "bounds_px": [
+            157,
+            37,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16621527777777778,
+          "bounds_px": [
+            156,
+            38,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16658950617283952,
+          "bounds_px": [
+            155,
+            38,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16693479938271605,
+          "bounds_px": [
+            154,
+            38,
+            801,
+            487
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16724729938271604,
+          "bounds_px": [
+            154,
+            38,
+            801,
+            487
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16765239197530865,
+          "bounds_px": [
+            153,
+            38,
+            800,
+            487
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16786458333333334,
+          "bounds_px": [
+            152,
+            38,
+            800,
+            487
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16826003086419752,
+          "bounds_px": [
+            152,
+            37,
+            801,
+            487
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16853780864197532,
+          "bounds_px": [
+            151,
+            37,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16869598765432098,
+          "bounds_px": [
+            151,
+            36,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16893132716049383,
+          "bounds_px": [
+            151,
+            36,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.16907407407407407,
+          "bounds_px": [
+            151,
+            35,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.169477237654321,
+          "bounds_px": [
+            150,
+            35,
+            801,
+            486
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1701485339506173,
+          "bounds_px": [
+            149,
+            36,
+            801,
+            488
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17100694444444445,
+          "bounds_px": [
+            148,
+            36,
+            801,
+            490
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17180362654320988,
+          "bounds_px": [
+            147,
+            36,
+            801,
+            492
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1726369598765432,
+          "bounds_px": [
+            146,
+            37,
+            801,
+            492
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1734934413580247,
+          "bounds_px": [
+            146,
+            37,
+            801,
+            493
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17423032407407407,
+          "bounds_px": [
+            145,
+            37,
+            801,
+            493
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17505594135802469,
+          "bounds_px": [
+            145,
+            38,
+            802,
+            494
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17589506172839506,
+          "bounds_px": [
+            144,
+            38,
+            802,
+            494
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17686921296296296,
+          "bounds_px": [
+            144,
+            39,
+            802,
+            495
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17795524691358025,
+          "bounds_px": [
+            143,
+            39,
+            802,
+            496
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.18154706790123457,
+          "bounds_px": [
+            143,
+            38,
+            803,
+            500
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.18019097222222222,
+          "bounds_px": [
+            143,
+            38,
+            805,
+            501
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17234182098765433,
+          "bounds_px": [
+            143,
+            37,
+            805,
+            493
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1734837962962963,
+          "bounds_px": [
+            143,
+            37,
+            806,
+            490
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1748707561728395,
+          "bounds_px": [
+            142,
+            36,
+            807,
+            489
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.17471064814814816,
+          "bounds_px": [
+            142,
+            37,
+            808,
+            489
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1738425925925926,
+          "bounds_px": [
+            142,
+            38,
+            809,
+            489
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1723804012345679,
+          "bounds_px": [
+            142,
+            39,
+            810,
+            489
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1706616512345679,
+          "bounds_px": [
+            142,
+            40,
+            811,
+            489
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.1690547839506173,
+          "bounds_px": [
+            142,
+            41,
+            812,
+            489
+          ],
+          "touches_edge": false
+        }
+      ],
+      "sha256": {
+        "<EVIDENCE>\\closure\\runs\\openmm\\openmm.blend": "df2adc7022260b9d1f83c842baa8b48f2b4ab05c999188084794fd66519b277b",
+        "<EVIDENCE>\\closure\\deliverables\\openmm_amplified.mp4": "111670336ab233ccf6dbdca64eb4bc9fc48b561a9639e509325405bcc599f32d",
+        "<EVIDENCE>\\closure\\data\\display.json": "47798704f4007e007984a083b24c61160f257464262eb92090f79e525d01e9cc",
+        "<EVIDENCE>\\closure\\deliverables\\openmm_amplified_sheet.png": "170c918b065c9fefe95fd9b3c4d9418ae8b1bec87bec66170311f52ce01b23f6"
+      }
+    },
+    "assembly": {
+      "status": "passed",
+      "stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 24064,
+        "duration": "1.958333",
+        "bit_rate": "3824525",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "47",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc62.28.100 libx264"
+        }
+      },
+      "decoded": true,
+      "viewport_min_fraction": 0.08217013888888888,
+      "viewport_edge_frames": [],
+      "viewport_frames": [
+        {
+          "foreground_fraction": 0.09537229938271605,
+          "bounds_px": [
+            359,
+            75,
+            600,
+            478
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09479552469135802,
+          "bounds_px": [
+            357,
+            75,
+            598,
+            478
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09460455246913581,
+          "bounds_px": [
+            356,
+            74,
+            596,
+            478
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09474537037037037,
+          "bounds_px": [
+            354,
+            74,
+            594,
+            477
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09477623456790124,
+          "bounds_px": [
+            352,
+            73,
+            593,
+            477
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09524498456790123,
+          "bounds_px": [
+            351,
+            73,
+            590,
+            477
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09527199074074075,
+          "bounds_px": [
+            350,
+            72,
+            588,
+            477
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09522376543209876,
+          "bounds_px": [
+            348,
+            72,
+            586,
+            476
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09498842592592592,
+          "bounds_px": [
+            347,
+            71,
+            587,
+            476
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09483796296296296,
+          "bounds_px": [
+            347,
+            71,
+            590,
+            476
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09471450617283951,
+          "bounds_px": [
+            346,
+            71,
+            592,
+            476
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09480324074074074,
+          "bounds_px": [
+            345,
+            70,
+            594,
+            476
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09465663580246914,
+          "bounds_px": [
+            345,
+            70,
+            596,
+            475
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09463348765432099,
+          "bounds_px": [
+            345,
+            69,
+            598,
+            475
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.094429012345679,
+          "bounds_px": [
+            345,
+            69,
+            600,
+            475
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09428047839506173,
+          "bounds_px": [
+            345,
+            68,
+            601,
+            475
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09425925925925926,
+          "bounds_px": [
+            345,
+            68,
+            603,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09412037037037037,
+          "bounds_px": [
+            346,
+            67,
+            604,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09413773148148148,
+          "bounds_px": [
+            346,
+            67,
+            605,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09408179012345678,
+          "bounds_px": [
+            347,
+            67,
+            606,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09387345679012346,
+          "bounds_px": [
+            348,
+            66,
+            607,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09344907407407407,
+          "bounds_px": [
+            349,
+            66,
+            608,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09337962962962963,
+          "bounds_px": [
+            350,
+            66,
+            609,
+            473
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09315779320987655,
+          "bounds_px": [
+            351,
+            65,
+            609,
+            473
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09287037037037037,
+          "bounds_px": [
+            353,
+            65,
+            610,
+            473
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09262924382716049,
+          "bounds_px": [
+            352,
+            65,
+            610,
+            474
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09280671296296296,
+          "bounds_px": [
+            352,
+            64,
+            610,
+            473
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09276813271604939,
+          "bounds_px": [
+            352,
+            64,
+            610,
+            473
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.0926466049382716,
+          "bounds_px": [
+            352,
+            64,
+            610,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.0918479938271605,
+          "bounds_px": [
+            352,
+            63,
+            609,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09148533950617284,
+          "bounds_px": [
+            352,
+            63,
+            609,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09097222222222222,
+          "bounds_px": [
+            353,
+            63,
+            608,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.09031057098765433,
+          "bounds_px": [
+            353,
+            62,
+            607,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08944251543209876,
+          "bounds_px": [
+            353,
+            62,
+            606,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08895833333333333,
+          "bounds_px": [
+            353,
+            61,
+            605,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08842206790123457,
+          "bounds_px": [
+            354,
+            61,
+            604,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08746913580246914,
+          "bounds_px": [
+            354,
+            61,
+            603,
+            472
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08663773148148148,
+          "bounds_px": [
+            355,
+            60,
+            602,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08635609567901234,
+          "bounds_px": [
+            355,
+            60,
+            602,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08584104938271606,
+          "bounds_px": [
+            356,
+            60,
+            601,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08526427469135803,
+          "bounds_px": [
+            357,
+            60,
+            600,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.0849633487654321,
+          "bounds_px": [
+            358,
+            59,
+            599,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08456983024691359,
+          "bounds_px": [
+            359,
+            59,
+            598,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08321180555555556,
+          "bounds_px": [
+            361,
+            59,
+            597,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08292631172839506,
+          "bounds_px": [
+            362,
+            59,
+            596,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08269097222222223,
+          "bounds_px": [
+            364,
+            59,
+            594,
+            471
+          ],
+          "touches_edge": false
+        },
+        {
+          "foreground_fraction": 0.08217013888888888,
+          "bounds_px": [
+            366,
+            59,
+            592,
+            471
+          ],
+          "touches_edge": false
+        }
+      ],
+      "sha256": {
+        "<EVIDENCE>\\closure\\runs\\assembly\\assembly.blend": "c09de4000bdfa10edddb83b7b7f29dd71d389f8f5895ba272ff047c1085cea9a",
+        "<EVIDENCE>\\closure\\deliverables\\assembly_orbit.mp4": "fdaf35ed404e1a95c96507502bc601a1029aa53807a8910377e59da704fe2035",
+        "<EVIDENCE>\\closure\\data\\display.json": "47798704f4007e007984a083b24c61160f257464262eb92090f79e525d01e9cc",
+        "<EVIDENCE>\\closure\\deliverables\\assembly_orbit_sheet.png": "5ed73ea9f72dabfedb8a0502a7fb8a98145651195f1d73cc118295e86f6cb99f"
+      }
+    }
+  }
+}

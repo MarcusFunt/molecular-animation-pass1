@@ -3,7 +3,7 @@ import numpy as np,json
 from simulariumio.data_objects import AgentData,DisplayData,MetaData,TrajectoryData,UnitData
 from simulariumio.constants import DISPLAY_TYPE
 from simulariumio.writers import JsonWriter
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 n=24;pos=np.zeros((n,3,3))
 for f in range(n):
     pos[f,0]=[-10+20*f/(n-1),0,0]

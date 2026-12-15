@@ -1,5 +1,5 @@
 from pathlib import Path
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 f=P/'tests/review_sheets.py'
 s=f.read_text(encoding='utf-8')
 marker='report={}\n'

@@ -4,7 +4,7 @@ import json
 import numpy as np
 from scipy.spatial import cKDTree
 from Bio.PDB import MMCIFParser, Superimposer
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 parse=MMCIFParser(QUIET=True)
 a=parse.get_structure('open',str(P/'assets/4AKE.cif'))[0]['A']
 b=parse.get_structure('closed',str(P/'assets/1AKE.cif'))[0]['A']

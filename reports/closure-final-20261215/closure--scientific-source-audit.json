@@ -1,0 +1,303 @@
+{
+  "fixture_hashes": {
+    "F01": [
+      {
+        "path": "assets\\1UBQ.pdb",
+        "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+        "bytes": 78570
+      },
+      {
+        "path": "assets\\1UBQ.cif",
+        "sha256": "056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6",
+        "bytes": 103220
+      }
+    ],
+    "F02": [
+      {
+        "path": "assets\\4AKE.cif",
+        "sha256": "fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9",
+        "bytes": 381852
+      },
+      {
+        "path": "assets\\1AKE.cif",
+        "sha256": "01f41b1b42318a1a5df7f650dbab881677aa0e8d825f7c42dd26ae16a94c0948",
+        "bytes": 426810
+      }
+    ],
+    "F03": [
+      {
+        "path": "assets\\f03.psf",
+        "sha256": "96cec916c4b5b19a7acb91bd1e672fb9c8b032aee1e7f0868a50655902c9b5b8",
+        "bytes": 931992
+      },
+      {
+        "path": "assets\\f03_24.dcd",
+        "sha256": "a43fea56c8ea2ce5693eee80dc0f585b4c2f19d1c381a263158b8802ecee72da",
+        "bytes": 964484
+      }
+    ],
+    "F04": [
+      {
+        "path": "assets\\4ZG4.cif",
+        "sha256": "97cc109c6f02bd014b381c0ae5ad810c90f4ae861b41d30c6a5190fadf0506d4",
+        "bytes": 3321635
+      }
+    ],
+    "F05": [
+      {
+        "path": "assets\\8H9T-assembly1.cif",
+        "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+        "bytes": 4405573
+      }
+    ],
+    "F06": [
+      {
+        "path": "assets\\Chignolin.zip",
+        "sha256": "4aa7d866af96cac0e4c76b4b55cf529aff232f1e875aee4cad7dc408b5eb190c",
+        "bytes": 2253101600
+      },
+      {
+        "path": "assets\\chignolin\\nvt_prod_2.tpr",
+        "sha256": "eae4327ed5e6dd8a58aac449fac5acd188019c8132aa4b278c8887a367b12efc",
+        "bytes": 356840
+      },
+      {
+        "path": "assets\\chignolin\\nvt_prod_2.xtc",
+        "sha256": "79df4a43892f236a85ef275a606095944d5a6a89ea41089dac90cb8836f475cc",
+        "bytes": 442380208
+      }
+    ],
+    "Gala membrane": [
+      {
+        "path": "assets\\1C3W.cif",
+        "sha256": "460a1e18a378d4c48fa82d38fb56cec178ff3dfd271fcae73415e077a9162f44",
+        "bytes": 281011
+      }
+    ]
+  },
+  "F02": {
+    "matched_heavy_atoms": 1651,
+    "core_alignment_sites": 146,
+    "core_rmsd_A": 1.9750535576527217,
+    "rotation_row_vector": [
+      [
+        0.009644361918412708,
+        0.05166404422034198,
+        0.9986179513797985
+      ],
+      [
+        -0.999448387583594,
+        -0.031240025141286622,
+        0.011268601764493619
+      ],
+      [
+        0.03177903144750711,
+        -0.9981757797923014,
+        0.05133425558326453
+      ]
+    ],
+    "translation_A": [
+      41.46728912583043,
+      15.005951675240208,
+      -39.023034537848986
+    ],
+    "endpoint_coordinate_max_error_A": 0.0,
+    "unmatched_open": 5,
+    "unmatched_bound": 0,
+    "disordered_open": 0,
+    "disordered_bound": 0,
+    "domains": {
+      "core": {
+        "sites": 146,
+        "endpoint_rms_displacement_A": 1.975053557652722
+      },
+      "NMP": {
+        "sites": 30,
+        "endpoint_rms_displacement_A": 11.232015819471469
+      },
+      "LID": {
+        "sites": 38,
+        "endpoint_rms_displacement_A": 15.581193389416777
+      }
+    },
+    "linker_peptide_bonds": {
+      "29": {
+        "reference_A": 1.3153068382455768,
+        "min_A": 1.3138574743395404,
+        "max_A": 1.3186367353440027,
+        "max_change_fraction": 0.002531650411600909
+      },
+      "59": {
+        "reference_A": 1.3184242942306363,
+        "min_A": 1.3173355143958825,
+        "max_A": 1.3477290363303993,
+        "max_change_fraction": 0.02222709504671536
+      },
+      "121": {
+        "reference_A": 1.3341378013035978,
+        "min_A": 1.330992679772033,
+        "max_A": 1.3341378013035978,
+        "max_change_fraction": 0.0023574187977371147
+      },
+      "159": {
+        "reference_A": 1.3269894969089817,
+        "min_A": 1.3255914389345107,
+        "max_A": 1.3360887213505637,
+        "max_change_fraction": 0.006857043301983325
+      }
+    },
+    "max_adjacent_CA_A": 1.5645680857473967,
+    "exclusions": "Chain A standard residues, shared heavy atom names, no ligands or hydrogens. Alternate conformers use Biopython selected atom."
+  },
+  "F06": {
+    "reference_contacts": 12,
+    "samples": [
+      {
+        "frame": 0,
+        "time_ps": 0.0,
+        "rmsd_A": 8.351526147439627,
+        "native_contacts": 0
+      },
+      {
+        "frame": 7,
+        "time_ps": 700.0,
+        "rmsd_A": 4.85801202267725,
+        "native_contacts": 0
+      },
+      {
+        "frame": 13,
+        "time_ps": 1300.0,
+        "rmsd_A": 6.734562072216569,
+        "native_contacts": 0
+      },
+      {
+        "frame": 20,
+        "time_ps": 2000.0,
+        "rmsd_A": 6.535114878524129,
+        "native_contacts": 0
+      },
+      {
+        "frame": 26,
+        "time_ps": 2600.0,
+        "rmsd_A": 6.618749544769754,
+        "native_contacts": 0
+      },
+      {
+        "frame": 33,
+        "time_ps": 3300.0,
+        "rmsd_A": 7.046553910549573,
+        "native_contacts": 0
+      },
+      {
+        "frame": 39,
+        "time_ps": 3900.0,
+        "rmsd_A": 4.060958027507978,
+        "native_contacts": 0
+      },
+      {
+        "frame": 46,
+        "time_ps": 4600.0,
+        "rmsd_A": 3.7002915474432507,
+        "native_contacts": 3
+      },
+      {
+        "frame": 52,
+        "time_ps": 5200.0,
+        "rmsd_A": 4.60741179512447,
+        "native_contacts": 0
+      },
+      {
+        "frame": 59,
+        "time_ps": 5900.0,
+        "rmsd_A": 3.1430215435781483,
+        "native_contacts": 2
+      },
+      {
+        "frame": 65,
+        "time_ps": 6500.0,
+        "rmsd_A": 4.422041030031028,
+        "native_contacts": 1
+      },
+      {
+        "frame": 72,
+        "time_ps": 7200.0,
+        "rmsd_A": 5.777793165685497,
+        "native_contacts": 0
+      },
+      {
+        "frame": 78,
+        "time_ps": 7800.0,
+        "rmsd_A": 5.601607845457319,
+        "native_contacts": 1
+      },
+      {
+        "frame": 85,
+        "time_ps": 8500.0,
+        "rmsd_A": 4.916906545898491,
+        "native_contacts": 3
+      },
+      {
+        "frame": 91,
+        "time_ps": 9100.0,
+        "rmsd_A": 3.7727044277778887,
+        "native_contacts": 3
+      },
+      {
+        "frame": 98,
+        "time_ps": 9800.0,
+        "rmsd_A": 2.936122466194498,
+        "native_contacts": 4
+      },
+      {
+        "frame": 104,
+        "time_ps": 10400.0,
+        "rmsd_A": 3.497621793607025,
+        "native_contacts": 3
+      },
+      {
+        "frame": 111,
+        "time_ps": 11100.0,
+        "rmsd_A": 4.104040604467484,
+        "native_contacts": 4
+      },
+      {
+        "frame": 117,
+        "time_ps": 11700.0,
+        "rmsd_A": 2.172048391978117,
+        "native_contacts": 9
+      },
+      {
+        "frame": 124,
+        "time_ps": 12400.0,
+        "rmsd_A": 1.757500988611334,
+        "native_contacts": 10
+      },
+      {
+        "frame": 130,
+        "time_ps": 13000.0,
+        "rmsd_A": 1.8431377706896397,
+        "native_contacts": 10
+      },
+      {
+        "frame": 137,
+        "time_ps": 13700.0,
+        "rmsd_A": 1.3639541475961938,
+        "native_contacts": 12
+      },
+      {
+        "frame": 143,
+        "time_ps": 14300.0,
+        "rmsd_A": 1.6044560351549355,
+        "native_contacts": 10
+      },
+      {
+        "frame": 150,
+        "time_ps": 15000.0,
+        "rmsd_A": 1.537230587874554,
+        "native_contacts": 10
+      }
+    ],
+    "source_frame_spacing": "See time_ps per sample",
+    "limits": "One selected event, ten C-alpha sites, no general folding rate."
+  }
+}

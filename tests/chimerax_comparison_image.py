@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 d=json.loads((P/'reports'/'chimerax-alignment.json').read_text())
 rows=d['ca_pairs'];a=np.array([r['open'] for r in rows]);b=np.array([r['closed'] for r in rows])
 assert len(a)>100 and np.isfinite(a).all() and np.isfinite(b).all()

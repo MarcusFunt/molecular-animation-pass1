@@ -1,7 +1,7 @@
 import bpy,json
 from mathutils import Vector
 from pathlib import Path
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 d=json.loads((P/'reports'/'chignolin-segment.json').read_text())
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 colors=[(0.08+0.65*i/9,0.65-0.35*i/9,0.9-0.65*i/9,1) for i in range(10)]
