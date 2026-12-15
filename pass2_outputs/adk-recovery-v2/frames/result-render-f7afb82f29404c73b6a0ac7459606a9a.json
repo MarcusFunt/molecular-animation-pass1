@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "job_id": "render-f7afb82f29404c73b6a0ac7459606a9a",
+  "operation": "render",
+  "profile_id": "native-workbench-1",
+  "status": "succeeded",
+  "runtime": {
+    "executable": "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+    "blender_version": "5.2.4 LTS",
+    "build_hash": "cd5dc428cce1",
+    "python_version": "3.13.13 (main, May  8 2026, 12:37:03) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "enabled_extensions": [
+      "bl_pkg",
+      "cycles",
+      "io_anim_bvh",
+      "io_curve_svg",
+      "io_mesh_uv_layout",
+      "io_scene_fbx",
+      "io_scene_gltf2",
+      "pose_library"
+    ]
+  },
+  "warnings": [],
+  "artifacts": [
+    {
+      "path": "render-f7afb82f29404c73b6a0ac7459606a9a.json",
+      "sha256": "405c5149df3bf6953bc3c94d66dc382adedb6c305e8e6a1f9cd46599f66975e6"
+    }
+  ]
+}

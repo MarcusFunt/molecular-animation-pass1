@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "identity": "3ec772d53a31cbcd26841bcf7476cc82b83de2c0a58276b98b0b33d0f309a868",
+  "scene_sha256": "cd8f03f91ab29906459e0f48bb57ef7ac8e8bf940c64d0155c1c1b19f813864e",
+  "profile": {
+    "engine": "BLENDER_WORKBENCH",
+    "width": 322,
+    "height": 180,
+    "fps": 24
+  },
+  "actual_engine": "BLENDER_WORKBENCH",
+  "view_transform": "Standard",
+  "lighting": "STUDIO",
+  "color_mode": "OBJECT",
+  "antialiasing": "8",
+  "device": "not independently verified",
+  "frames": [
+    {
+      "frame": 1,
+      "seconds": 0.6937660999974469
+    },
+    {
+      "frame": 2,
+      "seconds": 0.01899589999811724
+    }
+  ],
+  "ram_vram": "not measured"
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "identity": "be9962dc62311de9ee842503df282292a7c702b3c54633a2fa975a436c5d4324",
+  "scene_sha256": "cd8f03f91ab29906459e0f48bb57ef7ac8e8bf940c64d0155c1c1b19f813864e",
+  "profile": {
+    "engine": "BLENDER_WORKBENCH",
+    "width": 320,
+    "height": 180,
+    "fps": 24
+  },
+  "actual_engine": "BLENDER_WORKBENCH",
+  "view_transform": "Standard",
+  "lighting": "STUDIO",
+  "color_mode": "OBJECT",
+  "antialiasing": "8",
+  "device": "not independently verified",
+  "frames": [
+    {
+      "frame": 2,
+      "seconds": 0.7078640000036103
+    },
+    {
+      "frame": 3,
+      "seconds": 0.01872410000214586
+    },
+    {
+      "frame": 4,
+      "seconds": 0.017818100001022685
+    },
+    {
+      "frame": 5,
+      "seconds": 0.018968199998198543
+    },
+    {
+      "frame": 6,
+      "seconds": 0.018632600003911648
+    },
+    {
+      "frame": 7,
+      "seconds": 0.018360499998379964
+    },
+    {
+      "frame": 8,
+      "seconds": 0.019598200000473298
+    },
+    {
+      "frame": 9,
+      "seconds": 0.017426099999283906
+    },
+    {
+      "frame": 10,
+      "seconds": 0.01826450000226032
+    },
+    {
+      "frame": 11,
+      "seconds": 0.018326599994907156
+    },
+    {
+      "frame": 12,
+      "seconds": 0.0177657000022009
+    },
+    {
+      "frame": 13,
+      "seconds": 0.018640599999343976
+    },
+    {
+      "frame": 14,
+      "seconds": 0.01827979999507079
+    },
+    {
+      "frame": 15,
+      "seconds": 0.020145600006799214
+    },
+    {
+      "frame": 16,
+      "seconds": 0.018999100000655744
+    },
+    {
+      "frame": 17,
+      "seconds": 0.018462499996530823
+    },
+    {
+      "frame": 18,
+      "seconds": 0.01880630000232486
+    },
+    {
+      "frame": 19,
+      "seconds": 0.018517600001359824
+    },
+    {
+      "frame": 20,
+      "seconds": 0.018302000004041474
+    },
+    {
+      "frame": 21,
+      "seconds": 0.018212399998446926
+    },
+    {
+      "frame": 22,
+      "seconds": 0.018296600006578956
+    },
+    {
+      "frame": 23,
+      "seconds": 0.01832260000082897
+    },
+    {
+      "frame": 24,
+      "seconds": 0.019964300001447555
+    }
+  ],
+  "ram_vram": "not measured"
+}

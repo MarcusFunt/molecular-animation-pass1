@@ -1,0 +1,24 @@
+test_resume_rejects_changed_inputs_outputs_and_logs (test_closure_checks.EvidenceControls.test_resume_rejects_changed_inputs_outputs_and_logs) ... ok
+test_abrupt_loop (test_closure_checks.ValidationControls.test_abrupt_loop) ... ok
+test_empty_molecular_viewport (test_closure_checks.ValidationControls.test_empty_molecular_viewport) ... ok
+test_endpoint_sum (test_closure_checks.ValidationControls.test_endpoint_sum) ... ok
+test_false_summary (test_closure_checks.ValidationControls.test_false_summary) ... ok
+test_nan_count_and_permutation (test_closure_checks.ValidationControls.test_nan_count_and_permutation) ... ok
+test_video_metadata (test_closure_checks.ValidationControls.test_video_metadata) ... ok
+test_endpoints_and_knots (test_coordinate_sampling.CoordinateSamplingTests.test_endpoints_and_knots) ... ok
+test_invalid_inputs (test_coordinate_sampling.CoordinateSamplingTests.test_invalid_inputs) ... ok
+test_midpoint (test_coordinate_sampling.CoordinateSamplingTests.test_midpoint) ... ok
+test_old_endpoint_sum_is_detected (test_coordinate_sampling.CoordinateSamplingTests.test_old_endpoint_sum_is_detected) ... ok
+test_step_metrics (test_coordinate_sampling.CoordinateSamplingTests.test_step_metrics) ... ok
+test_translation_equivariance (test_coordinate_sampling.CoordinateSamplingTests.test_translation_equivariance) ... ok
+test_changed_saved_scene_invalidates_downstream_pass (test_pass1_evidence.EvidenceRegressionTests.test_changed_saved_scene_invalidates_downstream_pass) ... ok
+test_dirty_external_script_invalidates_doctor_pass (test_pass1_evidence.EvidenceRegressionTests.test_dirty_external_script_invalidates_doctor_pass) ... ok
+test_missing_declared_scene_cannot_be_reused (test_pass1_evidence.EvidenceRegressionTests.test_missing_declared_scene_cannot_be_reused) ... ok
+test_missing_repository_cannot_be_reused (test_pass1_evidence.EvidenceRegressionTests.test_missing_repository_cannot_be_reused) ... ok
+test_rendered_frames_are_part_of_resume_evidence (test_pass1_evidence.EvidenceRegressionTests.test_rendered_frames_are_part_of_resume_evidence) ... ok
+test_unchanged_old_frames_are_rejected_after_render (test_pass1_evidence.EvidenceRegressionTests.test_unchanged_old_frames_are_rejected_after_render) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.959s
+
+OK

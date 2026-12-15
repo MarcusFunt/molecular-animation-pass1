@@ -13,3 +13,4 @@ __pycache__/
 /assets/Chignolin.zip
 /assets/chignolin/
 *.partial
+/pass2_outputs/

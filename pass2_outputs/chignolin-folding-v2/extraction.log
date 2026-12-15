@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "prepared": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\prepared.json",
+  "analysis": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\analysis.json",
+  "source_frames": [
+    0,
+    150
+  ],
+  "display_frames": 151,
+  "source_time_ps": [
+    0.0,
+    15000.0
+  ]
+}
+
+--- stderr ---

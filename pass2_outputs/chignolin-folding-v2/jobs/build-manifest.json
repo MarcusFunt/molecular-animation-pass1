@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "prepared_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\prepared.json",
+  "prepared_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
+  "fps": 24,
+  "render": {
+    "width": 640,
+    "height": 360
+  },
+  "scale": 0.1
+}

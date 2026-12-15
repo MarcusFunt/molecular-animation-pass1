@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "prepared_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\prepared.json",
+  "prepared_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
+  "scene_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\jobs\\scene.blend",
+  "scene_sha256": "495db523e38384ef5774988c13414dbd292e9938b70a54913b3a8da6a2e0626e",
+  "frames": [
+    1,
+    76,
+    151
+  ],
+  "tolerance_scene_units": 1e-05
+}

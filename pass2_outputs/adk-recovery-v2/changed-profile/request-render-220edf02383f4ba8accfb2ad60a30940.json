@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": "render-220edf02383f4ba8accfb2ad60a30940",
+  "operation": "render",
+  "input_manifest": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\changed-profile\\manifest-render-220edf02383f4ba8accfb2ad60a30940.json",
+  "output_dir": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\changed-profile",
+  "required_artifacts": [
+    "render-220edf02383f4ba8accfb2ad60a30940.json"
+  ],
+  "profile_id": "native-workbench-1"
+}

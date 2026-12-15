@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "sampled_frames": [
+    1,
+    76,
+    151
+  ],
+  "max_coordinate_error_scene_units": 0.0,
+  "tolerance_scene_units": 1e-05,
+  "scene_sha256": "495db523e38384ef5774988c13414dbd292e9938b70a54913b3a8da6a2e0626e",
+  "prepared_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
+  "camera": "BioADK_camera",
+  "residue_count": 10,
+  "external_dependencies": [],
+  "dependency_scope": "linked libraries, images, sounds, movie clips, cache files and fonts",
+  "camera_framing": {
+    "minimum_margin_fraction": 0.053571343421936035,
+    "threshold": 0.03,
+    "representation_radius_scene_units": 0.12999999523162842
+  }
+}

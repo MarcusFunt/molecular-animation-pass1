@@ -1,6 +1,8 @@
 # Molecular Machinery Animation — Pass 1
 
-Independent tests of molecular animation, structural analysis, simulation and rendering tools on a Windows RTX 3060 workstation. The final targeted run passed 25 steps and 19 unit tests. The earlier 143-pass catalogue is historical. Continuous human playback and artistic approval remain unverified. Pass 2 has not started.
+> Pass 2 work is in progress on the `bioadk-pass2` branch. See the [BioADK guide](docs/pass2/README.md) and [current status](docs/pass2/STATUS.md). Full-scope Pass 2 is not complete or accepted.
+
+Independent tests of molecular animation, structural analysis, simulation and rendering tools on a Windows RTX 3060 workstation. The final targeted run passed 25 steps and 19 unit tests. The earlier 143-pass catalogue is historical. Continuous human playback and artistic approval remain unverified. The rest of this page describes the historical Pass 1 publication.
 
 ## Start here
 

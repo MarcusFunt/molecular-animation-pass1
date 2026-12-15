@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-15",
+  "source": "https://data.rcsb.org/graphql",
+  "source_json_sha256": "d45e9125df3431384087bddfe10e631a0d8d8fbd31e407e7631bea1b82698df4",
+  "entries": [
+    {
+      "accession": "8H9S",
+      "entities": [
+        {
+          "description": "ATP synthase subunit d, mitochondrial",
+          "entity_id": "3",
+          "label_asym_ids": [
+            "C"
+          ],
+          "author_asym_ids": [
+            "M"
+          ],
+          "sequence_sha256": "fda2c38ede0a49bf37ba84d815261d9e2599c408aadc50df87a983b1fa054921"
+        },
+        {
+          "description": "ATP synthase subunit alpha, mitochondrial",
+          "entity_id": "4",
+          "label_asym_ids": [
+            "D",
+            "E",
+            "F"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "sequence_sha256": "c3740990764f62c14c9641b86642a9b08e88451f6bc6f6235dbf54370bfd078b"
+        },
+        {
+          "description": "ATP synthase subunit gamma, mitochondrial",
+          "entity_id": "6",
+          "label_asym_ids": [
+            "J"
+          ],
+          "author_asym_ids": [
+            "G"
+          ],
+          "sequence_sha256": "93db83df58985aa6380af548995f505dad35994a8109b4c0d12ed96bb9b48a1a"
+        },
+        {
+          "description": "ATPase inhibitor, mitochondrial",
+          "entity_id": "7",
+          "label_asym_ids": [
+            "K"
+          ],
+          "author_asym_ids": [
+            "J"
+          ],
+          "sequence_sha256": "5efeeb55411d016768c11f8ee10696252a7f3c683cbeadc48c729ad2436b4a36"
+        },
+        {
+          "description": "ATP synthase subunit f, mitochondrial",
+          "entity_id": "15",
+          "label_asym_ids": [
+            "Z"
+          ],
+          "author_asym_ids": [
+            "R"
+          ],
+          "sequence_sha256": "aff659c18f7b41ccc49dc996f677850a197cc84267a9352bc10b6cffd44fe56d"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit C1, mitochondrial",
+          "entity_id": "9",
+          "label_asym_ids": [
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T"
+          ],
+          "author_asym_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sequence_sha256": "0ba5a89531ea31411bc40e400924a542d61762a58643f089d5ad9a04bf1841c2"
+        },
+        {
+          "description": "ATP synthase subunit O, mitochondrial",
+          "entity_id": "8",
+          "label_asym_ids": [
+            "L"
+          ],
+          "author_asym_ids": [
+            "O"
+          ],
+          "sequence_sha256": "fe3aab23cf10c327cb4bfb870ca4216d9463730118feeb21746793a863ce949f"
+        },
+        {
+          "description": "ATP synthase subunit beta, mitochondrial",
+          "entity_id": "5",
+          "label_asym_ids": [
+            "G",
+            "H",
+            "I"
+          ],
+          "author_asym_ids": [
+            "D",
+            "E",
+            "F"
+          ],
+          "sequence_sha256": "42f0e94051a82ff8b4dfcb79151925399efd32e3132b3ee07ed47977872ec7e1"
+        },
+        {
+          "description": "ATP synthase-coupling factor 6, mitochondrial",
+          "entity_id": "2",
+          "label_asym_ids": [
+            "B"
+          ],
+          "author_asym_ids": [
+            "L"
+          ],
+          "sequence_sha256": "26468b98b2196c4ca855ac6b6e5dfc13819baa062d1e71afaa7bd0bb3dfd6780"
+        },
+        {
+          "description": "ATP synthase subunit e, mitochondrial",
+          "entity_id": "17",
+          "label_asym_ids": [
+            "BA"
+          ],
+          "author_asym_ids": [
+            "T"
+          ],
+          "sequence_sha256": "147c8538980141204fc3edb4b01f5fbd40cde0e76939429578f86dadb6dafdc8"
+        },
+        {
+          "description": "ATP synthase subunit g, mitochondrial",
+          "entity_id": "16",
+          "label_asym_ids": [
+            "AA"
+          ],
+          "author_asym_ids": [
+            "S"
+          ],
+          "sequence_sha256": "8ee4b2d67aee7d1f255f0f5dafc22dfcfa5f63ea1eeda0968ee6c455aba338ab"
+        },
+        {
+          "description": "ATP synthase protein 8",
+          "entity_id": "14",
+          "label_asym_ids": [
+            "Y"
+          ],
+          "author_asym_ids": [
+            "Q"
+          ],
+          "sequence_sha256": "c0de9bedca6c0d1b636bc8d63d1cf96dac92a1ce36b63781aa958e768679bd45"
+        },
+        {
+          "description": "ATP synthase subunit ATP5MJ, mitochondrial",
+          "entity_id": "13",
+          "label_asym_ids": [
+            "X"
+          ],
+          "author_asym_ids": [
+            "P"
+          ],
+          "sequence_sha256": "1cc51887cd23f115d660f3d9771a054e5b038bcb223a04596e14a8e59f6502b6"
+        },
+        {
+          "description": "ATP synthase subunit a",
+          "entity_id": "12",
+          "label_asym_ids": [
+            "W"
+          ],
+          "author_asym_ids": [
+            "N"
+          ],
+          "sequence_sha256": "f04cc5d595c72430155880ed7d557ac1f0a36adce1ef12f35e417ca6534821e3"
+        },
+        {
+          "description": "ATP synthase subunit epsilon, mitochondrial",
+          "entity_id": "11",
+          "label_asym_ids": [
+            "V"
+          ],
+          "author_asym_ids": [
+            "I"
+          ],
+          "sequence_sha256": "1a9fd7caba42ea97f6262247ceeb4afce1b338878b1e1509c9f253bfc4f2e76b"
+        },
+        {
+          "description": "ATP synthase subunit delta, mitochondrial",
+          "entity_id": "10",
+          "label_asym_ids": [
+            "U"
+          ],
+          "author_asym_ids": [
+            "H"
+          ],
+          "sequence_sha256": "f5e0c90afe287d9a6c2dcd0a95e52a1df55bbabd257f55b0de1b04daf3ad96ec"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit B1, mitochondrial",
+          "entity_id": "1",
+          "label_asym_ids": [
+            "A"
+          ],
+          "author_asym_ids": [
+            "K"
+          ],
+          "sequence_sha256": "0fd18f7d86b236a74f94552671ac99b0682f9163ce07b4b4da5fc3e93fb5dca8"
+        }
+      ]
+    },
+    {
+      "accession": "8H9T",
+      "entities": [
+        {
+          "description": "ATP synthase F(0) complex subunit C1, mitochondrial",
+          "entity_id": "4",
+          "label_asym_ids": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "author_asym_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sequence_sha256": "0ba5a89531ea31411bc40e400924a542d61762a58643f089d5ad9a04bf1841c2"
+        },
+        {
+          "description": "ATP synthase subunit epsilon, mitochondrial",
+          "entity_id": "6",
+          "label_asym_ids": [
+            "M"
+          ],
+          "author_asym_ids": [
+            "I"
+          ],
+          "sequence_sha256": "1a9fd7caba42ea97f6262247ceeb4afce1b338878b1e1509c9f253bfc4f2e76b"
+        },
+        {
+          "description": "ATP synthase subunit alpha, mitochondrial",
+          "entity_id": "13",
+          "label_asym_ids": [
+            "T",
+            "U",
+            "V"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "sequence_sha256": "c3740990764f62c14c9641b86642a9b08e88451f6bc6f6235dbf54370bfd078b"
+        },
+        {
+          "description": "ATP synthase subunit gamma, mitochondrial",
+          "entity_id": "15",
+          "label_asym_ids": [
+            "Y"
+          ],
+          "author_asym_ids": [
+            "G"
+          ],
+          "sequence_sha256": "93db83df58985aa6380af548995f505dad35994a8109b4c0d12ed96bb9b48a1a"
+        },
+        {
+          "description": "ATP synthase subunit f, mitochondrial",
+          "entity_id": "9",
+          "label_asym_ids": [
+            "P"
+          ],
+          "author_asym_ids": [
+            "R"
+          ],
+          "sequence_sha256": "aff659c18f7b41ccc49dc996f677850a197cc84267a9352bc10b6cffd44fe56d"
+        },
+        {
+          "description": "ATP synthase subunit ATP5MJ, mitochondrial",
+          "entity_id": "8",
+          "label_asym_ids": [
+            "O"
+          ],
+          "author_asym_ids": [
+            "P"
+          ],
+          "sequence_sha256": "1cc51887cd23f115d660f3d9771a054e5b038bcb223a04596e14a8e59f6502b6"
+        },
+        {
+          "description": "ATP synthase subunit a",
+          "entity_id": "7",
+          "label_asym_ids": [
+            "N"
+          ],
+          "author_asym_ids": [
+            "N"
+          ],
+          "sequence_sha256": "f04cc5d595c72430155880ed7d557ac1f0a36adce1ef12f35e417ca6534821e3"
+        },
+        {
+          "description": "ATP synthase subunit delta, mitochondrial",
+          "entity_id": "5",
+          "label_asym_ids": [
+            "L"
+          ],
+          "author_asym_ids": [
+            "H"
+          ],
+          "sequence_sha256": "f5e0c90afe287d9a6c2dcd0a95e52a1df55bbabd257f55b0de1b04daf3ad96ec"
+        },
+        {
+          "description": "ATP synthase subunit d, mitochondrial",
+          "entity_id": "3",
+          "label_asym_ids": [
+            "C"
+          ],
+          "author_asym_ids": [
+            "M"
+          ],
+          "sequence_sha256": "fda2c38ede0a49bf37ba84d815261d9e2599c408aadc50df87a983b1fa054921"
+        },
+        {
+          "description": "ATP synthase-coupling factor 6, mitochondrial",
+          "entity_id": "2",
+          "label_asym_ids": [
+            "B"
+          ],
+          "author_asym_ids": [
+            "L"
+          ],
+          "sequence_sha256": "26468b98b2196c4ca855ac6b6e5dfc13819baa062d1e71afaa7bd0bb3dfd6780"
+        },
+        {
+          "description": "ATP synthase subunit O, mitochondrial",
+          "entity_id": "16",
+          "label_asym_ids": [
+            "Z"
+          ],
+          "author_asym_ids": [
+            "O"
+          ],
+          "sequence_sha256": "fe3aab23cf10c327cb4bfb870ca4216d9463730118feeb21746793a863ce949f"
+        },
+        {
+          "description": "ATP synthase subunit beta, mitochondrial",
+          "entity_id": "14",
+          "label_asym_ids": [
+            "AA",
+            "W",
+            "X"
+          ],
+          "author_asym_ids": [
+            "D",
+            "E",
+            "F"
+          ],
+          "sequence_sha256": "42f0e94051a82ff8b4dfcb79151925399efd32e3132b3ee07ed47977872ec7e1"
+        },
+        {
+          "description": "ATP synthase protein 8",
+          "entity_id": "12",
+          "label_asym_ids": [
+            "S"
+          ],
+          "author_asym_ids": [
+            "Q"
+          ],
+          "sequence_sha256": "c0de9bedca6c0d1b636bc8d63d1cf96dac92a1ce36b63781aa958e768679bd45"
+        },
+        {
+          "description": "ATP synthase subunit e, mitochondrial",
+          "entity_id": "11",
+          "label_asym_ids": [
+            "R"
+          ],
+          "author_asym_ids": [
+            "T"
+          ],
+          "sequence_sha256": "147c8538980141204fc3edb4b01f5fbd40cde0e76939429578f86dadb6dafdc8"
+        },
+        {
+          "description": "ATP synthase subunit g, mitochondrial",
+          "entity_id": "10",
+          "label_asym_ids": [
+            "Q"
+          ],
+          "author_asym_ids": [
+            "S"
+          ],
+          "sequence_sha256": "8ee4b2d67aee7d1f255f0f5dafc22dfcfa5f63ea1eeda0968ee6c455aba338ab"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit B1, mitochondrial",
+          "entity_id": "1",
+          "label_asym_ids": [
+            "A"
+          ],
+          "author_asym_ids": [
+            "K"
+          ],
+          "sequence_sha256": "0fd18f7d86b236a74f94552671ac99b0682f9163ce07b4b4da5fc3e93fb5dca8"
+        }
+      ]
+    },
+    {
+      "accession": "8H9U",
+      "entities": [
+        {
+          "description": "ATP synthase subunit epsilon, mitochondrial",
+          "entity_id": "10",
+          "label_asym_ids": [
+            "U"
+          ],
+          "author_asym_ids": [
+            "I"
+          ],
+          "sequence_sha256": "1a9fd7caba42ea97f6262247ceeb4afce1b338878b1e1509c9f253bfc4f2e76b"
+        },
+        {
+          "description": "ATP synthase protein 8",
+          "entity_id": "13",
+          "label_asym_ids": [
+            "X"
+          ],
+          "author_asym_ids": [
+            "Q"
+          ],
+          "sequence_sha256": "c0de9bedca6c0d1b636bc8d63d1cf96dac92a1ce36b63781aa958e768679bd45"
+        },
+        {
+          "description": "ATP synthase subunit delta, mitochondrial",
+          "entity_id": "9",
+          "label_asym_ids": [
+            "T"
+          ],
+          "author_asym_ids": [
+            "H"
+          ],
+          "sequence_sha256": "f5e0c90afe287d9a6c2dcd0a95e52a1df55bbabd257f55b0de1b04daf3ad96ec"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit C1, mitochondrial",
+          "entity_id": "8",
+          "label_asym_ids": [
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "author_asym_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sequence_sha256": "0ba5a89531ea31411bc40e400924a542d61762a58643f089d5ad9a04bf1841c2"
+        },
+        {
+          "description": "ATP synthase subunit d, mitochondrial",
+          "entity_id": "7",
+          "label_asym_ids": [
+            "K"
+          ],
+          "author_asym_ids": [
+            "M"
+          ],
+          "sequence_sha256": "fda2c38ede0a49bf37ba84d815261d9e2599c408aadc50df87a983b1fa054921"
+        },
+        {
+          "description": "ATP synthase-coupling factor 6, mitochondrial",
+          "entity_id": "6",
+          "label_asym_ids": [
+            "J"
+          ],
+          "author_asym_ids": [
+            "L"
+          ],
+          "sequence_sha256": "26468b98b2196c4ca855ac6b6e5dfc13819baa062d1e71afaa7bd0bb3dfd6780"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit B1, mitochondrial",
+          "entity_id": "5",
+          "label_asym_ids": [
+            "I"
+          ],
+          "author_asym_ids": [
+            "K"
+          ],
+          "sequence_sha256": "0fd18f7d86b236a74f94552671ac99b0682f9163ce07b4b4da5fc3e93fb5dca8"
+        },
+        {
+          "description": "ATP synthase subunit O, mitochondrial",
+          "entity_id": "4",
+          "label_asym_ids": [
+            "H"
+          ],
+          "author_asym_ids": [
+            "O"
+          ],
+          "sequence_sha256": "fe3aab23cf10c327cb4bfb870ca4216d9463730118feeb21746793a863ce949f"
+        },
+        {
+          "description": "ATP synthase subunit gamma, mitochondrial",
+          "entity_id": "3",
+          "label_asym_ids": [
+            "G"
+          ],
+          "author_asym_ids": [
+            "G"
+          ],
+          "sequence_sha256": "93db83df58985aa6380af548995f505dad35994a8109b4c0d12ed96bb9b48a1a"
+        },
+        {
+          "description": "ATP synthase subunit beta, mitochondrial",
+          "entity_id": "2",
+          "label_asym_ids": [
+            "D",
+            "E",
+            "F"
+          ],
+          "author_asym_ids": [
+            "D",
+            "E",
+            "F"
+          ],
+          "sequence_sha256": "42f0e94051a82ff8b4dfcb79151925399efd32e3132b3ee07ed47977872ec7e1"
+        },
+        {
+          "description": "ATPase inhibitor, mitochondrial",
+          "entity_id": "17",
+          "label_asym_ids": [
+            "BA"
+          ],
+          "author_asym_ids": [
+            "J"
+          ],
+          "sequence_sha256": "5efeeb55411d016768c11f8ee10696252a7f3c683cbeadc48c729ad2436b4a36"
+        },
+        {
+          "description": "ATP synthase subunit e, mitochondrial",
+          "entity_id": "16",
+          "label_asym_ids": [
+            "AA"
+          ],
+          "author_asym_ids": [
+            "T"
+          ],
+          "sequence_sha256": "147c8538980141204fc3edb4b01f5fbd40cde0e76939429578f86dadb6dafdc8"
+        },
+        {
+          "description": "ATP synthase subunit g, mitochondrial",
+          "entity_id": "15",
+          "label_asym_ids": [
+            "Z"
+          ],
+          "author_asym_ids": [
+            "S"
+          ],
+          "sequence_sha256": "8ee4b2d67aee7d1f255f0f5dafc22dfcfa5f63ea1eeda0968ee6c455aba338ab"
+        },
+        {
+          "description": "ATP synthase subunit f, mitochondrial",
+          "entity_id": "14",
+          "label_asym_ids": [
+            "Y"
+          ],
+          "author_asym_ids": [
+            "R"
+          ],
+          "sequence_sha256": "aff659c18f7b41ccc49dc996f677850a197cc84267a9352bc10b6cffd44fe56d"
+        },
+        {
+          "description": "ATP synthase subunit ATP5MJ, mitochondrial",
+          "entity_id": "12",
+          "label_asym_ids": [
+            "W"
+          ],
+          "author_asym_ids": [
+            "P"
+          ],
+          "sequence_sha256": "1cc51887cd23f115d660f3d9771a054e5b038bcb223a04596e14a8e59f6502b6"
+        },
+        {
+          "description": "ATP synthase subunit a",
+          "entity_id": "11",
+          "label_asym_ids": [
+            "V"
+          ],
+          "author_asym_ids": [
+            "N"
+          ],
+          "sequence_sha256": "f04cc5d595c72430155880ed7d557ac1f0a36adce1ef12f35e417ca6534821e3"
+        },
+        {
+          "description": "ATP synthase subunit alpha, mitochondrial",
+          "entity_id": "1",
+          "label_asym_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "sequence_sha256": "c3740990764f62c14c9641b86642a9b08e88451f6bc6f6235dbf54370bfd078b"
+        }
+      ]
+    },
+    {
+      "accession": "8H9V",
+      "entities": [
+        {
+          "description": "ATP synthase subunit f, mitochondrial",
+          "entity_id": "9",
+          "label_asym_ids": [
+            "P"
+          ],
+          "author_asym_ids": [
+            "R"
+          ],
+          "sequence_sha256": "aff659c18f7b41ccc49dc996f677850a197cc84267a9352bc10b6cffd44fe56d"
+        },
+        {
+          "description": "ATP synthase protein 8",
+          "entity_id": "8",
+          "label_asym_ids": [
+            "O"
+          ],
+          "author_asym_ids": [
+            "Q"
+          ],
+          "sequence_sha256": "c0de9bedca6c0d1b636bc8d63d1cf96dac92a1ce36b63781aa958e768679bd45"
+        },
+        {
+          "description": "ATP synthase subunit ATP5MJ, mitochondrial",
+          "entity_id": "7",
+          "label_asym_ids": [
+            "N"
+          ],
+          "author_asym_ids": [
+            "P"
+          ],
+          "sequence_sha256": "1cc51887cd23f115d660f3d9771a054e5b038bcb223a04596e14a8e59f6502b6"
+        },
+        {
+          "description": "ATP synthase subunit a",
+          "entity_id": "6",
+          "label_asym_ids": [
+            "M"
+          ],
+          "author_asym_ids": [
+            "N"
+          ],
+          "sequence_sha256": "f04cc5d595c72430155880ed7d557ac1f0a36adce1ef12f35e417ca6534821e3"
+        },
+        {
+          "description": "ATP synthase subunit d, mitochondrial",
+          "entity_id": "5",
+          "label_asym_ids": [
+            "L"
+          ],
+          "author_asym_ids": [
+            "M"
+          ],
+          "sequence_sha256": "fda2c38ede0a49bf37ba84d815261d9e2599c408aadc50df87a983b1fa054921"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit B1, mitochondrial",
+          "entity_id": "4",
+          "label_asym_ids": [
+            "K"
+          ],
+          "author_asym_ids": [
+            "K"
+          ],
+          "sequence_sha256": "0fd18f7d86b236a74f94552671ac99b0682f9163ce07b4b4da5fc3e93fb5dca8"
+        },
+        {
+          "description": "ATP synthase subunit epsilon, mitochondrial",
+          "entity_id": "3",
+          "label_asym_ids": [
+            "J"
+          ],
+          "author_asym_ids": [
+            "I"
+          ],
+          "sequence_sha256": "1a9fd7caba42ea97f6262247ceeb4afce1b338878b1e1509c9f253bfc4f2e76b"
+        },
+        {
+          "description": "ATP synthase subunit delta, mitochondrial",
+          "entity_id": "2",
+          "label_asym_ids": [
+            "I"
+          ],
+          "author_asym_ids": [
+            "H"
+          ],
+          "sequence_sha256": "f5e0c90afe287d9a6c2dcd0a95e52a1df55bbabd257f55b0de1b04daf3ad96ec"
+        },
+        {
+          "description": "ATP synthase subunit O, mitochondrial",
+          "entity_id": "16",
+          "label_asym_ids": [
+            "AA"
+          ],
+          "author_asym_ids": [
+            "O"
+          ],
+          "sequence_sha256": "fe3aab23cf10c327cb4bfb870ca4216d9463730118feeb21746793a863ce949f"
+        },
+        {
+          "description": "ATP synthase subunit gamma, mitochondrial",
+          "entity_id": "15",
+          "label_asym_ids": [
+            "Z"
+          ],
+          "author_asym_ids": [
+            "G"
+          ],
+          "sequence_sha256": "93db83df58985aa6380af548995f505dad35994a8109b4c0d12ed96bb9b48a1a"
+        },
+        {
+          "description": "ATP synthase subunit beta, mitochondrial",
+          "entity_id": "14",
+          "label_asym_ids": [
+            "W",
+            "X",
+            "Y"
+          ],
+          "author_asym_ids": [
+            "D",
+            "E",
+            "F"
+          ],
+          "sequence_sha256": "42f0e94051a82ff8b4dfcb79151925399efd32e3132b3ee07ed47977872ec7e1"
+        },
+        {
+          "description": "ATP synthase subunit alpha, mitochondrial",
+          "entity_id": "13",
+          "label_asym_ids": [
+            "T",
+            "U",
+            "V"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "sequence_sha256": "c3740990764f62c14c9641b86642a9b08e88451f6bc6f6235dbf54370bfd078b"
+        },
+        {
+          "description": "ATP synthase-coupling factor 6, mitochondrial",
+          "entity_id": "12",
+          "label_asym_ids": [
+            "S"
+          ],
+          "author_asym_ids": [
+            "L"
+          ],
+          "sequence_sha256": "26468b98b2196c4ca855ac6b6e5dfc13819baa062d1e71afaa7bd0bb3dfd6780"
+        },
+        {
+          "description": "ATP synthase subunit e, mitochondrial",
+          "entity_id": "11",
+          "label_asym_ids": [
+            "R"
+          ],
+          "author_asym_ids": [
+            "T"
+          ],
+          "sequence_sha256": "147c8538980141204fc3edb4b01f5fbd40cde0e76939429578f86dadb6dafdc8"
+        },
+        {
+          "description": "ATP synthase subunit g, mitochondrial",
+          "entity_id": "10",
+          "label_asym_ids": [
+            "Q"
+          ],
+          "author_asym_ids": [
+            "S"
+          ],
+          "sequence_sha256": "8ee4b2d67aee7d1f255f0f5dafc22dfcfa5f63ea1eeda0968ee6c455aba338ab"
+        },
+        {
+          "description": "ATP synthase F(0) complex subunit C1, mitochondrial",
+          "entity_id": "1",
+          "label_asym_ids": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "author_asym_ids": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sequence_sha256": "0ba5a89531ea31411bc40e400924a542d61762a58643f089d5ad9a04bf1841c2"
+        }
+      ]
+    }
+  ]
+}

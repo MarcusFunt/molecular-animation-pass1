@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scope": "full Pass 2",
+  "overall": "incomplete",
+  "owner_acceptance": "unreviewed",
+  "scope_exception": "none",
+  "shots": [
+    {
+      "id": "myosin_v",
+      "technical": "blocked",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "reason": "Compatible Va states, actin polarity and two-head controller are not mapped."
+    },
+    {
+      "id": "myosin_ii",
+      "technical": "blocked",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "reason": "Motor and lever states, actin context and power stroke are not mapped."
+    },
+    {
+      "id": "atp_synthase",
+      "technical": "blocked",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "reason": "Membrane registration and symmetry-aware rotor/stator mapping remain unvalidated."
+    },
+    {
+      "id": "protein_folding",
+      "technical": "passed",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "scene_sha256": "495db523e38384ef5774988c13414dbd292e9938b70a54913b3a8da6a2e0626e",
+      "video_sha256": "558279b2565ecb3e1677e6ade736b4250faf3e7d484a63bbb24e0c417de8b141",
+      "prepared_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
+      "continuity_warning_count": 21,
+      "local_output": "pass2_outputs/chignolin-folding-v2"
+    },
+    {
+      "id": "transcription",
+      "technical": "blocked",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "reason": "Polymerase, DNA strands and RNA exit path are not mapped."
+    },
+    {
+      "id": "translation",
+      "technical": "blocked",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "reason": "Compatible mRNA, tRNA and ribosome states are not mapped."
+    },
+    {
+      "id": "mitochondria",
+      "technical": "blocked",
+      "scientific_review": "unreviewed",
+      "visual_review": "unreviewed",
+      "reason": "Membrane orientation, compatible complexes and crowding are not established."
+    }
+  ]
+}

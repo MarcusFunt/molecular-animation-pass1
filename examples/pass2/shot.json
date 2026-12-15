@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "adk-example",
+  "learning_goal": "Inspect a modeled adenylate kinase transition",
+  "asset_ids": ["pdb:4AKE", "pdb:1AKE", "pass1:adk-modeled-path"],
+  "motion_id": "motion:adk-modeled-path",
+  "camera": {"type": "orthographic", "placement": "fixed"},
+  "frame_start": 1,
+  "frame_end": 24,
+  "fps": 24,
+  "review_requirements": ["scientific", "visual"],
+  "created_at": "2026-12-15"
+}

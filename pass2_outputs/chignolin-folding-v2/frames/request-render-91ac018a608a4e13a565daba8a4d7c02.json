@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": "render-91ac018a608a4e13a565daba8a4d7c02",
+  "operation": "render",
+  "input_manifest": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\frames\\manifest-render-91ac018a608a4e13a565daba8a4d7c02.json",
+  "output_dir": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\chignolin-folding-v2\\frames",
+  "required_artifacts": [
+    "render-91ac018a608a4e13a565daba8a4d7c02.json"
+  ],
+  "profile_id": "native-workbench-1"
+}

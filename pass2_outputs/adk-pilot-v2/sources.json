@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "4AKE",
+      "type": "experimental endpoint",
+      "sha256": "fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9",
+      "local_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\assets\\4AKE.cif",
+      "url": "https://www.rcsb.org/structure/4AKE",
+      "chain": "A"
+    },
+    {
+      "id": "1AKE",
+      "type": "experimental endpoint",
+      "sha256": "01f41b1b42318a1a5df7f650dbab881677aa0e8d825f7c42dd26ae16a94c0948",
+      "local_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\assets\\1AKE.cif",
+      "url": "https://www.rcsb.org/structure/1AKE",
+      "chain": "A"
+    },
+    {
+      "id": "adk_path",
+      "type": "modeled path",
+      "sha256": "d8eef088d10d740e2e7cf78f424bac563793995210d05c0b652353a473775a5a",
+      "local_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\assets\\adk_relaxed_ca.pdb",
+      "url": "Pass 1 assets/adk_relaxed_ca.pdb",
+      "chain": "A"
+    }
+  ],
+  "notes": [
+    "Endpoint chain A selections follow the Pass 1 asymmetric-unit mapping; an assembly is not inferred.",
+    "Original structures and generated path are preserved unchanged; see Pass 1 DATA_SOURCES.md for citations and terms.",
+    "The path uses constrained domain interpolation and has no established kinetic timing or validated physical mechanism.",
+    "Pass 1 heavy-atom screening excludes disulfides, ligands, hydrogen and nonstandard bonds; solver convergence is not established."
+  ]
+}
