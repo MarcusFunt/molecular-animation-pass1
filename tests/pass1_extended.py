@@ -142,7 +142,8 @@ def run_extended(root, run, step, blender, python, images, encode):
         base=repo/"renders"/"channelrhodopsin"
         previous=set(base.glob("preview-*"))
         r=step("amadeus_preview",pipe+["preview","channelrhodopsin","--frames","1-24",
-            "--step","1","--percent","25","--samples","16"],cwd=repo,env=e,timeout=600)
+            "--step","1","--percent","25","--samples","16"],cwd=repo,env=e,
+            inputs=[base/"build-result.json"],timeout=600)
         new=[p for p in base.glob("preview-*") if p.is_dir() and p not in previous]
         if not new and r["status"]=="passed":
             import re
@@ -150,11 +151,12 @@ def run_extended(root, run, step, blender, python, images, encode):
             if match: new=[base/match.group()]
         if r["status"]=="passed" and len(new)==1 and new[0].is_dir():
             folder=new[0]
-            step("amadeus_motion",pipe+["motion",folder],cwd=repo,env=e,timeout=120)
+            step("amadeus_motion",pipe+["motion",folder],cwd=repo,env=e,inputs=[folder],timeout=120)
             take=next((f"take-{i:02d}" for i in range(99,-1,-1) if not (base/f"take-{i:02d}").exists()),None)
             if take:
                 step("amadeus_render",pipe+["render","channelrhodopsin","--take",take,"--frames","1-24",
-                    "--step","1","--percent","25","--samples","16"],cwd=repo,env=e,timeout=600)
+                    "--step","1","--percent","25","--samples","16"],cwd=repo,env=e,
+                    inputs=[base/"build-result.json"],timeout=600)
             seq=run/"amadeus-frames";seq.mkdir(exist_ok=True)
             files=sorted(folder.glob("*.png"))
             if len(files)!=24: raise ValueError(f"Expected 24 Amadeus frames, found {len(files)}")

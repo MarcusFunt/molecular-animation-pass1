@@ -95,6 +95,7 @@ def main():
         "--output", out/"output-verification.json"])
     add("unit-check", py+["-m", "unittest", "discover", "-s", root/"tests", "-p", "test_closure_checks.py", "-v"])
     add("sampling-check", py+["-m", "unittest", "discover", "-s", root/"tests", "-p", "test_coordinate_sampling.py", "-v"])
+    add("evidence-check", py+["-m", "unittest", "discover", "-s", root/"tests", "-p", "test_pass1_evidence.py", "-v"])
     if args.dry_run:
         for name, cmd, _ in tasks:
             print(name, subprocess.list2cmdline(cmd))

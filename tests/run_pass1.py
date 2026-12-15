@@ -16,7 +16,9 @@ BLENDER = Path(os.environ.get("PASS1_BLENDER", shutil.which("blender") or "blend
 PY = Path(os.environ.get("PASS1_ENV_ROOT", ROOT / "environments"))
 FFMPEG = shutil.which("ffmpeg")
 FFPROBE = shutil.which("ffprobe")
-from pass1_fingerprint import SCHEMA, digest_file, inventory, source_inventory, fingerprint, reusable
+from pass1_fingerprint import (SCHEMA, digest_file, inventory, fingerprint, reusable)
+from pass1_render_evidence import (expected_frames, frame_state, check_fresh_frames,
+                                   render_frames, collect_inputs)
 import argparse
 parser=argparse.ArgumentParser(description="Run independent Pass 1 tests")
 parser.add_argument("--resume", help="Existing run directory name under runs/")
@@ -82,7 +84,7 @@ def env_for(profile=None, utf8=False):
         e["BLENDER_USER_DATAFILES"] = str(base / "datafiles")
     return e
 
-def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), validate=None):
+def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), inputs=(), validate=None):
     for previous in records:
         if previous["id"]==name and previous.get("status")=="passed":
             return previous
@@ -90,10 +92,14 @@ def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), validate=Non
     effective_env=env or os.environ.copy()
     workdir=Path(cwd or ROOT)
     profile=effective_env.get("BLENDER_USER_RESOURCES")
-    inputs=source_inventory(ROOT, profile)
-    fp=fingerprint(cmd,workdir,effective_env,inputs,outputs)
+    frames=render_frames(ROOT,name)
+    outputs=tuple(dict.fromkeys([*outputs,*frames]))
+    input_record,inputs_complete=collect_inputs(ROOT,name,workdir,profile,inputs)
+    fp=fingerprint(cmd,workdir,effective_env,input_record,outputs)
     old=prior_records.get(name)
     can_reuse,why=reusable(old,fp) if name not in args.rerun else (False,"explicit force rerun")
+    if not inputs_complete:
+        can_reuse,why=False,"declared inputs could not be verified"
     if can_reuse:
         try:
             validation=validate() if validate else old.get("validation")
@@ -109,6 +115,7 @@ def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), validate=Non
            "log":str(log), "expected_outputs":[str(x) for x in outputs],
            "fingerprint":fp,"reuse_decision":why}
     records.append(rec); save()
+    previous_frames=frame_state(frames)
     started = time.time()
     try:
         if not Path(cmd[0]).exists() and shutil.which(str(cmd[0])) is None:
@@ -131,6 +138,11 @@ def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), validate=Non
             if not path.exists() or (path.is_file() and (path.stat().st_size == 0 or path.stat().st_mtime < started - 3)):
                 rec["status"] = "failed"
                 rec.setdefault("errors", []).append("Missing, empty or stale output: " + str(path))
+        if code == 0 and frames:
+            try: rec["frame_validation"]=check_fresh_frames(previous_frames,frames)
+            except ValueError as exc:
+                rec["status"]="failed"
+                rec.setdefault("errors",[]).append(str(exc))
         if code == 0 and validate:
             try: rec["validation"] = validate()
             except Exception as exc:
@@ -169,10 +181,11 @@ def encode(name, folder, count, fps=24):
         records.append({"id":name+"_encode","status":"blocked","error":"ffmpeg/ffprobe unavailable"});save();return
     output=RUN/"videos"/(name+".mp4")
     r=step(name+"_encode",[FFMPEG,"-v","error","-y","-framerate",str(fps),"-i",folder/"frame_%04d.png",
-           "-frames:v",str(count),"-c:v","libx264","-pix_fmt","yuv420p","-an",output],outputs=[output],timeout=120)
+           "-frames:v",str(count),"-c:v","libx264","-pix_fmt","yuv420p","-an",output],outputs=[output],
+           inputs=expected_frames(folder,count),timeout=120)
     if r["status"]!="passed": return
     probe=step(name+"_probe",[FFPROBE,"-v","error","-select_streams","v:0","-show_entries",
-         "stream=codec_name,width,height,avg_frame_rate,nb_frames","-of","json",output],timeout=30)
+         "stream=codec_name,width,height,avg_frame_rate,nb_frames","-of","json",output],inputs=[output],timeout=30)
     if probe["status"]=="passed":
         try:
             j=json.loads(Path(probe["log"]).read_text(encoding="utf-8-sig"))
@@ -182,7 +195,7 @@ def encode(name, folder, count, fps=24):
             probe["validation"]=stream
         except Exception as exc: probe.update(status="failed",error=str(exc))
         save()
-    step(name+"_decode",[FFMPEG,"-v","error","-i",output,"-f","null","-"],timeout=120)
+    step(name+"_decode",[FFMPEG,"-v","error","-i",output,"-f","null","-"],inputs=[output],timeout=120)
 
 def blender(name, script, profile="molecularnodes", outputs=(), timeout=300):
     return step(name,[BLENDER,"-b","--python-exit-code","1","--python",TESTS/script],
@@ -193,6 +206,9 @@ def python(name, envname, script, outputs=(), timeout=300, utf8=False, validate=
                 env=env_for(utf8=utf8),outputs=outputs,timeout=timeout,validate=validate)
 
 try:
+    # Verify the evidence machinery before running expensive tool tests.
+    step("evidence_regressions", [sys.executable,"-B","-m","unittest","discover","-s",TESTS,
+                                  "-p","test_pass1_evidence.py","-v"], timeout=180)
     # Pure science tests first; failures don't abort independent cases.
     python("science_trajectory_alignment","science","science_independent.py",
            [ROOT/"reports"/"science-test-results.json"],validate=science_json)
