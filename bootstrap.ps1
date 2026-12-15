@@ -4,7 +4,7 @@ $Lab = 'D:\projects\molecular-animation\pass1'
 $env:UV_CACHE_DIR = "$Lab\cache\uv"
 $env:GIT_TERMINAL_PROMPT = '0'
 $ErrorActionPreference = 'Continue'
-$python = 'C:\Users\USER\AppData\Local\Programs\Python\Python311\python.exe'
+$python = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $envpath = "$Lab\environments\science"
 uv venv --python $python $envpath 2>&1 | Tee-Object "$Lab\logs\science-venv.log"
 if ($LASTEXITCODE -eq 0) {

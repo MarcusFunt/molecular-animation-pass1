@@ -1,0 +1,248 @@
+{
+  "scene": "<EVIDENCE>\\runs\\assembly\\assembly.blend",
+  "camera": "Camera",
+  "frames": 47,
+  "position_tolerance": 0.0001,
+  "angle_tolerance_radians": 0.001,
+  "max_position_error": 0.0,
+  "max_angle_error_radians": 0.0,
+  "endpoint_separation": 68.26889547842231,
+  "samples": [
+    {
+      "frame": 1,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 2,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 3,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 4,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 5,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 6,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 7,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 8,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 9,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 10,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 11,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 12,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 13,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 14,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 15,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 16,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 17,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 18,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 19,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 20,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 21,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 22,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 23,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 24,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 25,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 26,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 27,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 28,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 29,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 30,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 31,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 32,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 33,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 34,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 35,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 36,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 37,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 38,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 39,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 40,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 41,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 42,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 43,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 44,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 45,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 46,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    },
+    {
+      "frame": 47,
+      "position_error": 0.0,
+      "angle_error_radians": 0.0
+    }
+  ],
+  "passed": true
+}

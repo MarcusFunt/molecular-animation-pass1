@@ -1,17 +1,17 @@
 # Molecular Machinery Animation — Pass 1
 
-Independent tests of molecular animation, structural analysis, simulation and rendering tools on a Windows RTX 3060 workstation. The final run recorded **145 passing automated checks and 26 review videos**. Human artistic approval remains unverified. Pass 2 integration has not started.
+Independent tests of molecular animation, structural analysis, simulation and rendering tools on a Windows RTX 3060 workstation. The final matched-source run passed 143 automated checks. Human artistic approval remains unverified. Pass 2 has not started.
 
 ## Start here
 
-- [Final review](reports/PASS1_FINAL_REVIEW.md)
-- [Test evidence and limitations](reports/PASS1_EVIDENCE.md)
-- [Compatibility matrix](reports/PASS1_COMPATIBILITY.md)
-- [Data sources and attribution](DATA_SOURCES.md)
-- [Benchmark data](benchmarks/)
+- [Pass 1 closure review](reports/PASS1_CLOSURE_REVIEW.md)
+- [Coverage and motion capabilities](reports/closure-20261215/coverage-and-capabilities.md)
+- [Final test catalogue](reports/closure-20261215/test-catalogue.json)
+- [Visual review and corrected clips](visual_improvements/deliverables/)
+- [Renderer benchmarks](reports/closure-20261215/benchmark-review.md)
 - [Installation manifests and locks](manifests/)
-- [Final run and videos](runs/20261215-115735/)
-- [Consecutive-frame review sheets](reports/review_sheets/)
+- [Data sources and attribution](DATA_SOURCES.md)
+- [Historical final review](reports/PASS1_FINAL_REVIEW.md)
 
 ## Preview images
 

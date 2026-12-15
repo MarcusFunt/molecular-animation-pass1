@@ -1,0 +1,22 @@
+{
+  "openmm": {
+    "source_frames": 10,
+    "sites": 76,
+    "display_frames": 47,
+    "scale": 5,
+    "max_coordinate_error_A": 1.2789769243681803e-13,
+    "max_step_A": 0.09295850013705133,
+    "last_step_A": 0.08596842271825439,
+    "tolerance_A": 1e-08
+  },
+  "adk": {
+    "original_samples_preserved": 24,
+    "display_frames": 47,
+    "backbone_bonds": 855,
+    "max_relative_backbone_change": 0.04868752907824623,
+    "flagged_bond_frames": 0,
+    "max_nonlocal_heavy_pairs_under_2A": 0,
+    "limits": "Backbone and nonlocal heavy-atom screen only. Hydrogens, ligands and nonstandard bonds excluded."
+  },
+  "status": "passed"
+}

@@ -1,0 +1,249 @@
+{
+  "scope": "Tracked and nonignored untracked files. Text <= 6 MiB. Pattern scan only.",
+  "file_counts": {
+    ".json": 173,
+    ".md": 19,
+    ".png": 1410,
+    ".py": 124,
+    ".mp4": 55,
+    "": 4,
+    ".yml": 1,
+    ".ps1": 6,
+    ".cif": 7,
+    ".pdb": 7,
+    ".mvsj": 1,
+    ".dcd": 3,
+    ".npz": 6,
+    ".psf": 2,
+    ".mvstory": 1,
+    ".simularium": 1,
+    ".txt": 26,
+    ".in": 9,
+    ".csv": 2,
+    ".yaml": 1,
+    ".exr": 31,
+    ".mkv": 1,
+    ".npy": 1,
+    ".xml": 1,
+    ".log": 212,
+    ".blend": 35,
+    ".mnsession": 9,
+    ".cxs": 1,
+    ".cjs": 2
+  },
+  "findings": [],
+  "repository_license_file_inventory": {
+    "MolecularNodes": {
+      "source": "https://github.com/BradyAJohnston/MolecularNodes",
+      "recorded_commit": "4a754bc2872506d5f39a148b8437d1773f29fde7",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "first_lines": [
+            "                    GNU GENERAL PUBLIC LICENSE",
+            "                       Version 3, 29 June 2007",
+            "",
+            " Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+            " Everyone is permitted to copy and distribute verbatim copies"
+          ]
+        },
+        {
+          "file": "LICENSE.OLD",
+          "sha256": "ed20d9547e2e377c59fde2a869415fb4c21429fafbe3a2d5695635f1c0616472",
+          "first_lines": [
+            "This text is included pursuant to the obligations of an upstream licence and must be",
+            "retained in any derivatives, but it is not the licence applicable to this code",
+            "",
+            "MIT License",
+            ""
+          ]
+        }
+      ],
+      "observed_head": "4a754bc2872506d5f39a148b8437d1773f29fde7"
+    },
+    "ProteinBlender": {
+      "source": "https://github.com/Animation-Lab/ProteinBlender",
+      "recorded_commit": "2aa7acbd674d449827f117864ed494fbcb7521a6",
+      "local_license_files": [],
+      "observed_head": "2aa7acbd674d449827f117864ed494fbcb7521a6"
+    },
+    "blender_gala": {
+      "source": "https://github.com/maomlab/blender_gala",
+      "recorded_commit": "ed1806e94fb6f4bfa02bc564286cd26e9944bd66",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+          "first_lines": [
+            "                    GNU GENERAL PUBLIC LICENSE",
+            "                       Version 3, 29 June 2007",
+            "",
+            " Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+            " Everyone is permitted to copy and distribute verbatim copies"
+          ]
+        }
+      ],
+      "observed_head": "ed1806e94fb6f4bfa02bc564286cd26e9944bd66"
+    },
+    "Molecular_Animation": {
+      "source": "https://github.com/AmadeusBio-ai/Molecular_Animation",
+      "recorded_commit": "14bf9e49026446aa850ca190d4bf5c69a3f2b43a",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+          "first_lines": [
+            "                                 Apache License",
+            "                           Version 2.0, January 2004",
+            "                        http://www.apache.org/licenses/",
+            "",
+            "   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+          ]
+        },
+        {
+          "file": "NOTICE",
+          "sha256": "12703a2b71a91089443a15e55daceba27c33e4cf793d8c413f307629ff8de04e",
+          "first_lines": [
+            "Molecular Animation",
+            "Copyright 2026 AmadeusBio.ai",
+            "",
+            "This product includes software developed at AmadeusBio.ai (https://github.com/AmadeusBio-ai).",
+            "Structure files in assets/pdb/ and projects/website/pdb/ are from the RCSB Protein Data Bank (https://www.rcsb.org) and are in the public domain (CC0 1.0),"
+          ]
+        }
+      ],
+      "observed_head": "14bf9e49026446aa850ca190d4bf5c69a3f2b43a"
+    },
+    "proteinmotion": {
+      "source": "https://github.com/pdpppd/proteinmotion",
+      "recorded_commit": "171dc5eab41a9e42fa8d63ef4d54272e67415387",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "492ea2a241efd49a02363609eca1cfb0bdca27dffdd4360915850ce9ea8c174f",
+          "first_lines": [
+            "MIT License",
+            "",
+            "Copyright (c) 2026 ProteinMotion contributors",
+            "",
+            "Permission is hereby granted, free of charge, to any person obtaining a copy"
+          ]
+        }
+      ],
+      "observed_head": "171dc5eab41a9e42fa8d63ef4d54272e67415387"
+    },
+    "nodebpy": {
+      "source": "https://github.com/BradyAJohnston/nodebpy",
+      "recorded_commit": "0112819cec3e417f6d710ea7bb940fd3d45af71c",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+          "first_lines": [
+            "                    GNU GENERAL PUBLIC LICENSE",
+            "                       Version 3, 29 June 2007",
+            "",
+            " Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+            " Everyone is permitted to copy and distribute verbatim copies"
+          ]
+        }
+      ],
+      "observed_head": "0112819cec3e417f6d710ea7bb940fd3d45af71c"
+    },
+    "databpy": {
+      "source": "https://github.com/BradyAJohnston/databpy",
+      "recorded_commit": "b9eb161c0dd691b96e05915335565bb6f940ef90",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+          "first_lines": [
+            "                    GNU GENERAL PUBLIC LICENSE",
+            "                       Version 3, 29 June 2007",
+            "",
+            " Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+            " Everyone is permitted to copy and distribute verbatim copies"
+          ]
+        }
+      ],
+      "observed_head": "b9eb161c0dd691b96e05915335565bb6f940ef90"
+    },
+    "cellpack": {
+      "source": "https://github.com/mesoscope/cellpack",
+      "recorded_commit": "5b614e0d8519f75824b853c69e6f04b75e2af3a2",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "7df41a2b3c8aa137e47224fddbc04219c0d500363217bf4198b4d58d63497d56",
+          "first_lines": [
+            "MIT License",
+            "",
+            "Copyright (c) 2021, Graham Johnson, Ludovic Autin, Megan Riel-Mehan, ",
+            "",
+            "Permission is hereby granted, free of charge, to any person obtaining a copy"
+          ]
+        }
+      ],
+      "observed_head": "5b614e0d8519f75824b853c69e6f04b75e2af3a2"
+    },
+    "mol-view-spec": {
+      "source": "https://github.com/molstar/mol-view-spec",
+      "recorded_commit": "45c11f90ed7b1ee96bff03dea2f049ad55a8c7aa",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "e45cc15f7e2f6d830d1205eebd125723a20681fb4f09af9c0c4cd02197fdfe6f",
+          "first_lines": [
+            "The MIT License",
+            "",
+            "    Copyright (c) 2023 - now, Mol-view-spec contributors",
+            "",
+            "Permission is hereby granted, free of charge, to any person obtaining a copy"
+          ]
+        }
+      ],
+      "observed_head": "45c11f90ed7b1ee96bff03dea2f049ad55a8c7aa"
+    },
+    "mol-view-stories": {
+      "source": "https://github.com/molstar/mol-view-stories",
+      "recorded_commit": "3a415ab4bf4f446ff2c41ecb073d2c51bf922f45",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "e0addaa7dd45d1f448d4cef28396356b78c4728288b1190f57bb0e05822bcba1",
+          "first_lines": [
+            "The MIT License",
+            "",
+            "    Copyright (c) 2025 - now, MolViewSpec contributors",
+            "",
+            "Permission is hereby granted, free of charge, to any person obtaining a copy"
+          ]
+        }
+      ],
+      "observed_head": "3a415ab4bf4f446ff2c41ecb073d2c51bf922f45"
+    },
+    "simulariumio": {
+      "source": "https://github.com/simularium/simulariumio",
+      "recorded_commit": "2ba5cbcfc53485fbb4e2b2e3d0895a20f4f56082",
+      "local_license_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "82edd7e72548b2e3e9361952e485db1cc5a6bebcfd2fab068ed4fdd23e762234",
+          "first_lines": [
+            "                                 Apache License",
+            "                           Version 2.0, January 2004",
+            "                        http://www.apache.org/licenses/",
+            "",
+            "   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+          ]
+        }
+      ],
+      "observed_head": "2ba5cbcfc53485fbb4e2b2e3d0895a20f4f56082"
+    }
+  },
+  "limitations": [
+    "Local license files may include uncommitted changes. Review against recorded releases.",
+    "This scan does not inspect binary metadata or establish rights to redistribute derived assets."
+  ]
+}

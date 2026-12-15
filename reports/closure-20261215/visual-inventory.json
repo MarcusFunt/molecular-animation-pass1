@@ -1,0 +1,502 @@
+{
+  "scope": "Tracked video paths plus the new F02 output. Original historical videos are retained.",
+  "reviewer": "Assistant, 2026-12-15",
+  "limitations": "Frame and sheet inspection is technical only. Continuous normal-speed human review remains open.",
+  "videos": [
+    {
+      "path": "renders/adk_morph.mp4",
+      "sha256": "c6a99fcdf1268bc4c0b3d87ccddbe228785064e384d8a5ce00c7cf849c4b3f55",
+      "bytes": 34040,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "renders/proteinmotion.mp4",
+      "sha256": "c42634ed0e484f7c6b3dd1b6ac383a18bf6a227bbd60b7a711af59b13d556fa2",
+      "bytes": 101609,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "renders/proteinmotion_cycle.mp4",
+      "sha256": "f3e0f059fc48ef93a2b0a0213a5cddd24dec0bf3d5085c418fb3fb23a957a68f",
+      "bytes": 477640,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "renders/proteinmotion_f03.mp4",
+      "sha256": "d09cad5fe8b1b597703f86da6a8dad16883d192e7bdbcf9177aa7deaee6be8d8",
+      "bytes": 220678,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "renders/proteinmotion_hinge.mp4",
+      "sha256": "9cf5b740a1321919d3c54adf5fcfdd1e1ee013c6e3458e2db4842ce45242805f",
+      "bytes": 27064,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "renders/proteinmotion_morph.mp4",
+      "sha256": "281c7114e83664965cb36338a420949bc546db30a9f37fee5a43ae398dd6361b",
+      "bytes": 126123,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "renders/workbench-test.mp4",
+      "sha256": "7269027e9ccf938a2d9453df05cd5956c09c1c684fce854c9d9381c3828c0874",
+      "bytes": 20810,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-110022/videos/adk_morph.mp4",
+      "sha256": "c6a99fcdf1268bc4c0b3d87ccddbe228785064e384d8a5ce00c7cf849c4b3f55",
+      "bytes": 34040,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-110022/videos/openmm_trajectory.mp4",
+      "sha256": "ee720b64a6b214a81558535840c0fd3c3f9a1a1d8357857f16fc44f6c2e2341b",
+      "bytes": 16758,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-110022/videos/proteinblender_domain.mp4",
+      "sha256": "51b7d6c4e8b410c638559943477cd263a7b43e2f231b34362d56d788d986d90b",
+      "bytes": 18142,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "runs/20261215-110022/videos/proteinmotion.mp4",
+      "sha256": "c42634ed0e484f7c6b3dd1b6ac383a18bf6a227bbd60b7a711af59b13d556fa2",
+      "bytes": 101609,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-110022/videos/workbench.mp4",
+      "sha256": "7269027e9ccf938a2d9453df05cd5956c09c1c684fce854c9d9381c3828c0874",
+      "bytes": 20810,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-110227/videos/adk_morph.mp4",
+      "sha256": "c6a99fcdf1268bc4c0b3d87ccddbe228785064e384d8a5ce00c7cf849c4b3f55",
+      "bytes": 34040,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-110227/videos/openmm_trajectory.mp4",
+      "sha256": "0443d8e15e5ef3becbe02562a0e98afd9c0a41c80dc83b355795335bb70f8827",
+      "bytes": 16812,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-110227/videos/proteinblender_domain.mp4",
+      "sha256": "51b7d6c4e8b410c638559943477cd263a7b43e2f231b34362d56d788d986d90b",
+      "bytes": 18142,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "runs/20261215-110227/videos/proteinmotion.mp4",
+      "sha256": "c42634ed0e484f7c6b3dd1b6ac383a18bf6a227bbd60b7a711af59b13d556fa2",
+      "bytes": 101609,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-110227/videos/workbench.mp4",
+      "sha256": "7269027e9ccf938a2d9453df05cd5956c09c1c684fce854c9d9381c3828c0874",
+      "bytes": 20810,
+      "disposition": "Earlier historical output",
+      "review_scope": "Superseded by later catalogue runs. No new individual visual approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-115735/videos/F04_illustrative.mp4",
+      "sha256": "e9a721a33f14f9e0a677e0c4ff4cfcecdc7654b91a0aecc9657cb3b158eb3cb4",
+      "bytes": 32281,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/adk_deposited_md.mp4",
+      "sha256": "913d40d802164791a85f6a4f0c19fce3682036e53963467c61a59352c5705ae8",
+      "bytes": 57718,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/adk_morph.mp4",
+      "sha256": "c6a99fcdf1268bc4c0b3d87ccddbe228785064e384d8a5ce00c7cf849c4b3f55",
+      "bytes": 34040,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-115735/videos/adk_relaxed_motion.mp4",
+      "sha256": "17d8c7e1ff37b6f6b050d4299785ac72850abf6f007334b0f21da266e8948607",
+      "bytes": 35485,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/amadeus_channelrhodopsin.mp4",
+      "sha256": "3f2ddb84a588a2c4b0641e4d9862ddb28c8d3b08a93089c40f212cc1dff2b9fb",
+      "bytes": 129932,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/amadeus_cycle.mp4",
+      "sha256": "448271b560f17eb4c4cf099df762a81106a75578477552303703b31a84bda15a",
+      "bytes": 77139,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/amadeus_f03.mp4",
+      "sha256": "9995de9e0cfa4b0bca605fe5970da7e7ded3b24e44313e37cf3f95e1bd27ed4e",
+      "bytes": 55522,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/amadeus_hinge.mp4",
+      "sha256": "c4a23dea8235883ee7fcb43a5976a3546c74fec6b9e8816740212999e218ae49",
+      "bytes": 22469,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/amadeus_morph.mp4",
+      "sha256": "2f6a44151faca9a2e0f40317376a6a59806c570ef89709748cdcbcd9bfa97c3c",
+      "bytes": 18926,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/benchmark_cycles.mp4",
+      "sha256": "aacefddf24ff049c20210008f7f9fb1e8a170dc6d62b87d72d815b38b67366bd",
+      "bytes": 65445,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/benchmark_eevee.mp4",
+      "sha256": "1b6b25aa9e72697497f7468021b146361053cb1071e3c571857e611c431af695",
+      "bytes": 66739,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/benchmark_workbench.mp4",
+      "sha256": "569ed7614c696370303d867e769fc122fbc58e7cf6a769c3ead7e9f9525bed7b",
+      "bytes": 46784,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/chignolin_folding.mp4",
+      "sha256": "fb1616c2e56ac02fa429e5813cf2d6d77d5f42b4e12f20c1ec59d6cef99abb7c",
+      "bytes": 34477,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/mechanical_cycle.mp4",
+      "sha256": "1e8f307010621740cfc64503b43c13303c3c06f23df5cc74f6ea63e826cdf94e",
+      "bytes": 58182,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/molstories_viewer.mp4",
+      "sha256": "db14a86ab79fb2cff6c3f8f4ef7427dcae4fb3c46054320c8ba207725f2199f5",
+      "bytes": 117161,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/nodebpy_animation.mp4",
+      "sha256": "a172da058984596db15a1f15f570c04bfb103b138ddb834574ce205ba0fac425",
+      "bytes": 14808,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/openmm_trajectory.mp4",
+      "sha256": "f45c474ec16a1f272b1093d8fc6fff4913b02827ba95b97cbdf3275879ae58fe",
+      "bytes": 16241,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinblender_domain.mp4",
+      "sha256": "0cbd0a5da58bf10fab51e08ce2597e045023713d0b688d8d0ef8bbe56e81118b",
+      "bytes": 19710,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinblender_morphset.mp4",
+      "sha256": "89e7053b50bc63ab5f33aceb34ce486c8765359d70af7f7c4974ccbfc2576af7",
+      "bytes": 28953,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinmotion.mp4",
+      "sha256": "c42634ed0e484f7c6b3dd1b6ac383a18bf6a227bbd60b7a711af59b13d556fa2",
+      "bytes": 101609,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinmotion_cycle.mp4",
+      "sha256": "f3e0f059fc48ef93a2b0a0213a5cddd24dec0bf3d5085c418fb3fb23a957a68f",
+      "bytes": 477640,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinmotion_f03.mp4",
+      "sha256": "d09cad5fe8b1b597703f86da6a8dad16883d192e7bdbcf9177aa7deaee6be8d8",
+      "bytes": 220678,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinmotion_hinge.mp4",
+      "sha256": "9cf5b740a1321919d3c54adf5fcfdd1e1ee013c6e3458e2db4842ce45242805f",
+      "bytes": 27064,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "runs/20261215-115735/videos/proteinmotion_morph.mp4",
+      "sha256": "281c7114e83664965cb36338a420949bc546db30a9f37fee5a43ae398dd6361b",
+      "bytes": 126123,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 2
+    },
+    {
+      "path": "runs/20261215-115735/videos/simularium_viewer.mp4",
+      "sha256": "066bb3f5184d2d655ba0118083d21974c7af48c425e4d6349da6254bb1617a63",
+      "bytes": 27750,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "runs/20261215-115735/videos/workbench.mp4",
+      "sha256": "7269027e9ccf938a2d9453df05cd5956c09c1c684fce854c9d9381c3828c0874",
+      "bytes": 20810,
+      "disposition": "Historical catalogue output",
+      "review_scope": "Historical review sheets and evidence retained under reports; no fresh full-speed approval claimed.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 4
+    },
+    {
+      "path": "visual_improvements/deliverables/adk_constrained.mp4",
+      "sha256": "847d1890a6e0e6285aca14082b6d8f229af55255cf8e56fc06a0b367d923fa87",
+      "bytes": 418354,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/adk_constrained_side.mp4",
+      "sha256": "a86f0ec5ae72b3d5aa9b9e70511a9afaea3550975509f93f6cff593cf5538756",
+      "bytes": 393907,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/adk_dims.mp4",
+      "sha256": "acb34b34c93a11d15314391d9492ea95f679bb6abda585cd6cca734e7e800059",
+      "bytes": 567906,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/adk_dims_side.mp4",
+      "sha256": "9473f71dd83c4b85a33077a974a010de382ed555904cb74b33c788b80d8e6d53",
+      "bytes": 515325,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/adk_linear.mp4",
+      "sha256": "a714869d6b9f811f708de2c59db0a6adc249fbfc5a9435b190dad1c2077d7846",
+      "bytes": 376644,
+      "disposition": "Retained negative control for linear interpolation",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/assembly_orbit.mp4",
+      "sha256": "fdaf35ed404e1a95c96507502bc601a1029aa53807a8910377e59da704fe2035",
+      "bytes": 937635,
+      "disposition": "Corrected output, sampled technical frame review",
+      "review_scope": "Closure review and corresponding video. Full-speed human approval unrecorded.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/chignolin.mp4",
+      "sha256": "00428c7a9e48fbfcca5122d27cd050a7e8d280a9061d53e4631ce7da698855a8",
+      "bytes": 240330,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/f02_molecularnodes.mp4",
+      "sha256": "845e24e718545ec0ca37060ca8bb0d62a5b2ba666c7b45fd59eb90add7f33ac0",
+      "bytes": 157777,
+      "disposition": "Corrected output, sampled technical frame review",
+      "review_scope": "Closure review and corresponding video. Full-speed human approval unrecorded.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/openmm_amplified.mp4",
+      "sha256": "111670336ab233ccf6dbdca64eb4bc9fc48b561a9639e509325405bcc599f32d",
+      "bytes": 310762,
+      "disposition": "Corrected output, sampled technical frame review",
+      "review_scope": "Closure review and corresponding video. Full-speed human approval unrecorded.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/prody_mode.mp4",
+      "sha256": "2f7ed631a2bf3ee544893efbf27f7f1a4abc5532d7dec6740cd70234ac5f33fa",
+      "bytes": 196351,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Original endpoint sheet inspected. Extrema sheet regenerated for interpretation.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/proteinblender_controllers.mp4",
+      "sha256": "530f50a7b92d15f48c495fbafcc31e9aab778df18469cb97f6582c1cffe47aaf",
+      "bytes": 288382,
+      "disposition": "Corrected output, sampled technical frame review",
+      "review_scope": "Closure review and corresponding video. Full-speed human approval unrecorded.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    },
+    {
+      "path": "visual_improvements/deliverables/rotor_contact.mp4",
+      "sha256": "869a472494504cf1e14c00a8e659ea2fb7715bb127e863eed1264f5bce33956d",
+      "bytes": 278584,
+      "disposition": "Diagnostic or contextual output, sampled sheet review",
+      "review_scope": "Corresponding deliverables sheet inspected. Continuous playback unverified.",
+      "artistic_approval": "not inspected",
+      "duplicate_content_count": 1
+    }
+  ]
+}

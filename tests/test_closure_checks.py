@@ -7,7 +7,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/"visual_improvements"))
 sys.path.insert(0, str(ROOT/"tests"))
-from validation_checks import check_coordinates, check_loop, check_summary, check_viewport
+from validation_checks import check_coordinates, check_loop, check_summary, check_viewport, check_video_stream
 from pass1_fingerprint import fingerprint, inventory, reusable, digest_file
 
 
@@ -41,6 +41,13 @@ class ValidationControls(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "seam"):
             check_loop(self.q, 20, .1)
         check_loop(np.zeros_like(self.q), 1, .1)
+
+    def test_video_metadata(self):
+        stream = {"nb_frames":"47", "width":1280, "height":720, "avg_frame_rate":"24/1"}
+        check_video_stream(stream, 47, (1280,720), 24)
+        for key, value in (("nb_frames","46"),("width",640),("avg_frame_rate","25/1")):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                check_video_stream(dict(stream, **{key:value}), 47, (1280,720), 24)
 
     def test_false_summary(self):
         with self.assertRaisesRegex(ValueError, "summary"):

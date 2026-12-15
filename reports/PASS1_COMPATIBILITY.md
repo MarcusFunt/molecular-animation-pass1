@@ -1,3 +1,5 @@
+> Historical baseline. See [the closure review](PASS1_CLOSURE_REVIEW.md) for current evidence and limitations.
+
 # Pass 1 compatibility matrix
 
 Blender 5.2.4 LTS, embedded Python 3.13.13. Profile records below come from the captured extension manifests. The successful tests apply to the specific operations in the evidence index.

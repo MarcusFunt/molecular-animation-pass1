@@ -44,9 +44,9 @@ def inventory(paths, base=None):
 def source_inventory(root, profile=None):
     root = Path(root)
     files = []
-    for folder, patterns in (("tests", ("*.py",)), ("visual_improvements", ("*.py",)),
+    for folder, patterns in (("tests", ("*.py", "*.cjs", "*.js", "*.ts")), ("visual_improvements", ("*.py",)),
                              ("manifests", ("*.lock.txt", "*.commit.txt", "*.yaml", "*.csv", "*.json", "*.sha256.txt")),
-                             ("assets", ("*.pdb", "*.cif", "*.psf", "*.dcd", "*.xtc", "*.npz", "*.json"))):
+                             ("assets", ("*.pdb", "*.cif", "*.psf", "*.dcd", "*.xtc", "*.tpr", "*.npz", "*.npy", "*.json", "*.csv", "*.zip", "*.mvsj", "*.simularium"))):
         for pattern in patterns:
             files.extend(p for p in (root/folder).rglob(pattern)
                          if "__pycache__" not in p.parts)
@@ -55,7 +55,7 @@ def source_inventory(root, profile=None):
         p = Path(profile)
         selected = [q for q in p.rglob("*") if q.is_file()
                     and "__pycache__" not in q.parts
-                    and q.suffix.lower() in (".py", ".toml", ".json", ".zip", ".pyd", ".dll")]
+                    and q.suffix.lower() in (".py", ".toml", ".json", ".zip", ".whl", ".pyd", ".dll", ".so", ".blend")]
         data["profile"] = inventory(selected, p) if p.is_dir() else {"missing": str(p)}
     return data
 
@@ -68,7 +68,8 @@ def executable_identity(command):
     key = str(p.resolve())
     if key not in _versions:
         try:
-            proc = subprocess.run([key, "--version"], capture_output=True, timeout=20)
+            flag = "-version" if p.stem.lower() in ("ffmpeg", "ffprobe") else "--version"
+            proc = subprocess.run([key, flag], capture_output=True, timeout=20)
             version = (proc.stdout + proc.stderr).decode("utf-8", errors="replace")[:2000]
             code = proc.returncode
         except (OSError, subprocess.TimeoutExpired) as exc:

@@ -2,6 +2,8 @@
 from pathlib import Path
 import hashlib, json, os, shutil, subprocess, sys, tomllib
 import yaml
+if '--allow-local-capture' not in sys.argv:
+    raise SystemExit('Local capture overwrites the manifest. Use only in a disposable workspace.')
 P=Path(__file__).resolve().parents[1]
 M=P/'manifests'
 def command(args):

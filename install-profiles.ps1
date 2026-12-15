@@ -1,7 +1,7 @@
 throw 'Historical installer. Use the pinned reproduction runbook in reports/PASS1_CLOSURE_REVIEW.md.'
 $Lab='D:\projects\molecular-animation\pass1'
 $Blender='D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe'
-$src='C:\Users\USER\AppData\Roaming\Blender Foundation\Blender\5.2\extensions\user_default\molecularnodes'
+$src = Join-Path $env:APPDATA 'Blender Foundation\Blender\5.2\extensions\user_default\molecularnodes'
 $items=@(
  @{profile='molecularnodes'; url=''; name=''},
  @{profile='proteinblender'; url='https://github.com/Animation-Lab/ProteinBlender/releases/download/1.3.1/proteinblender-1.3.1-windows_x64.zip'; name='proteinblender-1.3.1-windows_x64.zip'},

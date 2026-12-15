@@ -1,7 +1,7 @@
 throw 'Historical installer. Use the pinned reproduction runbook in reports/PASS1_CLOSURE_REVIEW.md.'
 $Lab = 'D:\projects\molecular-animation\pass1'
 $env:UV_CACHE_DIR = "$Lab\cache\uv"
-$python = 'C:\Users\USER\AppData\Local\Programs\Python\Python311\python.exe'
+$python = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $groups = [ordered]@{
   openmm = @('openmm')
   prody = @('prody')

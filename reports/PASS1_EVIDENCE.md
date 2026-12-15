@@ -1,3 +1,5 @@
+> Historical baseline. See [the closure review](PASS1_CLOSURE_REVIEW.md) for current evidence and limitations.
+
 # Pass 1 evidence index
 
 Run: 20261215-115735. Each linked log corresponds to a recorded check in the run report.

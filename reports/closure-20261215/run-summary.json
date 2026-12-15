@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "run_id": "20261215-165840-629601",
+  "full_run_status": {
+    "time": 1797351538.9776511,
+    "phase": "finished",
+    "exit_code": 0,
+    "stopped": null,
+    "workspace": "<EVIDENCE>\\verification-workspace-final",
+    "log": "<EVIDENCE>\\final-verification.log"
+  },
+  "counts": {
+    "passed": 143,
+    "not_verified": 1
+  },
+  "raw_results_sha256": "2162e612e84d5d3d00c689b73a06549c7e3936058fe9628ad872a2e68e2b6c4c",
+  "source_snapshot_sha256": "80ea73cc684365c3b3d987ca82f4411588b9e48c6fd1069443ed6d1b3e090630",
+  "source_files_matched": 126,
+  "candidate_changes_since_snapshot": [],
+  "sample_count": 240,
+  "peak_system_gpu_mib": 11499,
+  "minimum_available_ram_bytes": 3283394560,
+  "scope": "Exact normalized source snapshot of tests and visual_improvements. Generated data, installed dependencies and outputs are fingerprinted separately.",
+  "initial_staged_evidence": "initial-staged/",
+  "limitations": [
+    "Human artistic approval remains unrecorded."
+  ]
+}

@@ -35,47 +35,53 @@ repositories:
     source: https://github.com/simularium/simulariumio
     recorded_commit: 2ba5cbcfc53485fbb4e2b2e3d0895a20f4f56082
 blender_extensions:
-- path: D:\projects\molecular-animation\pass1\software\profiles\gala\extensions\pass1local\blender_gala
+- path: profile:/gala/extensions/pass1local/blender_gala
   id: blender_gala
   version: 0.3.0
   license:
   - SPDX:GPL-3.0-or-later
   blender_min: 5.1.0
-- path: D:\projects\molecular-animation\pass1\software\profiles\gala\extensions\pass1local\molecularnodes
+  profile: gala
+- path: profile:/gala/extensions/pass1local/molecularnodes
   id: molecularnodes
   version: 520.2.0
   license:
   - SPDX:GPL-3.0-or-later
   blender_min: 5.2.0
-- path: D:\projects\molecular-animation\pass1\software\profiles\molecularnodes\extensions\pass1local\molecularnodes
+  profile: gala
+- path: profile:/molecularnodes/extensions/pass1local/molecularnodes
   id: molecularnodes
   version: 520.2.0
   license:
   - SPDX:GPL-3.0-or-later
   blender_min: 5.2.0
-- path: D:\projects\molecular-animation\pass1\software\profiles\proteinblender\extensions\pass1local\molecularnodes
+  profile: molecularnodes
+- path: profile:/proteinblender/extensions/pass1local/molecularnodes
   id: molecularnodes
   version: 520.2.0
   license:
   - SPDX:GPL-3.0-or-later
   blender_min: 5.2.0
-- path: D:\projects\molecular-animation\pass1\software\profiles\proteinblender\extensions\pass1local\proteinblender
+  profile: proteinblender
+- path: profile:/proteinblender/extensions/pass1local/proteinblender
   id: proteinblender
   version: 1.3.1
   license:
   - SPDX:GPL-3.0-or-later
   blender_min: 5.0.0
-- path: D:\projects\molecular-animation\pass1\software\profiles\proteinblender\extensions\pass1local\proteinblender\utils\molecularnodes
+  profile: proteinblender
+- path: profile:/proteinblender/extensions/pass1local/proteinblender/utils/molecularnodes
   id: molecularnodes
   version: 4.2.10
   license:
   - SPDX:GPL-3.0-or-later
   blender_min: 4.2.0
+  profile: proteinblender
 environments:
   cellpack:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\cellpack\Scripts\python.exe
+    executable: workspace:/environments/cellpack/Scripts/python.exe
     packages:
     - - CacheControl
       - 0.15.0
@@ -344,7 +350,7 @@ environments:
   molviewspec:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\molviewspec\Scripts\python.exe
+    executable: workspace:/environments/molviewspec/Scripts/python.exe
     packages:
     - - annotated-types
       - 0.8.0
@@ -361,7 +367,7 @@ environments:
   openmm:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\openmm\Scripts\python.exe
+    executable: workspace:/environments/openmm/Scripts/python.exe
     packages:
     - - OpenMM
       - 8.6.1
@@ -370,7 +376,7 @@ environments:
   openmm-cuda:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\openmm-cuda\Scripts\python.exe
+    executable: workspace:/environments/openmm-cuda/Scripts/python.exe
     packages:
     - - OpenMM
       - 8.6.1
@@ -393,7 +399,7 @@ environments:
   prody:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\prody\Scripts\python.exe
+    executable: workspace:/environments/prody/Scripts/python.exe
     packages:
     - - ProDy
       - 2.6.1
@@ -408,7 +414,7 @@ environments:
   proteinmotion:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\proteinmotion\Scripts\python.exe
+    executable: workspace:/environments/proteinmotion/Scripts/python.exe
     packages:
     - - ImageIO
       - 2.38.2
@@ -451,7 +457,7 @@ environments:
   science:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\science\Scripts\python.exe
+    executable: workspace:/environments/science/Scripts/python.exe
     packages:
     - - GridDataFormats
       - 1.2.0
@@ -536,7 +542,7 @@ environments:
   simularium:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\simularium\Scripts\python.exe
+    executable: workspace:/environments/simularium/Scripts/python.exe
     packages:
     - - Pint
       - 0.25.3
@@ -561,7 +567,7 @@ environments:
   webcheck:
     python: 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit
       (AMD64)]
-    executable: D:\projects\molecular-animation\pass1\environments\webcheck\Scripts\python.exe
+    executable: workspace:/environments/webcheck/Scripts/python.exe
     packages:
     - - greenlet
       - 3.5.6
@@ -569,29 +575,29 @@ environments:
       - 1.66.0
 utilities:
   git:
-    path: C:\Program Files\Git\cmd\git.EXE
+    path: local-tool:/git.EXE
     exit_code: 0
     output: git version 2.44.0.windows.1
   uv:
-    path: C:\Users\USER\AppData\Local\Programs\uv\0.11.21\uv.EXE
+    path: local-tool:/uv.EXE
     exit_code: 0
     output: uv 0.11.21 (5aa65dd7a 2026-06-11 x86_64-pc-windows-msvc)
   node:
-    path: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\node.EXE
+    path: local-tool:/node.EXE
     exit_code: 0
     output: v24.15.0
   ffmpeg:
-    path: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ffmpeg.EXE
+    path: local-tool:/ffmpeg.EXE
     exit_code: 0
     output: ffmpeg version 8.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026
       the FFmpeg developers
   ffprobe:
-    path: C:\Users\USER\AppData\Local\Programs\Python\Python311\Scripts\ffprobe.EXE
+    path: local-tool:/ffprobe.EXE
     exit_code: 0
     output: ffprobe version 8.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026
       the FFmpeg developers
   blender:
-    path: D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe
+    path: local-tool:/blender.exe
     exit_code: 0
     output: "Blender 5.2.4 LTS\n\tbuild date: 2026-11-10\n\tbuild time: 01:34:34\n\
       \tbuild commit date: 2026-11-09\n\tbuild commit time: 14:30\n\tbuild hash: cd5dc428cce1\n\
@@ -611,7 +617,7 @@ utilities:
       \  /SUBSYSTEM:CONSOLE /STACK:2097152 /ignore:4049 /ignore:4217 /ignore:4221\n\
       \tbuild system: CMake"
   chimerax:
-    path: D:\projects\molecular-animation\pass1\software\chimerax\{app}\bin\ChimeraX.exe
+    path: workspace:/software/chimerax/{app}/bin/ChimeraX.exe
     version: '1.13'
     source: https://www.rbvi.ucsf.edu/chimerax/
     license: UCSF noncommercial, personal/academic consent recorded

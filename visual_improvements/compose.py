@@ -188,8 +188,9 @@ def encode(kind,folder,name):
     try:
         for i in range(47):
             im=frame(kind,folder,i)
-            if i in (0,23,46):
-                col=(0,23,46).index(i)
+            sheet_indices=(0,12,35) if kind=='prody' else (0,23,46)
+            if i in sheet_indices:
+                col=sheet_indices.index(i)
                 sheet.paste(im.resize((W//2,H//2),Image.Resampling.LANCZOS),(col*W//2,0))
             proc.stdin.write(im.tobytes())
         proc.stdin.close()

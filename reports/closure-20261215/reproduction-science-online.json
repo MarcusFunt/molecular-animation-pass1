@@ -1,0 +1,54 @@
+{
+  "python": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "python_version": "3.11.4",
+  "lock": "<CANDIDATE>\\manifests\\science.lock.txt",
+  "lock_sha256": "2781686be5e53a62a324f3a9770fe13bfca058efd69894a6e80e41c0992a0073",
+  "steps": [
+    {
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\uv\\0.11.21\\uv.EXE",
+        "venv",
+        "--python",
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "<EVIDENCE>\\reproduction-science-online\\venv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.06
+    },
+    {
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\uv\\0.11.21\\uv.EXE",
+        "pip",
+        "sync",
+        "<CANDIDATE>\\manifests\\science.lock.txt",
+        "--python",
+        "<EVIDENCE>\\reproduction-science-online\\venv\\Scripts\\python.exe",
+        "--index-url",
+        "https://pypi.org/simple"
+      ],
+      "exit_code": 0,
+      "seconds": 43.52
+    },
+    {
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\uv\\0.11.21\\uv.EXE",
+        "pip",
+        "check",
+        "--python",
+        "<EVIDENCE>\\reproduction-science-online\\venv\\Scripts\\python.exe"
+      ],
+      "exit_code": 0,
+      "seconds": 0.38
+    },
+    {
+      "command": [
+        "<EVIDENCE>\\reproduction-science-online\\venv\\Scripts\\python.exe",
+        "-c",
+        "import sys; print(sys.version)"
+      ],
+      "exit_code": 0,
+      "seconds": 0.06
+    }
+  ],
+  "status": "passed"
+}
