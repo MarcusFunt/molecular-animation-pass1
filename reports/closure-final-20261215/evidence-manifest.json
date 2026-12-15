@@ -1,0 +1,93 @@
+{
+  "code_commit": "45753473bf89dce70b7856bc340ccfe68b143ac8",
+  "run": "final-verification-20261215T170849Z",
+  "raw_evidence_location": "D:\\projects\\molecular-animation\\pass1-closure-runs\\final-verification-20261215T170849Z",
+  "note": "JSON records are copied with machine paths replaced by symbolic roots. Raw evidence and logs remain in the external run directory.",
+  "files": [
+    {
+      "original": "resume-verification.json",
+      "original_sha256": "cdd3953c365b695c141d0b4c9c9fab187efb68ae7b6640d963451aaf32264570",
+      "record": "resume-verification.json",
+      "record_sha256": "7b65dc5d5f7fc73f9e4933a4871b11dda3d482597482ff58379de19ec7dd4a9c"
+    },
+    {
+      "original": "closure/closure-run.json",
+      "original_sha256": "f1ba2170c6777296c9e2428c8d0eb51163a587c25169952c270c99859cec00bb",
+      "record": "closure--closure-run.json",
+      "record_sha256": "a5ef6ffbdb8fde92c022885ecba414da82e5ad3e78f7596c2b8529ef739902ad"
+    },
+    {
+      "original": "closure/scientific-validation.json",
+      "original_sha256": "93bc5cc7d21ca2b1cac2163092d859a06105d411d11914d439992e2374b1312b",
+      "record": "closure--scientific-validation.json",
+      "record_sha256": "27a919588add0b20154cdbe1373bfba79201f30bbd11f73546370da6c05e96f2"
+    },
+    {
+      "original": "closure/scientific-source-audit.json",
+      "original_sha256": "f5a898a1c658f8c5aa819f9f60b5eb77350c9b53b9d520c3575a069ccebe3b55",
+      "record": "closure--scientific-source-audit.json",
+      "record_sha256": "2c95e8b76bb56bcc893ffe8a3dd0de69e1a5ca456444dde717c4e36a1ac6001e"
+    },
+    {
+      "original": "closure/assembly-reopen.json",
+      "original_sha256": "e7398685e3ff12e0b9e38fdfaa8b99064f9a0dd1263001c05e61af33305d1142",
+      "record": "closure--assembly-reopen.json",
+      "record_sha256": "447a96785360cbd8992fe51c0a9aa4b35332e165a518d5ef9269888b39ce6323"
+    },
+    {
+      "original": "closure/rig-display-validation.json",
+      "original_sha256": "4687ec2bd5acbf96f481c5d1d8f6d2415471abedb51a08f54dea766b3ce936b6",
+      "record": "closure--rig-display-validation.json",
+      "record_sha256": "536a8b5c5a261d81529a0ab7f222271c6aa91981e26939d2692dcd4b352d7898"
+    },
+    {
+      "original": "closure/media-validation.json",
+      "original_sha256": "5f19eaa474a9e9d032eabf34bab8f22a6b93632aeb07c5ff0e0cfcb6ba537591",
+      "record": "closure--media-validation.json",
+      "record_sha256": "cb98129d3cc7c71ffcf22f2bad76e814cd23d719bf9a961cc9a2d6a423185f8c"
+    },
+    {
+      "original": "closure/output-verification.json",
+      "original_sha256": "eaaaf193f1f09a0683b64e56ad5a2c8414b78d0608e23052e3a186c16c2f0327",
+      "record": "closure--output-verification.json",
+      "record_sha256": "dc755588e069ede8fbbcb3fbda1d6c84e17f8c33df333d74863a9f4dbcb946be"
+    },
+    {
+      "original": "closure/f02-molecularnodes/reopen-check.json",
+      "original_sha256": "289a19124887a2725ceebf03f74028baea181e282e6d95d9eda9b54d1001ee8f",
+      "record": "closure--f02-molecularnodes--reopen-check.json",
+      "record_sha256": "850c411bf7ea8df9ad88c0d4f71a2d6152bbd28bba013164008100638984c032"
+    },
+    {
+      "original": "closure/proteinblender-controls/control-check.json",
+      "original_sha256": "3d210af5e9d6d7b018175e73b654fd2b23c4daf3f657a51c58954f7e9fc3f95d",
+      "record": "closure--proteinblender-controls--control-check.json",
+      "record_sha256": "b39cf30967892105dfc76bc5459a80c50ea8c8211a41c13dff2a449ee1ed04e3"
+    },
+    {
+      "original": "resume_verification.py",
+      "original_sha256": "12fa132ec68562e75c82b2e93a38a9b6c10f06f55a5f1d09fba511d4cb1532f2",
+      "record": null
+    },
+    {
+      "original": "resume-console.log",
+      "original_sha256": "b9737fb50a5556e1bc92be326f05323af4842b8571f6b3126fd5c73aeb502511",
+      "record": null
+    },
+    {
+      "original": "closure-console.log",
+      "original_sha256": "6a11b8139f356caa031e08e340dc44832213b2dddd3cdb3aedefd5ee11b6dbba",
+      "record": null
+    },
+    {
+      "original": "focused-regression.log",
+      "original_sha256": "3e46198521d3fc31ec6277969326fac9cd633f05aba885b83b810d1a47d9f838",
+      "record": null
+    },
+    {
+      "original": "all-unit-tests.log",
+      "original_sha256": "3fe0d2c0567213a8eb1d3a1faaead68d5b0eccb6a27b6f1dc2a98bbf314125a3",
+      "record": null
+    }
+  ]
+}

@@ -1,28 +1,18 @@
 # Pass 1 final checklist
 
-## Current state
+## Completed
 
-The closure review at commit `7e1ac05` records 143 passing catalogue checks and one unverified human approval. Its source snapshot describes that commit's tested code. The working-tree changes described below require a fresh evidence record.
+- [x] Commit the input fingerprint and render-evidence corrections with regression tests.
+- [x] Run a representative resume integration check with unchanged and changed inputs.
+- [x] Run the targeted closure checks in a fresh evidence directory and preserve earlier results.
+- [x] Inspect every decoded frame of the four corrected clips in presentation order.
+- [x] Record the final source snapshot and link the fresh evidence in the closure review.
+- [x] Update the checked-in F02 video to the newly verified encoding.
 
-## Changes made
+The [closure review](PASS1_CLOSURE_REVIEW.md) identifies the tested code revision and its limits. The [clip review](closure-final-20261215/visual-review.md) records the technical observations and the remaining playback limitation.
 
-- Fingerprint saved scenes and intermediate files consumed by the affected tests.
-- Fingerprint the Git revision and tracked/non-ignored source files of external test repositories, including uncommitted changes. Generated repository output folders are excluded from this inventory and must be declared separately when consumed.
-- Prevent reuse when declared inputs or repository identity cannot be verified.
-- Record numbered render frames as expected outputs for the mapped sequence-producing tests. Reject missing, empty or unchanged frames after a fresh render.
-- Include image sequence inputs in encoding fingerprints and video inputs in probe/decode fingerprints.
-- Add regression tests and run them in the CPU workflow, general runner and targeted closure runner.
+## Remaining decisions
 
-## Before continuing
-
-1. Review and commit the runner changes, then run the targeted closure checks with a new output directory. Keep the prior run as historical evidence.
-2. Exercise an actual resume with a changed scene and external repository input. Confirm affected tests rerun and unchanged evidence can be reused.
-3. Review any additional test-specific inputs introduced by other tools or local configuration. Extend the explicit dependency lists where needed.
-4. Inspect the four corrected clips at normal playback speed and record technical observations. User artistic approval can remain unverified.
-5. Update the closure decision, source snapshot and evidence links for the final revision. Review redistribution rights before any public release.
-
-## Verification so far
-
-The focused evidence, closure and coordinate-sampling unit suites passed on Marcus Computer. A temporary smoke test exercised the actual runner step with old frames and with freshly written frames. The old frames were rejected and the fresh 24-frame sequence passed. A closure-runner dry run also succeeded.
-
-The full GPU catalogue and final rendered closure run have not been repeated for this working tree. Frame freshness checks use file metadata and cannot establish scientific correctness of the rendered pixels.
+- [ ] Record continuous playback and artistic approval on the intended display if required.
+- [ ] Resolve third-party redistribution rights and review binary metadata before publication.
+- [ ] Start Pass 2 only after an explicit request.

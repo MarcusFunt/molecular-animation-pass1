@@ -1,0 +1,426 @@
+[
+  {
+    "id": "refine",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\refine_path.py",
+      "--root",
+      "<BASELINE>",
+      "--out",
+      "<EVIDENCE>\\closure\\data"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 10.11
+  },
+  {
+    "id": "science",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\prepare_science.py",
+      "--root",
+      "<BASELINE>",
+      "--out",
+      "<EVIDENCE>\\closure\\data"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  },
+  {
+    "id": "rig-path",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\extract_rig.py",
+      "--",
+      "<BASELINE>\\tests\\proteinblender_domain.blend",
+      "<EVIDENCE>\\closure\\data\\rig-path.json"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "controller-check",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\verify_proteinblender_controls.py",
+      "--",
+      "<BASELINE>\\tests\\proteinblender_domain.blend",
+      "<EVIDENCE>\\closure\\proteinblender-controls"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 15.16
+  },
+  {
+    "id": "rig-display-validation",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\validate_rig_display.py",
+      "--display",
+      "<EVIDENCE>\\closure\\data\\rig-path.json",
+      "--controls",
+      "<EVIDENCE>\\closure\\proteinblender-controls\\control-check.json",
+      "--output",
+      "<EVIDENCE>\\closure\\rig-display-validation.json"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  },
+  {
+    "id": "display",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\prepare.py",
+      "--root",
+      "<BASELINE>",
+      "--out",
+      "<EVIDENCE>\\closure\\data"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  },
+  {
+    "id": "source-audit",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\audit_scientific_sources.py",
+      "--root",
+      "<BASELINE>",
+      "--run",
+      "<EVIDENCE>\\closure"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 10.09
+  },
+  {
+    "id": "science-validation",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\validate_science.py",
+      "--root",
+      "<BASELINE>",
+      "--data",
+      "<EVIDENCE>\\closure\\data",
+      "--output",
+      "<EVIDENCE>\\closure\\scientific-validation.json"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "openmm-scene",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\render.py",
+      "--",
+      "<EVIDENCE>\\closure\\data\\display.json",
+      "<EVIDENCE>\\closure\\runs\\openmm",
+      "openmm",
+      "--scene-only"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "assembly-scene",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\assembly_review.py",
+      "--",
+      "<EVIDENCE>\\closure\\data\\display.json",
+      "<EVIDENCE>\\closure\\runs\\assembly",
+      "--scene-only"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  },
+  {
+    "id": "assembly-reopen",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\verify_assembly_scene.py",
+      "--",
+      "<EVIDENCE>\\closure\\runs\\assembly\\assembly.blend",
+      "<EVIDENCE>\\closure\\runs\\assembly\\orbit_spec.json",
+      "<EVIDENCE>\\closure\\assembly-reopen.json"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "rig-scene",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\render.py",
+      "--",
+      "<EVIDENCE>\\closure\\data\\display.json",
+      "<EVIDENCE>\\closure\\runs\\rig",
+      "rig",
+      "--scene-only"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "openmm-render",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\render_saved_scene.py",
+      "--",
+      "<EVIDENCE>\\closure\\runs\\openmm\\openmm.blend",
+      "<EVIDENCE>\\closure\\runs\\openmm",
+      "full"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 10.12
+  },
+  {
+    "id": "assembly-render",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\render_saved_scene.py",
+      "--",
+      "<EVIDENCE>\\closure\\runs\\assembly\\assembly.blend",
+      "<EVIDENCE>\\closure\\runs\\assembly",
+      "full"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 10.11
+  },
+  {
+    "id": "rig-render",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\render_saved_scene.py",
+      "--",
+      "<EVIDENCE>\\closure\\runs\\rig\\rig.blend",
+      "<EVIDENCE>\\closure\\runs\\rig",
+      "full"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 10.12
+  },
+  {
+    "id": "compose",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\compose.py",
+      "--base",
+      "<EVIDENCE>\\closure",
+      "--only",
+      "openmm,assembly,rig"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "media-validation",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\validate_closure_media.py",
+      "--run",
+      "<EVIDENCE>\\closure"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  },
+  {
+    "id": "f02-prepare",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\visual_improvements\\prepare_f02_mn.py",
+      "--root",
+      "<BASELINE>",
+      "--run",
+      "<EVIDENCE>\\closure"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "f02-render",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\render_f02_mn.py",
+      "--",
+      "<EVIDENCE>\\closure\\f02-molecularnodes"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 15.14
+  },
+  {
+    "id": "f02-reopen",
+    "command": [
+      "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+      "-b",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "<CODE>\\visual_improvements\\verify_f02_mn.py",
+      "--",
+      "<EVIDENCE>\\closure\\f02-molecularnodes"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 10.09
+  },
+  {
+    "id": "f02-encode",
+    "command": [
+      "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.EXE",
+      "-v",
+      "error",
+      "-y",
+      "-framerate",
+      "24",
+      "-i",
+      "<EVIDENCE>\\closure\\f02-molecularnodes\\frames\\frame_%04d.png",
+      "-frames:v",
+      "47",
+      "-c:v",
+      "libx264",
+      "-pix_fmt",
+      "yuv420p",
+      "-an",
+      "<EVIDENCE>\\closure\\f02-molecularnodes\\f02-molecularnodes.mp4"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "output-verification",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "<CODE>\\tests\\verify_closure_outputs.py",
+      "--run",
+      "<EVIDENCE>\\closure",
+      "--output",
+      "<EVIDENCE>\\closure\\output-verification.json"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "unit-check",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "<CODE>\\tests",
+      "-p",
+      "test_closure_checks.py",
+      "-v"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  },
+  {
+    "id": "sampling-check",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "<CODE>\\tests",
+      "-p",
+      "test_coordinate_sampling.py",
+      "-v"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.06
+  },
+  {
+    "id": "evidence-check",
+    "command": [
+      "<BASELINE>-closure-runs\\20261215-closure-1533\\reproduction-science-online\\venv\\Scripts\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "<CODE>\\tests",
+      "-p",
+      "test_pass1_evidence.py",
+      "-v"
+    ],
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.05
+  }
+]
