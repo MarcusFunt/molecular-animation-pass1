@@ -1,0 +1,5 @@
+{
+  "source": "Gala 1C3W schematic membrane scene",
+  "cutaway": "Window deletes foreground instances by origin, X -7.5 to 4, Y < 1.0 in scene units",
+  "limits": "Protein orientation is inferred. Lipids are schematic. Window is for visibility."
+}

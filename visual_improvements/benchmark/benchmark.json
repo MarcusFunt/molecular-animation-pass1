@@ -1,0 +1,63 @@
+{
+  "scene": "same constrained AdK trace and fixed camera",
+  "resolution": [
+    960,
+    540
+  ],
+  "engines": {
+    "BLENDER_WORKBENCH": {
+      "frames": [
+        1,
+        17,
+        33,
+        47
+      ],
+      "seconds": [
+        0.7063427000002775,
+        0.04342480000013893,
+        0.036508600000161096,
+        0.03533419999985199
+      ],
+      "first_s": 0.7063427000002775,
+      "warm_median_s": 0.036508600000161096,
+      "samples": null
+    },
+    "BLENDER_EEVEE": {
+      "frames": [
+        1,
+        17,
+        33,
+        47
+      ],
+      "seconds": [
+        0.22184500000003027,
+        0.1377093999999488,
+        0.13046240000039688,
+        0.12251519999972516
+      ],
+      "first_s": 0.22184500000003027,
+      "warm_median_s": 0.13046240000039688,
+      "samples": 16
+    },
+    "CYCLES": {
+      "frames": [
+        1,
+        17,
+        33,
+        47
+      ],
+      "seconds": [
+        1.3140952999992805,
+        1.278513700000076,
+        1.2773667999999816,
+        1.2536216999997123
+      ],
+      "first_s": 1.3140952999992805,
+      "warm_median_s": 1.2773667999999816,
+      "samples": 32
+    }
+  },
+  "peak_system_gpu_mib_observed": 11118,
+  "telemetry": "nvidia-smi system-wide sampled every 0.5 s; not process-specific",
+  "caveat": "Workbench uses studio shading. EEVEE and Cycles use scene materials and lights. Sampling and lighting models differ."
+}

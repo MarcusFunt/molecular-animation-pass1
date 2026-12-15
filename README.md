@@ -67,3 +67,7 @@ The source archive for the folding trajectory is attached in two parts to the [p
 ## Scope of this publication
 
 The repository includes project scripts, scenes, generated images, EXR masters, videos, reports, logs and scientific fixtures. Local user paths and workstation labels were redacted in text records. Backup files and duplicate installation caches were omitted. Installed software, virtual environments and full third-party checkouts are excluded. Their exact sources and versions are recorded in the manifests. Third-party terms remain applicable to their respective files.
+
+## Visual improvements
+
+See [the visual improvement report](visual_improvements/VISUAL_IMPROVEMENTS.md) and [the review outputs](visual_improvements/README.md) for the refined diagnostics, videos and benchmark evidence.
