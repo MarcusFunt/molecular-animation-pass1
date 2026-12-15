@@ -1,3 +1,4 @@
+throw 'Historical installer. Use the pinned reproduction runbook in reports/PASS1_CLOSURE_REVIEW.md.'
 $Lab='D:\projects\molecular-animation\pass1'
 $Blender='D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe'
 $src='C:\Users\USER\AppData\Roaming\Blender Foundation\Blender\5.2\extensions\user_default\molecularnodes'

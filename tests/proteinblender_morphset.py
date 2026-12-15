@@ -1,6 +1,6 @@
 import bpy,sys,json,numpy as np
 from pathlib import Path
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.proteinblender')
 from bl_ext.pass1local.proteinblender.core import morphsets
 manager=sys.modules['bl_ext.pass1local.proteinblender.utils.scene_manager'].ProteinBlenderScene.get_instance()

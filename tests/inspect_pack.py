@@ -1,6 +1,6 @@
 from pathlib import Path
 import json
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 f=P/'repositories/cellpack/out/spheres_in_a_box/spheresSST/results_spheres_in_a_box_default_1.0.0_seed_0.simularium'
 d=json.loads(f.read_text())
 print('keys',list(d))

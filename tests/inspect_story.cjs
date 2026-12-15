@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path'),z=require('zlib');
-const root='D:/projects/molecular-animation/pass1';
+const root=require('path').resolve(__dirname, '..');
 const base=root+'/repositories/mol-view-stories';
 const {decodeMsgPack}=require(base+'/node_modules/molstar/lib/commonjs/mol-io/common/msgpack/decode.js');
 const d=decodeMsgPack(new Uint8Array(z.inflateSync(fs.readFileSync(base+'/@mol-view-stories/webapp/public/examples/simple/story.mvstory'))));

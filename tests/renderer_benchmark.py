@@ -1,7 +1,7 @@
 import bpy, math, time, json, statistics, os
 from pathlib import Path
 from mathutils import Vector
-base=Path(r'D:\projects\molecular-animation\pass1')
+base=Path(__file__).resolve().parents[1]
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 bpy.ops.mesh.primitive_uv_sphere_add(segments=48,ring_count=24)
 obj=bpy.context.object

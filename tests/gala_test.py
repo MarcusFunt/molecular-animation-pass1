@@ -1,7 +1,7 @@
 import bpy
 from mathutils import Vector
 from pathlib import Path
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.molecularnodes')
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.blender_gala')
 from bl_ext.pass1local import molecularnodes as mn

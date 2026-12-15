@@ -1,7 +1,7 @@
 from openmm import app, unit, LangevinMiddleIntegrator, Platform
 import json
 from pathlib import Path
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 pdb=app.PDBFile(str(p/'assets'/'1UBQ.pdb'))
 mod=app.Modeller(pdb.topology,pdb.positions)
 forcefield=app.ForceField('amber14-all.xml','implicit/gbn2.xml')

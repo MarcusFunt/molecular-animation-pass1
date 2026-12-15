@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageChops,ImageStat
 import json
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 out=P/'reports'/'review_sheets';out.mkdir(exist_ok=True)
 counts={'workbench':24,'adk_morph':24,'openmm_trajectory':10,'proteinblender_domain':24,
  'proteinblender_morphset':24,'nodebpy_animation':24,'mechanical_cycle':96,'chignolin_folding':24,

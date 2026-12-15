@@ -4,6 +4,7 @@ from pathlib import Path
 import numpy as np
 from Bio.PDB import PDBParser
 import MDAnalysis as mda
+from coordinate_sampling import resample_coordinates, displacement_metrics
 p=argparse.ArgumentParser()
 p.add_argument('--root',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
 a=p.parse_args();P=a.root
@@ -28,14 +29,12 @@ raw=np.array(raw_list,dtype=float)
 aligned=np.array([align(q,raw[0]) for q in raw])
 rmsd=np.sqrt(np.mean(np.sum((aligned-aligned[0])**2,axis=2),axis=1))
 scaled=aligned[0]+5*(aligned-aligned[0])
-def sample(q):
- return [((1-(t-int(t)))*q[min(int(t),len(q)-2)]+(t-min(int(t),len(q)-2))*q[min(int(t),len(q)-2)+1]).tolist()
-         for t in np.linspace(0,len(q)-1,47)]
 assembly=json.loads((P/'assets/F05-ca.json').read_text())
 assert len(assembly)==4999
 out={'prody':{'xyz':prody,'groups':[0]*76,'classification':'ANM mode 1, sinusoidal display, maximum displacement 3 Å'},
- 'openmm':{'xyz':sample(scaled),'groups':[0]*76,'rmsd_A':rmsd.tolist(),'time_ps':times,
+ 'openmm':{'xyz':resample_coordinates(scaled).tolist(),'groups':[0]*76,'rmsd_A':rmsd.tolist(),'time_ps':times,'units':'angstrom','atom_ids':[f'{a.segid}:{a.resid}:{a.resname}:{a.name}' for a in atoms],
  'classification':'OpenMM 0.2 ps ubiquitin, aligned to first frame. Displacements amplified 5x for display.'},
  'assembly':assembly}
+(a.out/'openmm-display-metrics.json').write_text(json.dumps(displacement_metrics(resample_coordinates(scaled)), indent=2), encoding='utf-8')
 (a.out/'supplement.json').write_text(json.dumps(out,separators=(',',':'),allow_nan=False),encoding='utf-8')
 print('Prepared ProDy',len(ca),'CA, OpenMM',len(raw),'frames, assembly',len(assembly))

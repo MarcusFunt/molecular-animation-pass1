@@ -1,6 +1,6 @@
 import json, traceback, os
 from pathlib import Path
-out=Path(r'D:\projects\molecular-animation\pass1\reports\science-test-results.json')
+out=Path(str(Path(__file__).resolve().parents[1] / 'reports/science-test-results.json'))
 result={}
 def run(name, fn):
  try: result[name]={'status':'passed','details':fn()}

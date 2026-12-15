@@ -1,7 +1,7 @@
 from Bio.PDB import MMCIFParser,Superimposer
 from pathlib import Path
 import numpy as np,json
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 parse=MMCIFParser(QUIET=True)
 a=parse.get_structure('a',str(p/'assets'/'4AKE.cif'))[0]['A']
 b=parse.get_structure('b',str(p/'assets'/'1AKE.cif'))[0]['A']

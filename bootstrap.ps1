@@ -1,3 +1,4 @@
+throw 'Historical installer. Use the pinned reproduction runbook in reports/PASS1_CLOSURE_REVIEW.md.'
 $ErrorActionPreference = 'Continue'
 $Lab = 'D:\projects\molecular-animation\pass1'
 $env:UV_CACHE_DIR = "$Lab\cache\uv"

@@ -3,6 +3,9 @@ import json, os, shutil, socket, subprocess, time, urllib.request
 from pathlib import Path
 from contextlib import contextmanager
 
+def blender_executable():
+    return Path(os.environ.get("PASS1_BLENDER", shutil.which("blender") or "blender"))
+
 @contextmanager
 def viewer_services(root, run, science):
     owned=[]
@@ -43,7 +46,7 @@ def viewer_services(root, run, science):
             log.close()
 
 def profile_environment(root,profile):
-    e=os.environ.copy();base=root/"software"/"profiles"/profile
+    e=os.environ.copy();base=Path(os.environ.get("PASS1_PROFILE_ROOT",root/"software"/"profiles"))/profile
     for key,sub in [("BLENDER_USER_RESOURCES",""),("BLENDER_USER_CONFIG","config"),
         ("BLENDER_USER_SCRIPTS","scripts"),("BLENDER_USER_EXTENSIONS","extensions"),
         ("BLENDER_USER_DATAFILES","datafiles")]:
@@ -51,7 +54,7 @@ def profile_environment(root,profile):
     return e
 
 def run_extended(root, run, step, blender, python, images, encode):
-    tests=root/"tests"; envs=root/"environments"
+    tests=root/"tests"; envs=Path(os.environ.get("PASS1_ENV_ROOT",root/"environments"))
     science=envs/"science"/"Scripts"/"python.exe"
     def animation(name, script, folder, count=24, profile="molecularnodes", outputs=(), timeout=300):
         r=blender(name,script,profile,outputs=outputs,timeout=timeout)
@@ -128,7 +131,7 @@ def run_extended(root, run, step, blender, python, images, encode):
     else:
         step("chimerax_alignment",[root/"software"/"chimerax"/"ChimeraX.exe"],timeout=30)
     e=os.environ.copy();e.update(BLENDER=str(root.parent.parent/"not-used"),PYTHONUTF8="1")
-    e["BLENDER"]=str(Path(r"D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe"))
+    e["BLENDER"]=str(blender_executable())
     repo=root/"repositories"/"Molecular_Animation"; pipe=[science,repo/"pipeline.py"]
     step("amadeus_doctor",pipe+["doctor"],cwd=repo,env=e,timeout=180)
     step("amadeus_smoke",pipe+["smoke","channelrhodopsin"],cwd=repo,env=e,timeout=600)
@@ -170,7 +173,7 @@ def run_extended(root, run, step, blender, python, images, encode):
         root/"renders"/"molecular_benchmark"/"CYCLES_review"/"frame_0003.png"])
     for mode,profile in [("inventory","molecularnodes"),("rotation","molecularnodes"),("domains","proteinblender")]:
         out=root/"reports"/f"saved-scene-{mode}.json"
-        step("saved_scene_"+mode,[Path(r"D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe"),
+        step("saved_scene_"+mode,[blender_executable(),
              "-b","--python-exit-code","1","--python",tests/"verify_saved_scene.py","--",mode],
              env=profile_environment(root,profile),
              outputs=[out],timeout=180)
@@ -223,10 +226,7 @@ def run_extended(root, run, step, blender, python, images, encode):
                     r.update(status="failed",error=str(exc))
     step("video_audit",[science,tests/"video_audit.py",run],
         outputs=[root/"reports"/"video-audit.json"],timeout=900)
-    python("capture_licenses","science","capture_licenses.py",
-        [root/"manifests"/"license-register.json"],timeout=900)
-    python("installation_manifest","science","capture_environment.py",
-        [root/"manifests"/"install-manifest.yaml"],timeout=300)
+    # Preserve pinned installation and license records. Update them only in a separate review.
     python("visual_review_montage","science","review_montage.py",
         [root/"reports"/"visual_review"/"folding.png"],timeout=300)
     python("visual_contact_sheets","science","review_sheets.py",

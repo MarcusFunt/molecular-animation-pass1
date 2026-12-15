@@ -3,7 +3,7 @@ from pathlib import Path
 import sys,json
 import numpy as np
 from Bio.PDB import PDBParser
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(P/'repositories/Molecular_Animation'))
 from molanim import structure as st,morph,timeline
 a=st.first_conformer(st.read_mmcif(P/'assets/4AKE.cif')[0])

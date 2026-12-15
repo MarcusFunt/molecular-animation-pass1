@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 from molviewspec.builder import create_builder
 from molviewspec.nodes import MVSJ,validate_state_tree
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 builder=create_builder()
 builder.download(url='https://files.rcsb.org/download/1UBQ.cif').parse(format='mmcif').model_structure().component(selector='polymer').representation(type='cartoon')
 serialized=MVSJ(data=builder.get_state()).dumps()

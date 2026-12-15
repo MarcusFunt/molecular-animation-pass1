@@ -6,7 +6,7 @@ import MDAnalysis as mda
 from MDAnalysis.lib.distances import minimize_vectors
 from Bio.PDB import PDBParser
 from Bio.SeqUtils import seq1
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 A=P/'assets'/'chignolin'
 u=mda.Universe(str(A/'nvt_prod_2.tpr'),str(A/'nvt_prod_2.xtc'))
 ca=u.select_atoms('protein and name CA')

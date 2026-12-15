@@ -5,7 +5,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 from proteinmotion import Protein,ProteinScene
 from proteinmotion.animation import Animation
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 class Hinge(Animation):
     channels=frozenset({'geometry'})
     def bind(self):

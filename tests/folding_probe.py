@@ -6,7 +6,7 @@ from MDAnalysis.lib.distances import minimize_vectors
 import MDAnalysis as mda
 from Bio.PDB import PDBParser
 from Bio.SeqUtils import seq1
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 archive=P/'assets'/'Chignolin.zip'
 out=P/'assets'/'chignolin'
 out.mkdir(exist_ok=True)

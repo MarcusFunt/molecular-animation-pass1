@@ -1,6 +1,7 @@
+from pathlib import Path
 import bpy,sys,json
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.proteinblender')
-p=r'D:\projects\molecular-animation\pass1'
+p=str(Path(__file__).resolve().parents[1])
 result=bpy.ops.molecule.import_local('EXEC_DEFAULT',filepath=p+r'\assets\4AKE.cif',identifier_override='AdK',style_override='spheres')
 print('IMPORT',result)
 assert result=={'FINISHED'}

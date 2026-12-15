@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import MDAnalysis as mda
 import numpy as np
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 u=mda.Universe(str(P/'assets/f03.pdb'),str(P/'assets/f03_24.dcd'))
 a=u.select_atoms('protein')
 assert len(u.trajectory)==24 and len(a)>100

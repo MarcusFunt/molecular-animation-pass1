@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import numpy as np
 from proteinmotion import Protein,ProteinScene,Rotate
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 class Test(ProteinScene):
     def construct(self):
         p=Protein.from_file(str(P/'assets/1UBQ.pdb')).cartoon(color='#56d8c0').center()

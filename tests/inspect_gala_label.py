@@ -1,7 +1,8 @@
+from pathlib import Path
 import bpy,json
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
-p=r'D:\projects\molecular-animation\pass1'
+p=str(Path(__file__).resolve().parents[1])
 bpy.ops.wm.open_mainfile(filepath=p+r'\tests\gala_annotated.blend')
 s=bpy.context.scene
 for o in bpy.data.objects:

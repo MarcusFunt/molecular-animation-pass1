@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 import bpy,numpy as np
 from mathutils import Vector
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(P/'repositories/Molecular_Animation'))
 from molanim.blender.mesh import points_mesh,absolute_keys
 for label in ['hinge','morph','f03','cycle']:

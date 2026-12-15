@@ -34,4 +34,4 @@ def test_fixture_checksums():
     assert rows
     for row in rows:
         assert row['Algorithm']=='SHA256'
-        assert hashlib.sha256(Path(row['Path']).read_bytes()).hexdigest().upper()==row['Hash']
+        assert hashlib.sha256((P / row['Path']).read_bytes()).hexdigest().upper()==row['Hash']

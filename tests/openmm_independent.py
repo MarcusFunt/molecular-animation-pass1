@@ -2,7 +2,7 @@ from openmm import app, unit, VerletIntegrator, Platform
 import openmm as mm
 import json, math
 from pathlib import Path
-out=Path(r'D:\projects\molecular-animation\pass1\reports\openmm-test.json')
+out=Path(str(Path(__file__).resolve().parents[1] / 'reports/openmm-test.json'))
 system=mm.System()
 for _ in range(2): system.addParticle(12.0)
 bond=mm.HarmonicBondForce(); bond.addBond(0,1,0.15,1000); system.addForce(bond)

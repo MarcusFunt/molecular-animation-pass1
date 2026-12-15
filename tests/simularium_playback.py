@@ -5,7 +5,7 @@ from simulariumio.data_objects import AgentData,DisplayData,MetaData,TrajectoryD
 from simulariumio.constants import DISPLAY_TYPE
 from simulariumio.writers import JsonWriter
 from playwright.sync_api import sync_playwright
-P=Path(r'D:\projects\molecular-animation\pass1')
+P=Path(__file__).resolve().parents[1]
 n=24
 pos=np.zeros((n,3,3))
 for f in range(n):

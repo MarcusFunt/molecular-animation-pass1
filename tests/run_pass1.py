@@ -10,29 +10,31 @@ import json, os, shutil, subprocess, sys, time, traceback, statistics
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(r"D:\projects\molecular-animation\pass1")
+ROOT = Path(os.environ.get("PASS1_ROOT", Path(__file__).resolve().parents[1])).resolve()
 TESTS = ROOT / "tests"
-BLENDER = Path(r"D:\Apps\Blender-5.2.4\blender-5.2.4-windows-x64\blender.exe")
-PY = ROOT / "environments"
+BLENDER = Path(os.environ.get("PASS1_BLENDER", shutil.which("blender") or "blender"))
+PY = Path(os.environ.get("PASS1_ENV_ROOT", ROOT / "environments"))
 FFMPEG = shutil.which("ffmpeg")
 FFPROBE = shutil.which("ffprobe")
+from pass1_fingerprint import SCHEMA, digest_file, inventory, source_inventory, fingerprint, reusable
 import argparse
 parser=argparse.ArgumentParser(description="Run independent Pass 1 tests")
 parser.add_argument("--resume", help="Existing run directory name under runs/")
 parser.add_argument("--rerun", action="append", default=[], help="Test ID to rerun when resuming; repeat as needed")
 args=parser.parse_args()
 runs=ROOT/"runs";runs.mkdir(exist_ok=True)
-RUN=runs/(args.resume or datetime.now().strftime("%Y%m%d-%H%M%S"))
+RUN=runs/datetime.now().strftime("%Y%m%d-%H%M%S-%f")
 if RUN.parent.resolve()!=runs.resolve(): raise SystemExit("Invalid run directory")
-if args.resume and not (RUN/"results.json").exists(): raise SystemExit("No run results to resume")
-RUN.mkdir(parents=True,exist_ok=bool(args.resume))
+prior_dir = (runs / args.resume).resolve() if args.resume else None
+if prior_dir and (prior_dir.parent != runs.resolve() or not (prior_dir/"results.json").is_file()): raise SystemExit("Invalid or missing prior run")
+RUN.mkdir(parents=True,exist_ok=False)
 for sub in ("logs","videos","images"): (RUN/sub).mkdir(exist_ok=True)
 lock=runs/"pass1-runner.lock"
 if lock.exists():
     if not args.resume: raise SystemExit("Runner lock exists. Inspect it before resuming.")
     import psutil
     old=lock.read_text().splitlines()
-    if len(old)<2 or Path(old[1]).resolve()!=RUN.resolve():
+    if len(old)<2 or Path(old[1]).resolve()!=prior_dir:
         raise SystemExit("Lock belongs to a different run")
     pid=int(old[0])
     if psutil.pid_exists(pid):
@@ -46,20 +48,20 @@ if lock.exists():
 lockfd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY)
 os.write(lockfd,(str(os.getpid())+"\n"+str(RUN)).encode());os.close(lockfd)
 records=[]
+prior_records={}
 started_at=time.time()
 if args.resume:
-    prior=json.loads((RUN/"results.json").read_text(encoding="utf-8"))
-    stamp=datetime.now().strftime("%H%M%S")
-    (RUN/f"resume-snapshot-{stamp}.json").write_text(json.dumps(prior,indent=2),encoding="utf-8")
-    records=[r for r in prior["results"] if r.get("status")=="passed" and r["id"] not in args.rerun
-             and Path(r.get("log","")).is_file()
-             and all(Path(p).exists() for p in r.get("expected_outputs",[]))]
-    started_at=datetime.fromisoformat(prior["started"]).timestamp()
+    prior=json.loads((prior_dir/"results.json").read_text(encoding="utf-8"))
+    if prior.get("schema") != SCHEMA:
+        print("Prior schema cannot establish provenance; all tests will rerun.", flush=True)
+    else:
+        prior_records={r["id"]:r for r in prior["results"] if "id" in r}
+    (RUN/"prior-results.json").write_text(json.dumps(prior,indent=2),encoding="utf-8")
 MIN_FREE = 25 * 1024**3
 
 def save():
     (RUN / "results.json").write_text(json.dumps({
-        "run_dir": str(RUN), "started": datetime.fromtimestamp(started_at).isoformat(),
+        "schema": SCHEMA, "run_dir": str(RUN), "started": datetime.fromtimestamp(started_at).isoformat(),
         "results": records}, indent=2), encoding="utf-8")
 
 def check_disk():
@@ -72,7 +74,7 @@ def env_for(profile=None, utf8=False):
     if utf8:
         e["PYTHONUTF8"] = "1"
     if profile:
-        base = ROOT / "software" / "profiles" / profile
+        base = Path(os.environ.get("PASS1_PROFILE_ROOT", ROOT / "software" / "profiles")) / profile
         e["BLENDER_USER_RESOURCES"] = str(base)
         e["BLENDER_USER_CONFIG"] = str(base / "config")
         e["BLENDER_USER_SCRIPTS"] = str(base / "scripts")
@@ -85,9 +87,27 @@ def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), validate=Non
         if previous["id"]==name and previous.get("status")=="passed":
             return previous
     check_disk()
+    effective_env=env or os.environ.copy()
+    workdir=Path(cwd or ROOT)
+    profile=effective_env.get("BLENDER_USER_RESOURCES")
+    inputs=source_inventory(ROOT, profile)
+    fp=fingerprint(cmd,workdir,effective_env,inputs,outputs)
+    old=prior_records.get(name)
+    can_reuse,why=reusable(old,fp) if name not in args.rerun else (False,"explicit force rerun")
+    if can_reuse:
+        try:
+            validation=validate() if validate else old.get("validation")
+        except Exception as exc:
+            can_reuse=False
+            why="validation failed: "+str(exc)
+    if can_reuse:
+        rec=dict(old, reuse_decision=why, reused_from=str(prior_dir), validation=validation)
+        records.append(rec);save()
+        return rec
     log = RUN / "logs" / (name + ".log")
     rec = {"id":name, "status":"running", "command":[str(x) for x in cmd],
-           "log":str(log), "expected_outputs":[str(x) for x in outputs]}
+           "log":str(log), "expected_outputs":[str(x) for x in outputs],
+           "fingerprint":fp,"reuse_decision":why}
     records.append(rec); save()
     started = time.time()
     try:
@@ -121,6 +141,8 @@ def step(name, cmd, *, cwd=None, env=None, timeout=300, outputs=(), validate=Non
         with log.open("a", encoding="utf-8") as f: f.write(traceback.format_exc())
     finally:
         rec["elapsed_s"] = round(time.time()-started, 3)
+        if log.is_file(): rec["log_sha256"]=digest_file(log)
+        rec["output_hashes"]=inventory(map(Path,outputs))
         save()
     return rec
 

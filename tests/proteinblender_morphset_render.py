@@ -1,7 +1,7 @@
 import bpy,math
 from mathutils import Vector
 from pathlib import Path
-p=Path(r'D:\projects\molecular-animation\pass1')
+p=Path(__file__).resolve().parents[1]
 bpy.ops.preferences.addon_enable(module='bl_ext.pass1local.proteinblender')
 bpy.ops.wm.open_mainfile(filepath=str(p/'tests'/'proteinblender_morphset.blend'))
 cube=bpy.data.objects.get('Cube')
