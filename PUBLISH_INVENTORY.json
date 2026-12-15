@@ -4,8 +4,8 @@
   "hash_basis": "SHA-256 of canonical Git blob bytes; symlinks use link text",
   "self_excluded": "PUBLISH_INVENTORY.json",
   "file_count": 2168,
-  "total_bytes": 541026609,
-  "inventory_sha256": "d72e1f9d0cef716776091cb0fdba88625bb149f83bdcfd96a1164d79fb413ed2",
+  "total_bytes": 541026611,
+  "inventory_sha256": "dacdf21a8623682a5cdb72fdfc3928708faa1c313c361868d8e403743ac0bf93",
   "files": [
     {
       "path": ".gitattributes",
@@ -15,8 +15,8 @@
     },
     {
       "path": ".github/workflows/pass1-cpu.yml",
-      "bytes": 656,
-      "sha256": "592516b370cacffdc21cd09c116ccc53f353ef6a19dc8fcd6a725f85744f366b",
+      "bytes": 658,
+      "sha256": "20166cd42ba79bef97ba6b8099d8d83610dcd9b3a72ed6dd911dd4b6a250b48f",
       "git_mode": "100644"
     },
     {
