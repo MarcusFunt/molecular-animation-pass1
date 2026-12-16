@@ -10,7 +10,8 @@ from .contracts import canonical_hash
 from .worker import sha256_file
 
 
-def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, candidate_metadata=None, assessments=None):
+def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, candidate_metadata=None,
+                     assessments=None, mappings=None):
     source_hashes = {}
     if source_lock:
         lock = json.loads(Path(source_lock).read_text(encoding="utf-8"))
@@ -36,14 +37,29 @@ def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, c
         from .structure_quality import assessment_index
         assessed = assessment_index(assessments, candidate_metadata)
         inputs["assessment_sha256"] = {key: assessed[value]["assessment_sha256"] for key, value in keys.items()}
+    if mappings is not None:
+        if candidate_metadata is None or not isinstance(mappings, list) or not mappings:
+            raise ValueError("mappings require candidate metadata and a nonempty list")
+        from .residue_mapping import verify_mapping
+        allowed = set(keys.values())
+        digests = []
+        for mapping in mappings:
+            if not verify_mapping(mapping):
+                raise ValueError("residue mapping failed its hash check")
+            for side in ("source_chain", "target_chain"):
+                if normalize_pdb_id(mapping[side].get("entry_id")).canonical not in allowed:
+                    raise ValueError("residue mapping refers to an unrelated candidate")
+            digests.append(mapping["mapping_sha256"])
+        inputs["mapping_sha256"] = sorted(set(digests))
     return inputs
 
 
 def selection_is_current(record, intent, candidates, *, source_lock=None, comparison=None, candidate_metadata=None,
-                         assessments=None):
+                         assessments=None, mappings=None):
     try:
         current = canonical_hash(selection_inputs(intent,candidates,source_lock,comparison,
-                                                 candidate_metadata=candidate_metadata, assessments=assessments))
+                                                 candidate_metadata=candidate_metadata, assessments=assessments,
+                                                 mappings=mappings))
         return record.get("input_identity") == canonical_hash(record.get("inputs")) == current
     except (ValueError, KeyError, TypeError, OSError):
         return False
@@ -51,10 +67,10 @@ def selection_is_current(record, intent, candidates, *, source_lock=None, compar
 
 def record_selection(intent, candidates, output, *, source_lock=None, comparison=None,
                      choice=None, reason=None, reviewer=None, candidate_metadata=None, chosen_assembly=None,
-                     assessments=None):
+                     assessments=None, mappings=None):
     result = select_candidates(intent,candidates,candidate_metadata=candidate_metadata)
     inputs = selection_inputs(intent,candidates,source_lock,comparison,candidate_metadata=candidate_metadata,
-                              assessments=assessments)
+                              assessments=assessments,mappings=mappings)
     decision = None
     if chosen_assembly is not None and (not choice or candidate_metadata is None):
         raise ValueError("an assembly choice requires a candidate choice and metadata")

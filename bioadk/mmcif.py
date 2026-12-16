@@ -9,6 +9,7 @@ remains usable in Blender's embedded Python.
 import hashlib
 import math
 from pathlib import Path
+import re
 
 from .pdb_ids import cif_identity, normalize_pdb_id
 
@@ -37,6 +38,83 @@ def _sequence_letter(component, polymer_type):
     if "polypeptide" in polymer_type:
         return _AA3.get(name, "X")
     return _RNA3.get(name, "N")
+
+
+def _clean_id(value):
+    return None if value is None or str(value).strip() in {"", ".", "?"} else str(value).strip()
+
+
+def _augment_sequences(cif, chains, *, accession, assembly, selected):
+    """Retain declared polymer positions independently of observed coordinates."""
+    def column(key):
+        return _column(cif, key)
+    def at(values, i):
+        return values[i] if i < len(values) else None
+    poly_ids = column("_entity_poly.entity_id")
+    poly_seq = column("_entity_poly.pdbx_seq_one_letter_code_can")
+    canonical = {}
+    for i, entity in enumerate(poly_ids):
+        seq = re.sub(r"\s+", "", str(at(poly_seq, i) or "")).upper()
+        if re.fullmatch(r"[A-Z]+", seq):
+            canonical[str(entity)] = seq
+    seq_entities, seq_nums, seq_mons = (column("_entity_poly_seq." + k) for k in ("entity_id", "num", "mon_id"))
+    entity_positions = {}
+    for i, entity in enumerate(seq_entities):
+        num, mon = _clean_id(at(seq_nums, i)), _clean_id(at(seq_mons, i))
+        if num and num.isdigit() and int(num) > 0 and mon:
+            entity_positions.setdefault(str(entity), {}).setdefault(num, set()).add(mon.upper())
+    scheme_keys = ("asym_id", "seq_id", "auth_seq_num", "pdb_seq_num", "pdb_ins_code", "pdb_strand_id")
+    scheme_cols = {k: column("_pdbx_poly_seq_scheme." + k) for k in scheme_keys}
+    scheme = {}
+    for i, chain_id in enumerate(scheme_cols["asym_id"]):
+        num = _clean_id(at(scheme_cols["seq_id"], i))
+        if num:
+            scheme[(str(chain_id), num)] = {k: _clean_id(at(scheme_cols[k], i)) for k in scheme_keys}
+    asym_ids, asym_entities = column("_struct_asym.id"), column("_struct_asym.entity_id")
+    poly_types = dict(zip(map(str, poly_ids), map(str, column("_entity_poly.type"))))
+    # Assembly files may retain asymmetric-unit declarations for chains absent
+    # from that assembly. Only add coordinate-free chains for the asymmetric unit.
+    if assembly is None:
+        for chain_id, entity in zip(asym_ids, asym_entities):
+            chain_id, entity = str(chain_id), str(entity)
+            if entity in poly_types and (selected is None or chain_id in selected):
+                chains.setdefault(chain_id, {"entity_id": entity, "polymer_type": poly_types[entity],
+                    "description": "", "label_asym_id": chain_id, "author_asym_id": None, "residues": [],
+                    "sequence": "", "atom_selection": "CA" if "polypeptide" in poly_types[entity] else "P or C4' fallback"})
+    for chain_id, chain in chains.items():
+        entity, kind = str(chain["entity_id"]), chain["polymer_type"]
+        observed = {str(r["label_seq_id"]): (i, r) for i, r in enumerate(chain["residues"])}
+        monomers, full = entity_positions.get(entity, {}), canonical.get(entity)
+        declared = bool(monomers or full)
+        labels = set(monomers) | set(observed)
+        if full:
+            labels.update(str(i) for i in range(1, len(full) + 1))
+        positions = []
+        for label in sorted(labels, key=lambda x: (int(x) if x.isdigit() else 10**12, x)):
+            components = sorted(monomers.get(label, set()))
+            index, residue = observed.get(label, (None, {}))
+            row = scheme.get((chain_id, label), {})
+            component = residue.get("component") or (components[0] if len(components) == 1 else None)
+            letter = (full[int(label) - 1] if full and label.isdigit() and 1 <= int(label) <= len(full)
+                      else _sequence_letter(component, kind) if component else "X")
+            observed_auth = _clean_id(residue.get("author_seq_id"))
+            observed_ins = _clean_id(residue.get("insertion_code"))
+            scheme_auth, scheme_ins = row.get("auth_seq_num"), row.get("pdb_ins_code")
+            conflict = bool(index is not None and scheme_auth is not None
+                            and (observed_auth != scheme_auth or observed_ins != scheme_ins))
+            positions.append({"label_seq_id": label, "author_seq_id": observed_auth if index is not None else scheme_auth,
+                "insertion_code": observed_ins if index is not None else scheme_ins,
+                "component": component, "components": components, "letter": letter,
+                "observed": index is not None, "coordinate_index": index,
+                "altloc": residue.get("altloc"), "numbering_conflict": conflict,
+                "scheme_author_seq_id": scheme_auth, "scheme_insertion_code": scheme_ins,
+                "pdb_seq_num": row.get("pdb_seq_num")})
+        contiguous = bool(positions) and [p["label_seq_id"] for p in positions] == [str(i) for i in range(1, len(positions) + 1)]
+        chain.update({"entry_id": accession, "assembly_id": assembly,
+            "chain_instance_id": f"{normalize_pdb_id(accession).canonical}:{assembly or 'asu'}:{chain_id}",
+            "sequence_positions": positions, "full_sequence": "".join(p["letter"] for p in positions) if declared and contiguous else None,
+            "sequence_basis": ("entity_poly_seq" if monomers else "entity_poly_canonical" if full else "observed_only"),
+            "sequence_complete": bool(declared and contiguous)})
 
 
 def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
@@ -178,6 +256,7 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
         polymer_type = item["polymer_type"]
         item["sequence"] = "".join(_sequence_letter(row["component"], polymer_type) for row in item["residues"])
         item["atom_selection"] = "CA" if "polypeptide" in polymer_type else "P or C4' fallback"
+    _augment_sequences(cif, chains, accession=accession, assembly=assembly, selected=selected)
     if selected is not None and selected - set(chains):
         raise ValueError(f"selected label chain IDs have no polymer backbone coordinates: {sorted(selected - set(chains))}")
     return {"schema_version": 1, "accession": accession, "assembly": assembly,
