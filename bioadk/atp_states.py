@@ -77,6 +77,47 @@ def circular_distance(a,b):
     return abs((a-b+180)%360-180)
 
 
+def stator_mappings(reference_roles, moving_roles):
+    """Enumerate the threefold alpha/beta assignments with a and b anchored."""
+    for role, count in (("alpha", 3), ("beta", 3), ("a", 1), ("b", 1)):
+        if any(len(set(roles_[role])) != count or len(roles_[role]) != count
+               for roles_ in (reference_roles, moving_roles)):
+            raise ValueError(f"unexpected number of {role} chain instances")
+    for alpha in permutations(moving_roles["alpha"]):
+        for beta in permutations(moving_roles["beta"]):
+            mapping = list(zip(reference_roles["alpha"], alpha)) + list(zip(reference_roles["beta"], beta))
+            yield mapping + [(reference_roles[k][0], moving_roles[k][0]) for k in ("a", "b")]
+
+
+def _copy_identity(chains, label):
+    chain = chains[label]
+    return {key: chain.get(key) for key in ("entry_id", "entity_id", "label_asym_id", "author_asym_id",
+                                            "assembly_id", "model_id", "chain_instance_id")} | {"label_asym_id": label}
+
+
+def copy_assignment_report(combos, reference_chains, moving_chains, *, tolerance_angstrom=0.1):
+    """Expose all ranked assignments and retain near ties for scientific review."""
+    if (type(tolerance_angstrom) not in (int, float) or not math.isfinite(tolerance_angstrom)
+            or tolerance_angstrom < 0 or not combos):
+        raise ValueError("a finite nonnegative tolerance and at least one assignment are required")
+    ordered = sorted(combos, key=lambda row: (row[0], row[1]))
+    best = ordered[0][0]
+    assignments = []
+    for rank, (rmsd, mapping, _, _) in enumerate(ordered, 1):
+        if not math.isfinite(rmsd) or rmsd < 0:
+            raise ValueError("assignment RMSD must be finite and nonnegative")
+        delta = float(rmsd - best)
+        assignments.append({"rank": rank, "rmsd_angstrom": float(rmsd), "delta_rmsd_angstrom": delta,
+            "within_tolerance": delta <= tolerance_angstrom,
+            "mapping": [{"reference": _copy_identity(reference_chains, ref),
+                         "moving": _copy_identity(moving_chains, mov)} for ref, mov in mapping]})
+    near = sum(row["within_tolerance"] for row in assignments)
+    return {"scope": "ATP synthase stator alpha/beta assignments with a and b anchored",
+            "tolerance_angstrom": tolerance_angstrom, "near_best_count": near,
+            "ambiguous_within_tolerance": near > 1, "assignments": assignments,
+            "interpretation": "The tolerance flags close fits for review and does not establish biological identity."}
+
+
 def ligand_sites(path, chains, role_map):
     """Report deposited nucleotide positions near alpha/beta backbone traces."""
     from Bio.PDB.MMCIF2Dict import MMCIF2Dict
@@ -103,19 +144,16 @@ def ligand_sites(path, chains, role_map):
     return sites
 
 
-def compare(reference, moving):
+def compare(reference, moving, *, copy_diagnostics=False, copy_tolerance_angstrom=0.1):
     ref,src = reference["chains"],moving["chains"]
     rr,sr = roles(ref),roles(src)
     # The unique membrane and stalk subunits anchor the near threefold ring.
     combos = []
-    for alpha in permutations(sr["alpha"]):
-        for beta in permutations(sr["beta"]):
-            mapping = list(zip(rr["alpha"],alpha))+list(zip(rr["beta"],beta))
-            mapping += [(rr[k][0],sr[k][0]) for k in ("a","b")]
-            arrays = [paired(ref[r],src[s]) for r,s in mapping]
-            x,y = np.concatenate([p[1] for p in arrays]),np.concatenate([p[0] for p in arrays])
-            rot,shift,rms = fit(x,y)
-            combos.append((rms,mapping,rot,shift))
+    for mapping in stator_mappings(rr, sr):
+        arrays = [paired(ref[r],src[s]) for r,s in mapping]
+        x,y = np.concatenate([p[1] for p in arrays]),np.concatenate([p[0] for p in arrays])
+        rot,shift,rms = fit(x,y)
+        combos.append((rms,mapping,rot,shift))
     combos.sort(key=lambda row:(row[0],row[1]))
     rms,mapping,rot,shift = combos[0]
     ring_ref = np.asarray([xyz(ref[c]).mean(axis=0) for c in rr["ring"]])
@@ -150,16 +188,25 @@ def compare(reference, moving):
         alternatives.append({"mapping":pairs_ring,"angle_degrees":angle,"rmsd_angstrom":error,
                              "distance_to_gamma_degrees":circular_distance(angle,gamma_angle)})
     alternatives.sort(key=lambda row:row["distance_to_gamma_degrees"])
-    return {"stator_mapping_reference_to_state":mapping,"stator_rmsd_angstrom":rms,
+    result = {"stator_mapping_reference_to_state":mapping,"stator_rmsd_angstrom":rms,
             "stator_alternative_rmsd_angstrom":[row[0] for row in combos[1:4]],
             "stator_rotation_row_vector":rot.tolist(),"stator_translation_angstrom":shift.tolist(),
             "gamma_mapping":[rr["gamma"][0],sr["gamma"][0]],"gamma_axial_angle_degrees":gamma_angle,
             "gamma_axial_rmsd_angstrom":gamma_rms,"ring_symmetry_alternatives":alternatives,
             "ring_selection":"closest to gamma axial angle; repeated c subunits remain ambiguous",
             "beta_chain_mapping":[[a,b] for a,b in mapping if a in rr["beta"]]}
+    if copy_diagnostics:
+        diagnostics = copy_assignment_report(combos, ref, src, tolerance_angstrom=copy_tolerance_angstrom)
+        diagnostics["ring_alternatives"] = [
+            {"angle_degrees": row["angle_degrees"], "rmsd_angstrom": row["rmsd_angstrom"],
+             "distance_to_gamma_degrees": row["distance_to_gamma_degrees"],
+             "mapping": [{"reference": _copy_identity(ref, a), "moving": _copy_identity(src, b)}
+                         for a, b in row["mapping"]]} for row in alternatives]
+        result["assembly_copy_diagnostics"] = diagnostics
+    return result
 
 
-def prepare(cache, *, download=False):
+def prepare(cache, *, download=False, copy_diagnostics=False, copy_tolerance_angstrom=0.1):
     lock = json.loads(LOCK.read_text(encoding="utf-8"))
     client = RCSBClient(cache)
     states, records = {}, {}
@@ -172,7 +219,13 @@ def prepare(cache, *, download=False):
         records[accession] = {"url":record["url"],"sha256":expected,"metadata":states[accession]["metadata"],
                               "roles":role_map,"nucleotide_sites":ligand_sites(record["path"],states[accession]["chains"],role_map)}
     reference = states[lock["reference"]]
-    comparisons = {key:compare(reference,state) for key,state in states.items() if key != lock["reference"]}
+    comparisons = {key:compare(reference,state,copy_diagnostics=copy_diagnostics,
+                                copy_tolerance_angstrom=copy_tolerance_angstrom)
+                   for key,state in states.items() if key != lock["reference"]}
+    if copy_diagnostics:
+        for key, comparison in comparisons.items():
+            comparison["assembly_copy_diagnostics"]["source_sha256"] = {
+                lock["reference"]: records[lock["reference"]]["sha256"], key: records[key]["sha256"]}
     return {"schema_version":1,"reference":lock["reference"],"sources":records,"comparisons":comparisons,
             "limitations":["C-alpha fits use modeled residues and a fixed stator frame from alpha, beta, a and b.",
                 "Threefold and eightfold symmetry leave alternative mappings; c-ring choices use gamma as a guide.",
@@ -186,8 +239,12 @@ def main(argv=None):
     parser.add_argument("--cache",required=True)
     parser.add_argument("--output",required=True)
     parser.add_argument("--download",action="store_true")
+    parser.add_argument("--copy-diagnostics", action="store_true", help="include ranked ATP synthase copy assignments")
+    parser.add_argument("--copy-tolerance-angstrom", type=float, default=0.1,
+                        help="RMSD difference used to flag near ties")
     args = parser.parse_args(argv)
-    atomic_json(args.output,prepare(args.cache,download=args.download))
+    atomic_json(args.output,prepare(args.cache,download=args.download,copy_diagnostics=args.copy_diagnostics,
+                                    copy_tolerance_angstrom=args.copy_tolerance_angstrom))
 
 
 if __name__ == "__main__":

@@ -30,6 +30,7 @@ def main(argv=None):
     select.add_argument("--mappings", help="JSON residue mappings to bind to the selection")
     select.add_argument("--assembly", help="documented assembly ID for the chosen candidate")
     select.add_argument("--entity", help="matching polymer entity ID when more than one matches")
+    select.add_argument("--verified", action="store_true", help="require passed quality, coverage and bound residue mapping evidence")
     prepare = sub.add_parser("prepare-transition", help="prepare a modeled multi-model PDB path")
     prepare.add_argument("source")
     prepare.add_argument("--chain", required=True)
@@ -63,6 +64,10 @@ def main(argv=None):
     structured = sub.add_parser("pdb-search-query", help="run a validated RCSB query tree from JSON")
     structured.add_argument("query_file")
     structured.add_argument("--cache", required=True)
+    discovery = sub.add_parser("pdb-discover", help="search and assess candidates in one bounded run")
+    discovery.add_argument("request", help="JSON discovery request")
+    discovery.add_argument("--cache", required=True)
+    discovery.add_argument("--output", required=True, help="new directory for discovery evidence")
     structured.add_argument("--start", type=int, default=0)
     structured.add_argument("--rows", type=int, default=10)
     structured.add_argument("--return-type", default="entry",
@@ -143,8 +148,8 @@ def main(argv=None):
                 result = record_selection(intent,candidates,args.record,source_lock=args.source_lock,
                     comparison=args.comparison,choice=args.choose,reason=args.reason,reviewer=args.reviewer,
                     candidate_metadata=evidence,chosen_assembly=args.assembly,chosen_entity=args.entity,
-                    assessments=assessments,mappings=mappings)
-            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly,args.entity,args.assessments,args.mappings)):
+                    assessments=assessments,mappings=mappings,require_verified=args.verified)
+            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly,args.entity,args.assessments,args.mappings,args.verified)):
                 raise ValueError("selection evidence and decisions require --record")
             else:
                 result = api.select_candidates(intent,candidates,candidate_metadata=evidence)
@@ -225,6 +230,12 @@ def main(argv=None):
             client = RCSBClient(args.cache)
             if args.command == "pdb-search":
                 result = client.search(args.query, start=args.start, rows=args.rows)
+            elif args.command == "pdb-discover":
+                from .discovery import run_discovery
+                request = json.loads(Path(args.request).read_text(encoding="utf-8"))
+                report = run_discovery(request, client, args.output)
+                result = {"output": str(Path(args.output).resolve()), "count": len(report["candidates"]),
+                          "truncated": report["truncated"], "selection_status": report["selection_status"]}
             elif args.command == "pdb-search-query":
                 query = json.loads(Path(args.query_file).read_text(encoding="utf-8"))
                 result = client.search_query(query, start=args.start, rows=args.rows, return_type=args.return_type)
