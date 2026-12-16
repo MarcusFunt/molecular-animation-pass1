@@ -55,6 +55,13 @@ def main(argv=None):
     search.add_argument("--cache", required=True)
     search.add_argument("--start", type=int, default=0)
     search.add_argument("--rows", type=int, default=10)
+    structured = sub.add_parser("pdb-search-query", help="run a validated RCSB query tree from JSON")
+    structured.add_argument("query_file")
+    structured.add_argument("--cache", required=True)
+    structured.add_argument("--start", type=int, default=0)
+    structured.add_argument("--rows", type=int, default=10)
+    structured.add_argument("--return-type", default="entry",
+        choices=("entry", "polymer_entity", "polymer_instance", "assembly", "non_polymer_entity"))
     metadata = sub.add_parser("pdb-metadata", help="retrieve or reuse PDB entry metadata")
     metadata.add_argument("accession")
     metadata.add_argument("--cache", required=True)
@@ -104,6 +111,9 @@ def main(argv=None):
             client = RCSBClient(args.cache)
             if args.command == "pdb-search":
                 result = client.search(args.query, start=args.start, rows=args.rows)
+            elif args.command == "pdb-search-query":
+                query = json.loads(Path(args.query_file).read_text(encoding="utf-8"))
+                result = client.search_query(query, start=args.start, rows=args.rows, return_type=args.return_type)
             elif args.command == "pdb-metadata":
                 result = client.metadata(args.accession, offline=args.offline)
             else:

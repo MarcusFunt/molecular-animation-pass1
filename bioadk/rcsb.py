@@ -13,11 +13,25 @@ import uuid
 
 from .contracts import canonical_hash
 from .pdb_ids import cif_identity, normalize_pdb_id
+from .rcsb_query import validate_query
 from .worker import atomic_json, sha256_file
 
 
 def _accession(value):
     return normalize_pdb_id(value).accession
+
+
+def _search_identifier(value, kind):
+    if kind == "entry":
+        return _accession(value)
+    if not isinstance(value, str):
+        raise ValueError("invalid RCSB result identifier")
+    separator = "." if kind == "polymer_instance" else "-" if kind == "assembly" else "_"
+    accession, found, suffix = value.rpartition(separator)
+    pattern = r"[A-Za-z0-9]+" if kind == "polymer_instance" else r"[1-9][0-9]*"
+    if not found or not re.fullmatch(pattern, suffix, flags=re.ASCII):
+        raise ValueError("invalid RCSB result identifier")
+    return _accession(accession) + separator + suffix
 
 
 def _now():
@@ -76,18 +90,41 @@ class RCSBClient:
     def search(self, text, *, start=0, rows=10):
         if not isinstance(text, str) or not text.strip() or len(text) > 500:
             raise ValueError("search text must contain 1–500 characters")
+        query = {"type": "terminal", "service": "full_text", "parameters": {"value": text.strip()}}
+        return self.search_query(query, start=start, rows=rows)
+
+    def search_query(self, query: dict, *, start: int = 0, rows: int = 10,
+                     return_type: str = "entry") -> dict:
+        validate_query(query)
+        if return_type not in {"entry", "polymer_entity", "polymer_instance", "assembly", "non_polymer_entity"}:
+            raise ValueError("unsupported RCSB return type")
         if type(start) is not int or type(rows) is not int or start < 0 or not 1 <= rows <= 100 or start + rows > 10000:
             raise ValueError("pagination must have start >= 0, 1–100 rows and remain within 10,000 hits")
-        query = {"query": {"type": "terminal", "service": "full_text", "parameters": {"value": text.strip()}},
-                 "return_type": "entry", "request_options": {"paginate": {"start": start, "rows": rows}}}
-        data = self._request(self.search_url, body=json.dumps(query).encode("utf-8"))
+        request = {"query": query, "return_type": return_type,
+                   "request_options": {"paginate": {"start": start, "rows": rows}}}
+        data = self._request(self.search_url, body=json.dumps(request).encode("utf-8"))
         try:
             response = json.loads(data) if data else {"total_count": 0, "result_set": []}
-            ids = [_accession(item["identifier"]) for item in response.get("result_set", [])]
+            if not isinstance(response, dict) or type(response.get("total_count")) is not int or response["total_count"] < 0:
+                raise ValueError("invalid result count")
+            results = response.get("result_set", [] if response["total_count"] == 0 else None)
+            if not isinstance(results, list) or len(results) > rows:
+                raise ValueError("invalid result set")
+            ids = [_search_identifier(item["identifier"], return_type) for item in results]
         except (ValueError, KeyError, TypeError, AttributeError) as exc:
             raise RuntimeError("RCSB returned invalid search results") from exc
-        return {"schema_version": 1, "query": query, "retrieved_at": _now().isoformat(),
-                "total_count": response.get("total_count", 0), "candidate_ids": ids,
+        offset = start + len(ids)
+        warnings = list(response.get("warnings", [])) if isinstance(response.get("warnings", []), list) else []
+        if not ids and start < response["total_count"]:
+            warnings.append("RCSB returned an empty page before the reported total.")
+        if offset >= 10000 and offset < response["total_count"]:
+            warnings.append("The local 10,000-hit pagination limit was reached.")
+        next_offset = offset if ids and offset < min(response["total_count"], 10000) else None
+        return {"schema_version": 2, "query": request, "request_options": request["request_options"],
+                "retrieved_at": _now().isoformat(), "total_count": response["total_count"],
+                "candidate_ids": ids, "identifier_type": return_type, "next_offset": next_offset,
+                "warnings": warnings,
+                "scope_warning": "Entry-level matches may combine different entities; recheck candidate metadata.",
                 "notice": "Search hits are leads; identity, assemblies, evidence and rights require review."}
 
     def metadata(self, accession, *, offline=False):
