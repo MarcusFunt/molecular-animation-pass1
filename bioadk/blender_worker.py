@@ -597,15 +597,23 @@ def build_review_shot(output, manifest):
                 all_points.extend([[value * scale for value in point] for point in state_points])
             shape_keys = obj.data.shape_keys
             shape_keys.use_relative = False
-            frame_values = [1.0] + [float(i + 1) for i in range(1, len(states))]
-            for frame, value in zip([states[0]["frame"], *[state["frame"] for state in states[1:]]], frame_values):
+            # Absolute shape key times are spaced by Blender (normally 0, 10, ...).
+            # Use those times so the animation reaches every mapped state.
+            for key in shape_keys.key_blocks:
+                key.interpolation = "KEY_LINEAR"
+            frame_values = [key.frame for key in shape_keys.key_blocks]
+            for frame, value in zip([state["frame"] for state in states], frame_values):
                 if frame < spec["frame_start"] or frame > spec["frame_end"]:
                     raise ValueError("shape state frame falls outside the shot")
                 shape_keys.eval_time = value
                 shape_keys.keyframe_insert(data_path="eval_time", frame=frame)
             animation = shape_keys.animation_data
-            if animation and animation.action and hasattr(animation.action, "fcurves"):
-                for fcurve in animation.action.fcurves:
+            if animation and animation.action:
+                action = animation.action
+                curves = (list(action.fcurves) if hasattr(action, "fcurves") else
+                    [curve for layer in action.layers for strip in layer.strips
+                     for bag in strip.channelbags for curve in bag.fcurves])
+                for fcurve in curves:
                     for point in fcurve.keyframe_points:
                         point.interpolation = "LINEAR"
         for point in coords:

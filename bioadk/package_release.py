@@ -126,12 +126,13 @@ def copy_render(folder, render_dir, run, prefix, *, masters=False, include_maste
 
 
 def package(prepared, release, folding, folding_look, output, *, production=False,
-            production_shots=(), folding_benchmark=None, include_masters=False):
+            production_shots=(), folding_benchmark=None, include_masters=False,
+            shots=SHOT_IDS, include_folding=True):
     prepared,release,folding,folding_look,output = map(Path,(prepared,release,folding,folding_look,output))
     profiles = read(ROOT/"manifests/pass2-render-profiles.json")["profiles"]
     notes = read(ROOT/"docs/pass2/REVIEW_NOTES.json")
     production_ids = set((*SHOT_IDS, "folding") if production else production_shots)
-    for shot in SHOT_IDS:
+    for shot in shots:
         source, root, folder = prepared/shot, release/shot, output/shot
         spec_hash = sha256_file(source/"scene-spec.json")
         build_dir,build = find_build(root,spec_hash)
@@ -164,6 +165,8 @@ def package(prepared, release, folding, folding_look, output, *, production=Fals
             if run["scene_sha256"]!=build["scene_sha256"]:
                 raise ValueError("production uses a different scene")
             copy_render(folder,render_dir,run,"production",masters=True,include_masters=include_masters)
+    if not include_folding:
+        return output
     folder = output/"folding"
     look_worker_hash = sha256_file(Path(__file__).with_name("folding_look_worker.py"))
     builds = [p for p in folding_look.glob("*/build.json") if read(p).get("worker_sha256")==look_worker_hash]
@@ -204,10 +207,13 @@ def main(argv=None):
     p.add_argument("--production-shot",action="append",default=[],choices=(*SHOT_IDS,"folding"),
                    help="package one completed production candidate; repeat for multiple shots")
     p.add_argument("--include-masters",action="store_true",help="copy verified EXRs for Git LFS storage")
+    p.add_argument("--shot",action="append",choices=SHOT_IDS,help="package selected structural shots")
+    p.add_argument("--skip-folding",action="store_true",help="package structural shots only")
     p.add_argument("--folding-benchmark",help="target profile folding benchmark to include")
     a = p.parse_args(argv)
     print(package(a.prepared,a.release,a.folding,a.folding_look,a.output,
-                  production=a.production,production_shots=a.production_shot,
+                  production=a.production,production_shots=a.production_shot,shots=a.shot or SHOT_IDS,
+                  include_folding=not a.skip_folding,
                   folding_benchmark=a.folding_benchmark,include_masters=a.include_masters))
 
 

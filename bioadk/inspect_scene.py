@@ -69,10 +69,30 @@ def main():
     absent = [x["id"] for x in spec["objects"] if bpy.data.objects.get(x["id"]) is None]
     if absent:
         issues.append("missing molecular objects")
+    shape_checks = []
+    for item in spec["objects"]:
+        if not item["states"]:
+            continue
+        obj = bpy.data.objects.get(item["id"])
+        keys = obj.data.shape_keys if obj and obj.type == "MESH" else None
+        if not keys or keys.use_relative or len(keys.key_blocks) != len(item["states"]):
+            issues.append("missing or incompatible absolute shape keys: " + item["id"])
+            continue
+        pivot = item["pivot_angstrom"] if item["controller_id"] is not None else (0,0,0)
+        for state,key in zip(item["states"],keys.key_blocks):
+            scene.frame_set(state["frame"])
+            time_error = abs(keys.eval_time-key.frame)
+            coordinate_error = max((abs(vertex.co[i]-(point[i]-pivot[i])*scale)
+                for vertex,point in zip(key.data,state["coordinates_angstrom"]) for i in range(3)),default=0)
+            shape_checks.append({"object":item["id"],"frame":state["frame"],"key_time_error":time_error,
+                                 "coordinate_error_scene_units":coordinate_error})
+            if time_error > .0001 or coordinate_error > .0001:
+                issues.append("saved shape state differs from specification: " + item["id"])
     report = {"schema_version":1,"passed":not issues,"shot_id":spec["id"],
         "scene_sha256":manifest["scene_sha256"],"scene_spec_sha256":manifest["spec_sha256"],
         "sampled_frames":sorted(samples),"motion_parent_count":len(parents),
         "maximum_transform_error":maximum,"missing_objects":absent,
+        "shape_state_checks":shape_checks,
         "external_dependencies":external,"issues":issues,"blender_version":bpy.app.version_string}
     Path(manifest["output_path"]).write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     if issues:

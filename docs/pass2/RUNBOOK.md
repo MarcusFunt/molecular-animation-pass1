@@ -69,6 +69,9 @@ After the visual renders and target benchmarks, package the seven scenes and pre
     & $BioScience -m bioadk.package_release --prepared pass2_outputs/prepared --release pass2_outputs/release --folding pass2_outputs/folding-new --folding-look pass2_outputs/folding-look --folding-benchmark pass2_outputs/folding-bench/benchmark.json --output deliverables/pass2 --production --include-masters
     .\.venv\Scripts\python.exe -m bioadk.release_status --verify-masters
     .\.venv\Scripts\python.exe -m bioadk.invalidation_check --output pass2_outputs/invalidation.json
+    .\.venv\Scripts\python.exe -m bioadk.playback_screen --ffmpeg $BioFfmpeg --output pass2_outputs/playback-screen.json
+
+The playback screen decodes each production video and flags long spans of little pixel change and abrupt transitions for inspection. Deliberate dwells and subtle motion can trigger flags; the screen does not grant visual approval.
 
 Use the directory containing the folding look's `build.json` in place of `BUILD_ID`. The package copies linear EXRs to each shot's `masters` directory and records their hashes. Git LFS stores these files. Run `git lfs pull` after cloning, and `git lfs push origin bioadk-pass2` before pushing the branch. Review each exact video and record scientific and visual decisions separately before owner acceptance.
 

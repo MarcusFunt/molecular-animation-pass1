@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "shots": {
+    "transcription": {
+      "original": {
+        "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
+        "passed": false,
+        "shape_state_checks": [
+          {
+            "object": "rna_extension",
+            "frame": 1,
+            "key_time_error": 1.0,
+            "coordinate_error_scene_units": 1.062425512010634e-07
+          },
+          {
+            "object": "rna_extension",
+            "frame": 144,
+            "key_time_error": 8.0,
+            "coordinate_error_scene_units": 2.383286483720326e-07
+          }
+        ],
+        "issues": [
+          "saved shape state differs from specification: rna_extension",
+          "saved shape state differs from specification: rna_extension"
+        ],
+        "exit_code": 1
+      },
+      "corrected": {
+        "scene_sha256": "4b18a9694c5dfaf10d7f90492886b681eac10c7795d29fab762b7205ead61277",
+        "passed": true,
+        "shape_state_checks": [
+          {
+            "object": "rna_extension",
+            "frame": 1,
+            "key_time_error": 0.0,
+            "coordinate_error_scene_units": 1.062425512010634e-07
+          },
+          {
+            "object": "rna_extension",
+            "frame": 144,
+            "key_time_error": 0.0,
+            "coordinate_error_scene_units": 2.383286483720326e-07
+          }
+        ],
+        "issues": [],
+        "exit_code": 0
+      },
+      "passed": true
+    },
+    "translation": {
+      "original": {
+        "scene_sha256": "1b2a838c4f9dcd43edf1bf2b9d66249776a03b69d14fec9edd0c9a24567b2110",
+        "passed": false,
+        "shape_state_checks": [
+          {
+            "object": "peptide_marker",
+            "frame": 1,
+            "key_time_error": 1.0,
+            "coordinate_error_scene_units": 1.8244967936453804e-07
+          },
+          {
+            "object": "peptide_marker",
+            "frame": 144,
+            "key_time_error": 8.0,
+            "coordinate_error_scene_units": 1.1433191993148739e-07
+          }
+        ],
+        "issues": [
+          "saved shape state differs from specification: peptide_marker",
+          "saved shape state differs from specification: peptide_marker"
+        ],
+        "exit_code": 1
+      },
+      "corrected": {
+        "scene_sha256": "5bf0075894355459047117fdfec56c3754acadade58e68b2acab77c2f0e07641",
+        "passed": true,
+        "shape_state_checks": [
+          {
+            "object": "peptide_marker",
+            "frame": 1,
+            "key_time_error": 0.0,
+            "coordinate_error_scene_units": 1.8244967936453804e-07
+          },
+          {
+            "object": "peptide_marker",
+            "frame": 144,
+            "key_time_error": 0.0,
+            "coordinate_error_scene_units": 1.1433191993148739e-07
+          }
+        ],
+        "issues": [],
+        "exit_code": 0
+      },
+      "passed": true
+    }
+  }
+}
