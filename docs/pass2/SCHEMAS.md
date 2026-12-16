@@ -12,7 +12,7 @@ The preparation report records source hashes, mappings and fitting details. Scie
 
 The file protocol accepts probe, build, build_shot, inspect and render operations. The parent validates the result and artifact hashes. A render identity includes the saved scene, Blender executable, worker code and profile. Each frame has a PNG checkpoint and, for production, an EXR hash. A lock prevents simultaneous writers; incomplete frames are regenerated.
 
-The folding display retains source frame indices and times in `display-prepared.json`. Its source and interpolation diagnostics are separate. The production master index records individual hashes; full EXRs stay in the local render cache.
+The folding display retains source frame indices and times in `display-prepared.json`. Its source and interpolation diagnostics are separate. The production master index records individual hashes; packaged EXRs are stored in Git LFS. Run `git lfs pull` to retrieve them after cloning.
 
 ## Source and import records
 
