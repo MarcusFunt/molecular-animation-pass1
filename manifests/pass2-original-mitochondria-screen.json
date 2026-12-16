@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "video_sha256": "ada41f0a40b8bd44f87316b62de9e6996318b29fb3530a3e9feb56fa00a81aad",
+  "screen": {
+    "frame_count": 144,
+    "mean_change_8bit": 0.002851592851592852,
+    "median_change_8bit": 0.0029861111111111113,
+    "p95_change_8bit": 0.004861111111111111,
+    "max_change_8bit": 0.012013888888888888,
+    "near_static_spans": [
+      {
+        "first_frame": 1,
+        "last_frame": 144,
+        "transitions": 143
+      }
+    ],
+    "abrupt_transitions": []
+  },
+  "purpose": "Original mitochondrial production visual screen; markers were occluded."
+}

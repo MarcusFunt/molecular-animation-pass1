@@ -60,12 +60,13 @@
   "mitochondria": {
     "scientific": [
       "5GUP supplies pig respiratory complexes; 8H9T supplies a human ATP synthase. The side by side layout is inferred.",
-      "The membrane normal points toward the matrix arm. Pump and return markers follow opposing schematic paths.",
+      "The membrane normal points toward the matrix arm. Gold pump guides point toward the intermembrane space; the teal return guide points toward the matrix.",
+      "The guides sit in front of the structures for visibility and do not locate proton channels.",
       "The grid and repeated dense arrangement are illustrative and do not establish measured crista density or a species matched assembly."
     ],
     "visual": [
       "The overview separates respiratory complexes from the gold ATP synthase and labels the two membrane sides.",
-      "Small proton cues can be hard to follow in the wide composition."
+      "Offset guides distinguish outward pump motion from inward return motion. Their placement is schematic and needs review at playback speed."
     ]
   },
   "folding": {

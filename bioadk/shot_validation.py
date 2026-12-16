@@ -79,6 +79,20 @@ def mechanism_screens(spec, objects, controllers):
         check("opposed_proton_paths",out[2]<0 and inside[2]>0,
               pump_displacement_angstrom=out.tolist(),return_displacement_angstrom=inside.tolist())
         check("membrane_context",any(x.get("role")=="schematic membrane" for x in spec["context"]))
+        context = {item["id"]:item for item in spec["context"]}
+        front_y = min((p[1] for obj in objects.values() for p in obj["coordinates_angstrom"]),default=0)
+        guides = {}
+        for name,component,displacement in (("pump_0","out",out),("pump_1","out",out),
+                                            ("pump_2","out",out),("return","in",inside)):
+            marker,shaft = context.get(name+"_marker",{}),context.get(name+"_shaft",{})
+            start = marker.get("position_angstrom",[])
+            line = shaft.get("coordinates_angstrom",[])
+            guides[name] = bool(len(start)==3 and len(line)==2
+                and marker.get("controller_id")=="flow" and marker.get("component")==component
+                and start[1] < front_y-5 and np.allclose(line[0],start)
+                and np.allclose(line[1],np.asarray(start)+displacement))
+        check("visible_flow_guides",all(guides.values()),guides=guides,
+              front_structure_y_angstrom=front_y,minimum_foreground_offset_angstrom=5)
     return checks
 
 

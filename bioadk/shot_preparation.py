@@ -626,8 +626,8 @@ def mitochondria(s):
         else:
             groups["complex_i"].append(c)
     spec = scene("mitochondria","Mitochondria | respiratory membrane",
-        "Pumps move H+ to the intermembrane space; ATP synthase returns H+ to the matrix",
-        "Composite context · membrane plane and proton paths inferred",s,
+        "Pumps send H+ out; ATP synthase returns H+ to the matrix",
+        "Composite context · membrane and offset flow guides inferred",s,
         direction=(.25,-.90,.48))
     for name,color in (("complex_i","stator"),("complex_iii","second"),("complex_iv","track")):
         spec["objects"].append(trace(resp,groups[name],name=name,role=name,color=color,
@@ -643,21 +643,35 @@ def mitochondria(s):
     add_membrane(spec,xmin,xmax,ymin,ymax,step=65)
     spec["controllers"]["flow"] = controller("flow",144,1,
         [(0,{"out":transform(),"in":transform()},{"out":False,"in":False},"inlet"),
-         (1,{"out":transform([0,0,-55]),"in":transform([0,0,55])},
+         (1,{"out":transform([0,0,-76]),"in":transform([0,0,76])},
           {"out":False,"in":False},"outlet")],
         {"out":ZERO,"in":ZERO},"schematic flow across inferred membrane")
-    for i,c in enumerate(("complex_i","complex_iii","complex_iv")):
+    # Offset the guides toward the camera so the molecular traces do not hide
+    # the schematic flow. The guides show direction, not proton channels.
+    teal = (0.12,0.82,0.74)
+    def flow_guide(name, x, start_z, end_z, color, component):
+        y = -105.0
+        tip = [float(x),y,float(end_z)]
+        shoulder_z = float(end_z + (9 if end_z < start_z else -9))
+        for suffix, coordinates in (("shaft",[[float(x),y,float(start_z)],tip]),
+                                    ("head",[[float(x-7),y,shoulder_z],tip,
+                                             [float(x+7),y,shoulder_z]])):
+            spec["context"].append({"kind":"polyline", "id":name+"_"+suffix,
+                "coordinates_angstrom":coordinates,"radius_angstrom":1.5,
+                "color":list(COLORS.get(color,color)),"role":"offset schematic flow guide"})
+        pos = [float(x),y,float(start_z)]
+        sphere(spec,name+"_marker",pos,7.5,color,component,pos,"flow")
+    for i in range(3):
         xyz = np.asarray(spec["objects"][i]["coordinates_angstrom"]).mean(axis=0)
-        pos = [float(xyz[0]),float(xyz[1]),28]
-        sphere(spec,f"pump_marker_{i}",pos,4,"gold","out",pos,"flow")
-    pos = [atp_x+26,0,-28]
-    sphere(spec,"return_marker",pos,4,"gold","in",pos,"flow")
+        flow_guide(f"pump_{i}",float(xyz[0]),38,-38,"gold","out")
+    flow_guide("return",atp_x+26,-38,38,teal,"in")
     spec["annotations"] = [label("Respiratory complexes",.055,.15,"stator"),
-        label("ATP synthase",.72,.15,"lever"),
-        label("Matrix (+Z)  |  Intermembrane space (-Z)",.055,.21,"gold",size=.021)]
+        label("ATP synthase",.82,.15,"lever"),
+        label("Matrix (+Z)  |  Intermembrane space (-Z)",.055,.21,"gold",size=.021),
+        label("Gold: H+ out  |  Teal: H+ in",.055,.105,"gold",size=.018)]
     spec["claims"] = ["5GUP provides a respiratory supercomplex; 8H9T supplies a separate ATP synthase.",
         "The assemblies are placed side by side for illustration; their relative placement is not observed.",
-        "The membrane plane is estimated from selected membrane subunit centroids. Proton paths are schematic.",
+        "The membrane plane is estimated from selected membrane subunit centroids. Proton guides are schematic and offset toward the camera.",
         "This composite does not establish species matched organization, density or a proton transfer rate."]
     return spec, {"membrane_normal_source_coordinates":normal.tolist(),
         "membrane_plane_center_angstrom":center.tolist(),"membrane_subunits":tm_ids,

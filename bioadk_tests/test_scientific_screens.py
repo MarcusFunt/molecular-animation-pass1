@@ -42,6 +42,24 @@ class ScientificScreenTests(unittest.TestCase):
         self.assertFalse(mechanism_screens({"id":"translation"},objects,{"translocate":ctrl})
                          ["translocation"]["passed"])
 
+    def test_hidden_mitochondrial_guides_are_rejected(self):
+        start = {k:transform() for k in ("out","in")}
+        end = {"out":transform([0,0,-76]),"in":transform([0,0,76])}
+        contacts = {k:False for k in start}
+        ctrl = controller("flow",4,1,[(0,start,contacts,"start"),(1,end,contacts,"end")],
+                          {k:[0,0,0] for k in start},"membrane")
+        context = [{"id":"membrane","role":"schematic membrane"}]
+        for name,component,z,dz in (("pump_0","out",38,-76),("pump_1","out",38,-76),
+                                     ("pump_2","out",38,-76),("return","in",-38,76)):
+            pos = [0,-105,z]
+            context.extend([{"id":name+"_marker","position_angstrom":pos,"controller_id":"flow","component":component},
+                            {"id":name+"_shaft","coordinates_angstrom":[pos,[0,-105,z+dz]]}])
+        spec = {"id":"mitochondria","context":context}
+        objects = {"structure":{"coordinates_angstrom":[[0,-83,0]]}}
+        self.assertTrue(mechanism_screens(spec,objects,{"flow":ctrl})["visible_flow_guides"]["passed"])
+        context[1]["position_angstrom"][1] = -70
+        self.assertFalse(mechanism_screens(spec,objects,{"flow":ctrl})["visible_flow_guides"]["passed"])
+
 
 if __name__=="__main__":
     unittest.main()
