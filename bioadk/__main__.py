@@ -25,6 +25,8 @@ def main(argv=None):
     select.add_argument("--choose",help="explicit candidate ID after resolving intent")
     select.add_argument("--reason")
     select.add_argument("--reviewer")
+    select.add_argument("--metadata", help="JSON candidate metadata snapshots")
+    select.add_argument("--assembly", help="documented assembly ID for the chosen candidate")
     prepare = sub.add_parser("prepare-transition", help="prepare a modeled multi-model PDB path")
     prepare.add_argument("source")
     prepare.add_argument("--chain", required=True)
@@ -66,6 +68,11 @@ def main(argv=None):
     metadata.add_argument("accession")
     metadata.add_argument("--cache", required=True)
     metadata.add_argument("--offline", action="store_true")
+    candidates = sub.add_parser("pdb-candidates", help="collect immutable candidate metadata snapshots")
+    candidates.add_argument("ids_file", help="JSON array of PDB identifiers")
+    candidates.add_argument("--cache", required=True)
+    candidates.add_argument("--output", required=True, help="new JSON output file")
+    candidates.add_argument("--offline", action="store_true")
     fetch = sub.add_parser("pdb-fetch", help="retrieve or reuse a PDB coordinate file")
     fetch.add_argument("accession")
     fetch.add_argument("--cache", required=True)
@@ -78,14 +85,16 @@ def main(argv=None):
         elif args.command == "select":
             intent = json.loads(Path(args.intent).read_text(encoding="utf-8"))
             candidates = json.loads(Path(args.candidates).read_text(encoding="utf-8"))
+            evidence = json.loads(Path(args.metadata).read_text(encoding="utf-8")) if args.metadata else None
             if args.record:
                 from .selection import record_selection
                 result = record_selection(intent,candidates,args.record,source_lock=args.source_lock,
-                    comparison=args.comparison,choice=args.choose,reason=args.reason,reviewer=args.reviewer)
-            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer)):
+                    comparison=args.comparison,choice=args.choose,reason=args.reason,reviewer=args.reviewer,
+                    candidate_metadata=evidence,chosen_assembly=args.assembly)
+            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly)):
                 raise ValueError("selection evidence and decisions require --record")
             else:
-                result = api.select_candidates(intent,candidates)
+                result = api.select_candidates(intent,candidates,candidate_metadata=evidence)
         elif args.command == "prepare-transition":
             output = Path(args.output).resolve()
             if output.exists():
@@ -116,6 +125,18 @@ def main(argv=None):
                 result = client.search_query(query, start=args.start, rows=args.rows, return_type=args.return_type)
             elif args.command == "pdb-metadata":
                 result = client.metadata(args.accession, offline=args.offline)
+            elif args.command == "pdb-candidates":
+                from .rcsb_metadata import collect_candidate_metadata
+                output = Path(args.output).resolve()
+                if output.exists():
+                    raise ValueError("output already exists")
+                ids = json.loads(Path(args.ids_file).read_text(encoding="utf-8"))
+                records = collect_candidate_metadata(client, ids, offline=args.offline)
+                output.parent.mkdir(parents=True, exist_ok=True)
+                with output.open("x", encoding="utf-8") as stream:
+                    json.dump(records, stream, indent=2, ensure_ascii=False, allow_nan=False)
+                    stream.write("\n")
+                result = {"output": str(output), "count": len(records), "statuses": [r["status"] for r in records]}
             else:
                 result = client.fetch(args.accession, assembly=args.assembly, offline=args.offline)
         print(json.dumps(result, indent=2, allow_nan=False))

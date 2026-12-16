@@ -54,9 +54,11 @@ def _basic_cif(data, accession, *, assembly=False):
 class RCSBClient:
     def __init__(self, cache_dir, *, search_url="https://search.rcsb.org/rcsbsearch/v2/query",
                  data_url="https://data.rcsb.org/rest/v1/core/entry",
-                 files_url="https://files.rcsb.org/download", retry_delay=0.25, timeout=20):
+                 files_url="https://files.rcsb.org/download", graphql_url="https://data.rcsb.org/graphql",
+                 retry_delay=0.25, timeout=20):
         self.cache_dir = Path(cache_dir).resolve()
         self.search_url, self.data_url, self.files_url = search_url, data_url.rstrip("/"), files_url.rstrip("/")
+        self.graphql_url = graphql_url
         self.retry_delay, self.timeout = retry_delay, timeout
 
     def _request(self, url, *, body=None, max_bytes=8 * 1024 * 1024):

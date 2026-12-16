@@ -10,7 +10,7 @@ from .contracts import canonical_hash
 from .worker import sha256_file
 
 
-def selection_inputs(intent, candidates, source_lock=None, comparison=None):
+def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, candidate_metadata=None):
     source_hashes = {}
     if source_lock:
         lock = json.loads(Path(source_lock).read_text(encoding="utf-8"))
@@ -21,19 +21,34 @@ def selection_inputs(intent, candidates, source_lock=None, comparison=None):
         if any(not isinstance(h,str) or not re.fullmatch(r"[0-9a-f]{64}",h) for h in source_hashes.values()):
             raise ValueError("source lock contains an invalid hash")
     preview_hash = sha256_file(comparison) if comparison else None
-    return {"intent":intent,"candidates":candidates,"source_sha256":source_hashes,"comparison_sha256":preview_hash}
+    inputs = {"intent":intent,"candidates":candidates,"source_sha256":source_hashes,"comparison_sha256":preview_hash}
+    if candidate_metadata is not None:
+        from .pdb_ids import normalize_pdb_id
+        from .rcsb_metadata import candidate_metadata_index
+        index = candidate_metadata_index(candidate_metadata)
+        keys = {c["id"]: normalize_pdb_id(c["id"]).canonical for c in candidates}
+        if set(keys.values()) != set(index):
+            raise ValueError("metadata must cover exactly the supplied candidate entries")
+        inputs["metadata_sha256"] = {key: index[value]["record_sha256"] for key, value in keys.items()}
+    return inputs
 
 
-def selection_is_current(record, intent, candidates, *, source_lock=None, comparison=None):
-    current = canonical_hash(selection_inputs(intent,candidates,source_lock,comparison))
-    return record.get("input_identity") == canonical_hash(record.get("inputs")) == current
+def selection_is_current(record, intent, candidates, *, source_lock=None, comparison=None, candidate_metadata=None):
+    try:
+        current = canonical_hash(selection_inputs(intent,candidates,source_lock,comparison,
+                                                 candidate_metadata=candidate_metadata))
+        return record.get("input_identity") == canonical_hash(record.get("inputs")) == current
+    except (ValueError, KeyError, TypeError, OSError):
+        return False
 
 
 def record_selection(intent, candidates, output, *, source_lock=None, comparison=None,
-                     choice=None, reason=None, reviewer=None):
-    result = select_candidates(intent,candidates)
-    inputs = selection_inputs(intent,candidates,source_lock,comparison)
+                     choice=None, reason=None, reviewer=None, candidate_metadata=None, chosen_assembly=None):
+    result = select_candidates(intent,candidates,candidate_metadata=candidate_metadata)
+    inputs = selection_inputs(intent,candidates,source_lock,comparison,candidate_metadata=candidate_metadata)
     decision = None
+    if chosen_assembly is not None and (not choice or candidate_metadata is None):
+        raise ValueError("an assembly choice requires a candidate choice and metadata")
     if choice:
         if not reason or not reason.strip() or not reviewer or not reviewer.strip():
             raise ValueError("an explicit choice requires a reason and reviewer")
@@ -41,11 +56,21 @@ def record_selection(intent, candidates, output, *, source_lock=None, comparison
             raise ValueError("selected candidate does not match the intent")
         if not all(key in intent for key in ("organism","mechanism")):
             raise ValueError("resolve organism and mechanism before selecting")
+        if candidate_metadata is not None:
+            from .pdb_ids import normalize_pdb_id
+            from .rcsb_metadata import candidate_metadata_index
+            evidence = candidate_metadata_index(candidate_metadata)[normalize_pdb_id(choice).canonical]
+            if evidence["status"] == "unavailable":
+                raise ValueError("cannot select a candidate with unavailable metadata")
+            if chosen_assembly is None or chosen_assembly not in {a["assembly_id"] for a in evidence["assemblies"]}:
+                raise ValueError("choose a documented assembly for the selected candidate")
         decision = {"candidate_id":choice,"reason":reason,"reviewer":reviewer,
                     "created_at":datetime.now(timezone.utc).isoformat()}
+        if chosen_assembly is not None:
+            decision["assembly_id"] = chosen_assembly
     elif reason or reviewer:
         raise ValueError("reason and reviewer require an explicit choice")
-    record = {"schema_version":1,"input_identity":canonical_hash(inputs),"inputs":inputs,
+    record = {"schema_version":2 if candidate_metadata is not None else 1,"input_identity":canonical_hash(inputs),"inputs":inputs,
               "comparison":result,"decision":decision,"status":"selected" if decision else
               ("selection_needed" if result["status"]=="selected" else result["status"])}
     output = Path(output)
