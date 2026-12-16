@@ -39,9 +39,12 @@
       "preview_sha256": "e81ec54fdaecc199657470fa2dcdbe7e1552d1304d53c6fd04e84b77566fe40e",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "scientific_production_review": "unreviewed",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "needs work",
+      "visual_production_review": "needs work",
+      "production_sha256": "02e1cb95115a79d6209fe1ca2bcd442875d910c2b88f500cf7442a232471ab94",
+      "master_frames": 144,
+      "master_storage": "Git LFS verified"
     },
     {
       "id": "folding",

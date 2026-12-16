@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "atp-synthase-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "02e1cb95115a79d6209fe1ca2bcd442875d910c2b88f500cf7442a232471ab94",
+  "decision": "needs work",
+  "observations": [
+    "The 8H9T role screen separates rotor and stator; sampled playback shows the intended axial motion and schematic proton direction.",
+    "Four aligned structures constrain the state comparison; their labels do not establish timing or a catalytic trajectory. Ligands and proton cues are illustrative."
+  ],
+  "unresolved_issues": [
+    "Independent scientific review of the claim and state mapping remains pending."
+  ],
+  "created_at": "2026-12-16T08:35:54.974653+00:00"
+}

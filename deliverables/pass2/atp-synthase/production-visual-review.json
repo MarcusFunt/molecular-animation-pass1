@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "atp-synthase-production-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex sampled video review",
+  "artifact_hash": "02e1cb95115a79d6209fe1ca2bcd442875d910c2b88f500cf7442a232471ab94",
+  "decision": "needs work",
+  "observations": [
+    "Samples at 0 through 5 seconds show the orange shaft changing orientation against the blue stator. The grid and labels remain stable; the grid crosses the membrane region.",
+    "Small ligand and proton markers are visible but difficult to follow at the overview scale."
+  ],
+  "unresolved_issues": [
+    "Independent continuous playback and visual acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T08:35:54.510290+00:00"
+}
