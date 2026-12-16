@@ -7,14 +7,14 @@
     {
       "id": "myosin-v",
       "technical": "passed",
-      "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
-      "preview_sha256": "fd6588de5b304ad2477a68112b2598c97bfce01fe6d52b0a70b9eaf7074a4edd",
+      "scene_sha256": "a39197a3aea403e8cde97a209270adf402d736876211603bdeebebca70d58dc5",
+      "preview_sha256": "bbd8c28494ca87fec4712c9640ac0b224b07de2ce53dcc77dac4b90b67aeccb5",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "passed",
       "scientific_production_review": "needs work",
       "visual_production_review": "needs work",
-      "production_sha256": "60fe95561a91c4e7f1c4c291e2b6efb36fb705e11b36fc77fb5477dc238d3878",
+      "production_sha256": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
       "master_frames": 144,
       "master_storage": "Git LFS verified"
     },
@@ -53,45 +53,54 @@
       "preview_sha256": "e56341311c4eac02b84c881f0acc5400df5e58ad70eddfac8791b987c57c19b5",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "scientific_production_review": "unreviewed",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "needs work",
+      "visual_production_review": "needs work",
+      "production_sha256": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+      "master_frames": 240,
+      "master_storage": "Git LFS verified"
     },
     {
       "id": "transcription",
       "technical": "passed",
-      "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
-      "preview_sha256": "5ff311bee38c8bea76439be8d3bef529d46166fcf1f99fbf05282333362231e0",
+      "scene_sha256": "4b18a9694c5dfaf10d7f90492886b681eac10c7795d29fab762b7205ead61277",
+      "preview_sha256": "5f0a6cc8548084c3e85c5d55a51b2bb50f75928438c3e9ee58275b50a608b5da",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "passed",
       "scientific_production_review": "needs work",
       "visual_production_review": "needs work",
-      "production_sha256": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
+      "production_sha256": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
       "master_frames": 144,
       "master_storage": "Git LFS verified"
     },
     {
       "id": "translation",
       "technical": "passed",
-      "scene_sha256": "1b2a838c4f9dcd43edf1bf2b9d66249776a03b69d14fec9edd0c9a24567b2110",
-      "preview_sha256": "062f740ff70b82fabe7df74ba105d3658730cb85612a30bc7a3d813873609e3a",
+      "scene_sha256": "5bf0075894355459047117fdfec56c3754acadade58e68b2acab77c2f0e07641",
+      "preview_sha256": "4bc09352c6afa4d693c9bbee46c7a154822981364865ae21f536d91e9b2d6f39",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "scientific_production_review": "unreviewed",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "needs work",
+      "visual_production_review": "needs work",
+      "production_sha256": "7734d96a857dfd30160c59ef965cb3707872f49f231432dfbfa3c9439fd2bada",
+      "master_frames": 144,
+      "master_storage": "Git LFS verified"
     },
     {
       "id": "mitochondria",
       "technical": "passed",
-      "scene_sha256": "d7c9c109115f61b41530a1367775eb7a4150d28dc40eadcbb291297eb7766bb0",
-      "preview_sha256": "dd2a54a384e80588c8c10fa4aa4cf77f39a685597d37e389769ab38ec2f33e54",
+      "scene_sha256": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
+      "preview_sha256": "cc8e41f9af66441a75450e9971c77ad6f7c4475025b17cb04f42cbd8743680d7",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "scientific_production_review": "unreviewed",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "needs work",
+      "visual_production_review": "needs work",
+      "production_sha256": "d46048916cbd8e1d185e41a25ccd31b58e102dffa6bba8dad0cf23da7fcb7266",
+      "master_frames": 144,
+      "master_storage": "Git LFS verified"
     }
   ]
 }
