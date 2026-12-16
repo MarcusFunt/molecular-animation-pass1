@@ -7,6 +7,9 @@
     "median_change_8bit": 0.0029861111111111113,
     "p95_change_8bit": 0.004861111111111111,
     "max_change_8bit": 0.012013888888888888,
+    "max_change_from_first_8bit": 0.0751388888888889,
+    "peak_reference_frame": 62,
+    "peak_reference_tile_change_8bit": 1.6583333333333334,
     "near_static_spans": [
       {
         "first_frame": 1,

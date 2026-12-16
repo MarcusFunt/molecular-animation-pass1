@@ -71,7 +71,7 @@ After the visual renders and target benchmarks, package the seven scenes and pre
     .\.venv\Scripts\python.exe -m bioadk.invalidation_check --output pass2_outputs/invalidation.json
     .\.venv\Scripts\python.exe -m bioadk.playback_screen --ffmpeg $BioFfmpeg --output pass2_outputs/playback-screen.json
 
-The playback screen decodes each production video and flags long spans of little pixel change and abrupt transitions for inspection. Deliberate dwells and subtle motion can trigger flags; the screen does not grant visual approval.
+The playback screen decodes each production video and flags long spans of little pixel change and abrupt transitions for inspection. It also compares the most changed frame with frame 1, including the strongest 16 by 15 pixel tile. A small moving cue can trigger a global static flag, so inspect the local measure and the video together. Deliberate dwells can also trigger flags; the screen does not grant visual approval.
 
 Use the directory containing the folding look's `build.json` in place of `BUILD_ID`. The package copies linear EXRs to each shot's `masters` directory and records their hashes. Git LFS stores these files. Run `git lfs pull` after cloning, and `git lfs push origin bioadk-pass2` before pushing the branch. Review each exact video and record scientific and visual decisions separately before owner acceptance.
 

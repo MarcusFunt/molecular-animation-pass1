@@ -31,9 +31,21 @@ def analyze(data, width=WIDTH, height=HEIGHT):
                 spans.append({"first_frame":start+1,"last_frame":i+1,"transitions":i-start})
             start = None
     ordered = sorted(changes)
+    reference_changes = [sum(abs(a-b) for a,b in zip(frames[0],frame))/size for frame in frames]
+    peak_index = max(range(len(frames)),key=reference_changes.__getitem__)
+    # A local measure helps distinguish a small moving cue from a completely
+    # static overview. Use the same peak frame as the global reference measure.
+    tile_w,tile_h = min(16,width),min(15,height)
+    tiles = []
+    for y in range(0,height-tile_h+1,tile_h):
+        for x in range(0,width-tile_w+1,tile_w):
+            tiles.append(sum(abs(frames[0][row*width+col]-frames[peak_index][row*width+col])
+                             for row in range(y,y+tile_h) for col in range(x,x+tile_w))/(tile_w*tile_h))
     return {"frame_count":len(frames),"mean_change_8bit":statistics.mean(changes),
             "median_change_8bit":statistics.median(changes),
             "p95_change_8bit":ordered[round(.95*(len(ordered)-1))],"max_change_8bit":max(changes),
+            "max_change_from_first_8bit":reference_changes[peak_index],"peak_reference_frame":peak_index+1,
+            "peak_reference_tile_change_8bit":max(tiles),
             "near_static_spans":spans,
             "abrupt_transitions":[{"from_frame":i+1,"to_frame":i+2,"change_8bit":v}
                                   for i,v in enumerate(changes) if v >= CUT_THRESHOLD]}
@@ -63,7 +75,7 @@ def main(argv=None):
     p.add_argument("--shot",action="append",choices=SHOTS,help="screen selected shots; default is all")
     p.add_argument("--output",required=True)
     args = p.parse_args(argv)
-    result = {"schema_version":1,"method":"Mean absolute grayscale pixel change between decoded frames at 160x90.",
+    result = {"schema_version":1,"method":"Mean absolute grayscale pixel change between decoded frames at 160x90; reference measures compare with frame 1 in 16x15 tiles.",
               "thresholds":{"static_8bit":STATIC_THRESHOLD,"cut_8bit":CUT_THRESHOLD,
                             "minimum_static_transitions":MIN_STATIC_TRANSITIONS},
               "limit":"Flags suggest inspection; intentional dwells and small motions can trigger them.",

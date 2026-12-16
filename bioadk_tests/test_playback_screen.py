@@ -11,6 +11,9 @@ class PlaybackScreenTests(unittest.TestCase):
         self.assertEqual(result["near_static_spans"],[{"first_frame":1,"last_frame":14,"transitions":13}])
         self.assertEqual(result["abrupt_transitions"][0]["from_frame"],14)
         self.assertEqual(result["max_change_8bit"],255)
+        self.assertEqual(result["max_change_from_first_8bit"],255)
+        self.assertEqual(result["peak_reference_frame"],15)
+        self.assertEqual(result["peak_reference_tile_change_8bit"],255)
 
     def test_rejects_incomplete_frames(self):
         with self.assertRaises(ValueError):
