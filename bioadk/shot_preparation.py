@@ -223,6 +223,44 @@ def sphere(spec, name, pos, radius, color, component=None, pivot=None, controlle
     spec["context"].append(item)
 
 
+def dimer_linkage(spec, arm_length=200., tail_length=70.):
+    """Model a constant length Y linkage between the two displayed motor tips.
+
+    The unresolved coiled coil is illustrative. Its junction lies on the +Z
+    side of the tip axis, away from the actin track.
+    """
+    from .shot_validation import moved
+    objects = {o["id"]: o for o in spec["objects"]}
+    lead, trail = objects["lead_motor"], objects["trail_motor"]
+    states = []
+    for frame in range(spec["frame_start"], spec["frame_end"] + 1):
+        a = moved(lead, spec["controllers"], frame)[-1]
+        b = moved(trail, spec["controllers"], frame)[-1]
+        axis = a-b
+        distance = np.linalg.norm(axis)
+        if not 0 < distance < 2*arm_length:
+            raise ValueError("myosin dimer tips exceed the modeled linkage reach")
+        axis /= distance
+        normal = np.array([0., 0., 1.]) - axis*axis[2]
+        if np.linalg.norm(normal) < .1:
+            raise ValueError("myosin dimer linkage direction is undefined")
+        normal /= np.linalg.norm(normal)
+        joint = (a+b)/2 + normal*math.sqrt(arm_length**2-distance**2/4)
+        tail = joint + normal*tail_length
+        # Separate segments share the junction and follow the same vertex map.
+        coords = np.vstack([np.linspace(a, joint, 7), np.linspace(b, joint, 7),
+                            np.linspace(joint, tail, 4)]).tolist()
+        states.append({"frame": frame, "coordinates_angstrom": coords})
+    return {"id": "dimer_linkage", "source_id": lead["source_id"],
+        "source_sha256": lead["source_sha256"], "label_asym_id": lead["label_asym_id"],
+        "author_asym_id": lead["author_asym_id"], "entity": "illustrative dimer linkage",
+        "role": "illustrative dimer linkage", "color": list(COLORS["lever"]),
+        "coordinates_angstrom": states[0]["coordinates_angstrom"],
+        "segments": [list(range(0,7)), list(range(7,14)), list(range(14,18))],
+        "radius_angstrom": 3., "states": states, "controller_id": None, "component": None,
+        "pivot_angstrom": ZERO[:], "evidence": "illustrative linkage anchored to modeled motor tips"}
+
+
 def myosin_v(s):
     a, rig, post = s["actin"], s["va_rigor"], s["va_post"]
     # Register the actin-bound myosin V against the central actin protomer.
@@ -282,25 +320,28 @@ def myosin_v(s):
     both = {"lead": True, "trail": True}
     keys = [(0, pose(0,0), both, "both_bound"),
         (.10, pose(0,0), {"lead":True,"trail":False}, "trail_release"),
-        (.17, pose(0,0,0,35), {"lead":True,"trail":False}, "trail_swing"),
-        (.36, pose(0,1,0,35), {"lead":True,"trail":False}, "trail_rebind"),
+        (.17, pose(0,0,0,120), {"lead":True,"trail":False}, "trail_swing"),
+        (.36, pose(0,1,0,120), {"lead":True,"trail":False}, "trail_rebind"),
         (.43, pose(0,1), both, "both_bound_2"),
         (.50, pose(0,1), {"lead":False,"trail":True}, "lead_release"),
-        (.57, pose(0,1,35,0), {"lead":False,"trail":True}, "lead_swing"),
-        (.78, pose(1,1,35,0), {"lead":False,"trail":True}, "lead_rebind"),
+        (.57, pose(0,1,120,0), {"lead":False,"trail":True}, "lead_swing"),
+        (.78, pose(1,1,120,0), {"lead":False,"trail":True}, "lead_rebind"),
         (.86, pose(1,1), both, "settle"), (1, pose(1,1), both, "end")]
-    keys = [(f,{**p,"camera":transform([f*distance,0,0])},{**c,"camera":False},n) for f,p,c,n in keys]
+    # Follow the midpoint of the heads while retaining some steady track travel.
+    keys = [(f,{**p,"camera":transform([.2*f*distance + .4*(p["lead"]["translation_angstrom"][0]
+            + p["trail"]["translation_angstrom"][0]),0,0])},{**c,"camera":False},n) for f,p,c,n in keys]
     spec["controllers"]["gait"] = controller("gait", 72, 2, keys,
         {"lead":[distance,0,0], "trail":[distance,0,0], "camera":[distance,0,0]}, "actin filament screw axis; Å")
     spec["controllers"]["gait"]["cycle_rotation_degrees"] = {"lead":[turn,0,0],
         "trail":[turn,0,0],"camera":ZERO[:]}
+    spec["objects"].append(dimer_linkage(spec))
     spec["camera_follow"] = {"controller_id":"gait","component":"camera",
-                              "bounds_angstrom":[[-560,-175,-175],[300,175,175]]}
+                              "bounds_angstrom":[[-410,-95,-30],[150,200,395]]}
     spec["annotations"] = [label("Actin track", .055, .15, "track"),
                            label("Orange / blue: motor heads", .58, .15, "lever")]
     spec["claims"] = ["Two-head hand-over-hand gait and track polarity are schematic.",
         "7PLT supplies a bound motor and light chain; 7PMD is a post-rigor comparison, not a timed step.",
-        "The second head and track extension are modeled; linker geometry is omitted.",
+        "The second head, track extension and constant length Y linkage are illustrative.",
         "Bound endpoints follow the fitted actin screw repeat; the swing path is illustrative."]
     return spec, {"actin_registration": fit, "actin_step_fit":step_fit, "actin_rise_angstrom": rise,
         "cycle_displacement_angstrom":distance,"cycle_rotation_degrees":turn,

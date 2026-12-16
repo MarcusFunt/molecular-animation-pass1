@@ -1,6 +1,6 @@
 # Pass 2 status
 
-The seven primary scenes, source preparation, motion controllers and previews are available in [deliverables](../../deliverables/pass2/). Each folder includes a scientific check, a scene inspection, separate preliminary reviews and source evidence. The [reproduction report](../../manifests/pass2-reproducibility.json) compares two fresh preparations by hash.
+The seven primary scenes, source preparation, motion controllers, previews and production candidates are available in [deliverables](../../deliverables/pass2/). Each shot includes an editable scene, source evidence, a scientific check, a scene inspection, a production video and separate preliminary scientific and visual reviews. The [shot status](shot-status.json) records the verified artifact hashes and review decisions. The [reproduction report](../../manifests/pass2-reproducibility.json) compares two fresh preparations by hash.
 
 The [invalidation report](../../manifests/pass2-invalidation.json) exercises camera and chain mapping changes using each structural shot. The [ATP state comparison](ATP_SYNTHASE_STATES.md) was reproduced with an identical output hash.
 
@@ -10,7 +10,7 @@ The [final clean reproduction](../../manifests/pass2-final-clean-reproducibility
 
 | Shot | Technical evidence | Review limitations |
 |---|---|---|
-| Myosin V | Two cycles; translated seam and coarse binding proximity pass | Dimer linkage and kinetics are modeled or omitted |
+| Myosin V | Two cycles; seam, head clearance, linkage and binding proximity pass | Linkage and kinetics are illustrative |
 | Myosin II | Registered motor and pivoted lever; proximity screen passes | Stroke distance and reset timing are illustrative |
 | ATP synthase | Rotor and stator roles, rotation and proton direction checked | Ligand and proton cues are schematic |
 | Folding | Selected Chignolin interval; continuity and nonlocal screens pass | Inserted poses are display interpolation |
@@ -20,10 +20,10 @@ The [final clean reproduction](../../manifests/pass2-final-clean-reproducibility
 
 The [ATP state comparison](ATP_SYNTHASE_STATES.md) records the common frame, symmetry alternatives and deposited nucleotide proximity for four structures.
 
-The production profile is 1080p, 24 fps, Cycles OptiX, 32 samples with linear EXR masters. The 128 sample target remains available. Completed packages include a master index and EXRs in Git LFS. Run `git lfs pull` after cloning. Target-profile segment benchmarks are recorded per shot. The denser mitochondrial benchmark is documented in [resources](RESOURCES.md).
+The production candidates use 1080p, 24 fps, Cycles OptiX and 32 samples with linear EXR masters. The 128 sample target remains available. Each package includes a master index and EXRs in Git LFS. Run `git lfs pull` after cloning. Target-profile segment benchmarks are recorded per shot. The denser mitochondrial benchmark is documented in [resources](RESOURCES.md). The [decoded playback screen](../../manifests/pass2-playback-screen.json) records motion and flags for inspection; it does not grant visual approval.
 
 ## Remaining acceptance
 
 A qualified scientific reviewer and a visual reviewer must review the exact delivered artifacts, including continuous playback. Record decisions against the hashes and resolve any findings. The owner then decides acceptance and any scope exceptions. Preliminary Codex reviews do not constitute human or owner approval.
 
-Production images and source permissions should be checked for the intended distribution. The full 128 sample target can be rendered if the owner chooses it over the measured 32 sample profile.
+Check production images and source permissions for the intended distribution using the [source assessment](../../manifests/pass2-source-assessment.json). The full 128 sample target can be rendered if the owner chooses it over the measured 32 sample profile. The [runbook](RUNBOOK.md) explains how to record each review and the final owner decision.

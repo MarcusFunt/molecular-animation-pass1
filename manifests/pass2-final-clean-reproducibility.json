@@ -4,9 +4,9 @@
   "shots": {
     "myosin-v": {
       "left": {
-        "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+        "scene_spec_sha256": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "6C1D",
@@ -30,9 +30,9 @@
         }
       },
       "right": {
-        "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+        "scene_spec_sha256": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "6C1D",
@@ -61,7 +61,7 @@
       "left": {
         "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "8EFH",
@@ -82,7 +82,7 @@
       "right": {
         "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "8EFH",
@@ -106,7 +106,7 @@
       "left": {
         "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "8H9T",
@@ -122,7 +122,7 @@
       "right": {
         "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "8H9T",
@@ -141,7 +141,7 @@
       "left": {
         "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "1Y77",
@@ -157,7 +157,7 @@
       "right": {
         "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "1Y77",
@@ -176,7 +176,7 @@
       "left": {
         "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "7ST2",
@@ -197,7 +197,7 @@
       "right": {
         "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "7ST2",
@@ -221,7 +221,7 @@
       "left": {
         "scene_spec_sha256": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "5GUP",
@@ -242,7 +242,7 @@
       "right": {
         "scene_spec_sha256": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
         "report_matches": true,
-        "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+        "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
         "sources": [
           [
             "5GUP",

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "myosin-v": {
     "scientific": [
-      "7PLT supplies a bound Va head; 7PMD provides a comparison state. The two-head gait and helical track extension are modeled.",
+      "7PLT supplies a bound Va head; 7PMD provides a comparison state. The two-head gait, helical track extension and Y linkage are modeled.",
       "The controller advances two cycles with a continuous translated seam. Bound backbone traces pass the coarse proximity screen.",
-      "The connecting lever and dimer linkage are omitted; binding kinetics and atomic contacts are not established."
+      "The Y linkage maintains its modeled arm lengths and follows the motor tips; binding kinetics and atomic contacts are not established."
     ],
     "visual": [
       "Sampled preview frames show alternating orange and blue heads on the cyan track; the camera follows the gait.",

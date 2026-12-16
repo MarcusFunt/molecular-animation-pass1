@@ -3,12 +3,30 @@ import unittest
 
 SCIENCE = bool(importlib.util.find_spec("numpy") and importlib.util.find_spec("scipy"))
 if SCIENCE:
-    from bioadk.shot_preparation import controller, transform
+    from bioadk.shot_preparation import controller, dimer_linkage, transform
     from bioadk.shot_validation import mechanism_screens
 
 
 @unittest.skipUnless(SCIENCE,"scientific Python dependencies are required")
 class ScientificScreenTests(unittest.TestCase):
+    def test_myosin_linkage_and_head_clearance(self):
+        lead = {"id":"lead_motor", "coordinates_angstrom":[[0,0,60],[0,0,100]],
+                "controller_id":None,"source_id":"pdb:test","source_sha256":"test",
+                "label_asym_id":"A","author_asym_id":"A"}
+        trail = {**lead,"id":"trail_motor","coordinates_angstrom":[[300,0,60],[300,0,100]]}
+        track = {"id":"actin_track","coordinates_angstrom":[[0,0,0],[300,0,0]],"controller_id":None}
+        spec = {"id":"myosin-v","frame_start":1,"frame_end":2,"controllers":{},
+                "objects":[lead,trail,track]}
+        linkage = dimer_linkage(spec)
+        objects = {o["id"]:o for o in (*spec["objects"],linkage)}
+        checks = mechanism_screens(spec,objects,{})
+        self.assertTrue(checks["head_clearance"]["passed"])
+        self.assertTrue(checks["dimer_linkage"]["passed"])
+        linkage["states"][0]["coordinates_angstrom"][3][2] += 10
+        self.assertFalse(mechanism_screens(spec,objects,{})["dimer_linkage"]["passed"])
+        trail["coordinates_angstrom"] = lead["coordinates_angstrom"]
+        self.assertFalse(mechanism_screens(spec,objects,{})["head_clearance"]["passed"])
+
     def test_swapped_rotor_is_rejected(self):
         rotation = controller("rotation",4,1,
             [(0,{"rotor":transform()},{"rotor":True},"start"),

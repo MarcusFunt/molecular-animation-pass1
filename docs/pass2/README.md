@@ -7,6 +7,7 @@ The [specification](SPECIFICATION.md) defines the seven primary shots. The [deli
 - [Schemas and interfaces](SCHEMAS.md)
 - [Source integrations](SOURCE_IMPORTS.md)
 - [Folding continuity](FOLDING_CONTINUITY_REVIEW.md)
+- [Myosin V swing and linkage](MYOSIN_LINKAGE_REVIEW.md)
 - [Scientific evidence review](SCIENTIFIC_EVIDENCE.md)
 - [Shape state review](SHAPE_STATE_REVIEW.md)
 - [Mitochondrial flow guides](FLOW_GUIDES_REVIEW.md)

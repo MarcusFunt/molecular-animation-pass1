@@ -51,7 +51,35 @@ def mechanism_screens(spec, objects, controllers):
                     for k in a for field in ("translation_angstrom","rotation_degrees"))
             check(name+"_seam",max(seams,default=0)<=1e-6,
                   max_transform_difference=max(seams,default=0),tolerance=1e-6)
-    if spec["id"] == "atp-synthase":
+    if spec["id"] == "myosin-v":
+        linkage = objects.get("dimer_linkage", {})
+        states = {s["frame"]: np.asarray(s["coordinates_angstrom"], dtype=float)
+                  for s in linkage.get("states", [])}
+        frames = range(spec["frame_start"], spec["frame_end"]+1)
+        if set(states) != set(frames) or any(p.shape != (18,3) for p in states.values()):
+            check("dimer_linkage", False, issue="missing or invalid linkage states")
+        else:
+            track = cKDTree(objects["actin_track"]["coordinates_angstrom"])
+            head_clearance, track_clearance, anchor_error, length_error, joint_error = [],[],[],[],[]
+            for frame in frames:
+                lead = moved(objects["lead_motor"],controllers,frame)
+                trail = moved(objects["trail_motor"],controllers,frame)
+                points = states[frame]
+                head_clearance.append(float(cKDTree(lead).query(trail)[0].min()))
+                track_clearance.append(float(track.query(points)[0].min()))
+                anchor_error.extend((float(np.linalg.norm(points[0]-lead[-1])),
+                                     float(np.linalg.norm(points[7]-trail[-1]))))
+                for branch, length in ((points[:7],200.),(points[7:14],200.),(points[14:],70.)):
+                    length_error.append(abs(float(np.linalg.norm(np.diff(branch,axis=0),axis=1).sum())-length))
+                joint_error.extend((float(np.linalg.norm(points[6]-points[13])),
+                                    float(np.linalg.norm(points[6]-points[14]))))
+            check("head_clearance",min(head_clearance)>=20.,
+                  minimum_display_trace_distance_angstrom=min(head_clearance),threshold_angstrom=20.)
+            check("dimer_linkage",max(anchor_error+length_error+joint_error)<1e-5 and min(track_clearance)>=12.,
+                  maximum_anchor_error_angstrom=max(anchor_error),maximum_length_error_angstrom=max(length_error),
+                  maximum_joint_error_angstrom=max(joint_error),minimum_track_distance_angstrom=min(track_clearance),
+                  track_threshold_angstrom=12.,evidence="illustrative constant length linkage")
+    elif spec["id"] == "atp-synthase":
         rotor = {"D","E","F","G","H","I","J","K","L","M","Y"}
         check("rotor_stator_roles",chains("rotor")==rotor and not chains("stator")&rotor
               and objects["rotor"]["controller_id"]=="rotation" and objects["stator"]["controller_id"] is None,
