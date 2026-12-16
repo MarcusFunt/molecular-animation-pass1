@@ -9,10 +9,15 @@ import math
 
 def _internal(points, np):
     lengths = [float(np.linalg.norm(points[i] - points[i - 1])) for i in range(1, len(points))]
+    if any(not math.isfinite(length) or length <= 1e-8 for length in lengths):
+        raise ValueError("backbone has a zero or nonfinite bond length")
     angles, torsions = [], []
     for i in range(2, len(points)):
         left, right = points[i - 2] - points[i - 1], points[i] - points[i - 1]
-        cosine = float(np.dot(left, right) / (np.linalg.norm(left) * np.linalg.norm(right)))
+        scale = np.linalg.norm(left) * np.linalg.norm(right)
+        if np.linalg.norm(np.cross(left, right)) <= 1e-8 * scale:
+            raise ValueError("collinear backbone angles cannot define a torsion")
+        cosine = float(np.dot(left, right) / scale)
         angles.append(math.acos(max(-1.0, min(1.0, cosine))))
     for i in range(3, len(points)):
         axis = points[i - 1] - points[i - 2]

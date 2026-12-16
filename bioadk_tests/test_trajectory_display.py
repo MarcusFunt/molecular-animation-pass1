@@ -45,6 +45,9 @@ class DisplayTrajectoryTests(unittest.TestCase):
             interpolate_backbone([[0, 0, 0]] * 4, [[0, 0, 0]] * 3, 0.5)
         with self.assertRaises(ValueError):
             interpolate_backbone([[0, 0, 0]] * 4, [[float("nan"), 0, 0]] * 4, 0.5)
+        for degenerate in ([[0, 0, 0]] * 4, [[i, 0, 0] for i in range(4)]):
+            with self.subTest(degenerate=degenerate), self.assertRaises(ValueError):
+                interpolate_backbone(degenerate, degenerate, 0.5)
 
 
 if __name__ == "__main__":

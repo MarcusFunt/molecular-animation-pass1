@@ -55,6 +55,10 @@ Obtain the Iida v0.2 trajectory from [Zenodo](https://doi.org/10.5281/zenodo.634
 
 The original folding command requires a new output directory. Folding production and structural rendering resume verified frames. Preserve edited Blender scenes separately before regenerating.
 
+Verify the delivered folding interpolation from its retained source:
+
+    & $BioScience -m bioadk.folding_reproducibility --folder deliverables/pass2/folding --output pass2_outputs/folding-repro.json
+
 ## Package and verify
 
 After the visual renders and target benchmarks, package the seven scenes and previews. Add `--production --include-masters` after both candidate render commands finish. The package checks frame and master hashes and refuses to replace changed artifacts or review records.
