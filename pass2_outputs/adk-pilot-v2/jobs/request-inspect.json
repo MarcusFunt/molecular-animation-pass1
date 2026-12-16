@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": "inspect",
+  "operation": "inspect",
+  "input_manifest": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-pilot-v2\\jobs\\inspect-manifest.json",
+  "output_dir": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-pilot-v2\\jobs",
+  "required_artifacts": [
+    "inspection.json"
+  ],
+  "profile_id": "native-workbench-1"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "network_disabled": true,
+  "source_sha256": {
+    "4AKE": "fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9",
+    "1AKE": "01f41b1b42318a1a5df7f650dbab881677aa0e8d825f7c42dd26ae16a94c0948"
+  },
+  "comparison_sha256": "575faf6d2bb4860b841a3ad6ae61d1beef894bf09b96547ff72df72364b12640",
+  "mapping_sha256": "9b88ea2a30e8a868835506d6459d22a19f63c9dde6080fb8b32efb11e54affc5",
+  "assessment_sha256": [
+    "e1eb79cea5cf089f215571b5a39b335592404b9c3c0df6e510345f9e425be58c",
+    "41c853745d9a6f17ebf81909a06441eddd262464eac71bfa1fb7cb73cabde451"
+  ],
+  "selection_status": "selection_needed",
+  "validation_4ake": true,
+  "fit": {
+    "sequence_alignment_pairs": 214,
+    "retained_pairs": 149,
+    "identity_fraction": 1.0,
+    "rmsd_angstrom": 1.9786951729257685,
+    "max_retained_residual_angstrom": 4.98453173479287,
+    "outlier_cutoff_angstrom": 5.0
+  },
+  "scenes": [
+    {
+      "accession": "1AKE",
+      "scene": "comparison.mvsj",
+      "scene_sha256": "433908114dd63f8f73625a5a3074c39cdcc2264dc5e3f84de593672cd368405f",
+      "assembly_id": "1",
+      "chain_ids": [
+        "A"
+      ],
+      "missing_regions": []
+    },
+    {
+      "accession": "4AKE",
+      "scene": "candidate-4AKE.mvsj",
+      "scene_sha256": "a224ded886c154dc1a0fc733de828338f0bff605d24f088c6f103cf951d434a2",
+      "assembly_id": "1",
+      "chain_ids": [
+        "A"
+      ],
+      "missing_regions": []
+    }
+  ],
+  "viewer_assets_installed": true
+}

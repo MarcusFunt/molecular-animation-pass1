@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-v-production-visual-review-sampled-video",
+  "review_type": "visual",
+  "reviewer": "Codex sampled video review",
+  "artifact_hash": "60fe95561a91c4e7f1c4c291e2b6efb36fb705e11b36fc77fb5477dc238d3878",
+  "decision": "needs work",
+  "observations": [
+    "At 0.5 second intervals from 0 to 5.5 seconds the heads alternate along the track; their silhouettes overlap near 2 and 5 seconds.",
+    "The title and source label remain legible in the sampled frames."
+  ],
+  "unresolved_issues": [
+    "Independent continuous playback and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T08:24:34.404106+00:00"
+}

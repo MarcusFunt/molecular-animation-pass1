@@ -1,0 +1,38 @@
+{
+  "myosin-v": {
+    "actual": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
+    "expected": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
+    "matches": true,
+    "seconds": 2.7
+  },
+  "myosin-ii": {
+    "actual": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+    "expected": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+    "matches": true,
+    "seconds": 0.7
+  },
+  "atp-synthase": {
+    "actual": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+    "expected": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+    "matches": true,
+    "seconds": 0.8
+  },
+  "transcription": {
+    "actual": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+    "expected": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+    "matches": true,
+    "seconds": 0.7
+  },
+  "translation": {
+    "actual": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+    "expected": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+    "matches": true,
+    "seconds": 5.2
+  },
+  "mitochondria": {
+    "actual": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+    "expected": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+    "matches": true,
+    "seconds": 3.1
+  }
+}

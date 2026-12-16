@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-ii-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+  "decision": "needs work",
+  "observations": [
+    "The 9I8P lever is fitted to the 8EFH motor and the sampled frames show the modeled stroke and reset.",
+    "The pivot, stroke distance and timing are illustrative; light chains and chemistry are omitted."
+  ],
+  "unresolved_issues": [
+    "Qualified scientific review of the exact production video remains pending."
+  ],
+  "created_at": "2026-12-16T08:29:52.086524+00:00"
+}

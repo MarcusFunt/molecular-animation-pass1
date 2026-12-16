@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "accession": "4AKE",
+  "canonical_accession": "pdb_00004ake",
+  "method": "xray",
+  "metrics": {
+    "resolution": {
+      "value": 2.2,
+      "unit": "angstrom",
+      "source_field": "PDB-resolution",
+      "applicability": "applicable",
+      "status": "available"
+    },
+    "r_work": {
+      "value": 0.183,
+      "unit": "fraction",
+      "source_field": "PDB-R",
+      "applicability": "applicable",
+      "status": "available"
+    },
+    "r_free": {
+      "value": null,
+      "unit": "fraction",
+      "source_field": "PDB-Rfree",
+      "applicability": "applicable",
+      "status": "unavailable"
+    },
+    "clashscore": {
+      "value": 15.26,
+      "unit": "clashes_per_1000_atoms",
+      "source_field": "clashscore",
+      "applicability": "applicable",
+      "status": "available"
+    },
+    "rama_outliers": {
+      "value": 1.65,
+      "unit": "percent",
+      "source_field": "percent-rama-outliers",
+      "applicability": "applicable",
+      "status": "available"
+    },
+    "rotamer_outliers": {
+      "value": 5.14,
+      "unit": "percent",
+      "source_field": "percent-rota-outliers",
+      "applicability": "applicable",
+      "status": "available"
+    },
+    "q_score": {
+      "value": null,
+      "unit": "dimensionless",
+      "source_field": "Q_score",
+      "applicability": "not_applicable",
+      "status": "not_applicable"
+    }
+  },
+  "source_url": "https://files-beta.wwpdb.org/pub/wwpdb/pdb/data/entries/ak/pdb_00004ake/validation_reports/pdb_00004ake_validation.xml.gz",
+  "retrieved_at": "2026-12-16T14:06:53.601199+00:00",
+  "raw_sha256": "e4364a27e793083ee942506484b78ff7c14e9c17e367cfcabd162fc435566685",
+  "xml_sha256": "637192e6888caff91913e1eaeda9788fb3b10aafb4336a4dbae0947444c741a0",
+  "report_revision": "2024-02-28",
+  "xml_creation_date": "Mar  5, 2026 -- 02:08 AM UTC",
+  "report_sha256": "11d52ed0a0a01a5a1eeba6dcca0b78fbc254c840646539835cf6313fa679fa8c"
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "interrupted_before_completion": true,
+  "interrupted_exit_code": 1,
+  "valid_before_truncation": [
+    1,
+    2
+  ],
+  "truncated_frame": 2,
+  "resume": {
+    "identity": "be9962dc62311de9ee842503df282292a7c702b3c54633a2fa975a436c5d4324",
+    "reused_frames": [
+      1
+    ],
+    "rendered_frames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "render_report": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\frames\\render-f7afb82f29404c73b6a0ac7459606a9a.json"
+  },
+  "video": {
+    "schema_version": 1,
+    "sha256": "fa9032d0f959906542848f89e815cea585b732d301ab3aea6a651f7910b2df94",
+    "frame_identity": "be9962dc62311de9ee842503df282292a7c702b3c54633a2fa975a436c5d4324",
+    "frame_count": 24,
+    "fps": "24/1",
+    "duration_seconds": 1.0,
+    "width": 320,
+    "height": 180,
+    "codec": "h264",
+    "audio_streams": 0,
+    "decoded_without_error": true,
+    "encode_command": [
+      "C:\\Users\\marcu\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-framerate",
+      "24",
+      "-start_number",
+      "1",
+      "-i",
+      "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\frames\\frame_%04d.png",
+      "-frames:v",
+      "24",
+      "-an",
+      "-c:v",
+      "libx264",
+      "-pix_fmt",
+      "yuv420p",
+      "-movflags",
+      "+faststart",
+      "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\recovered.mp4"
+    ]
+  },
+  "changed_profile": {
+    "identity": "3ec772d53a31cbcd26841bcf7476cc82b83de2c0a58276b98b0b33d0f309a868",
+    "reused_frames": [],
+    "rendered_frames": [
+      1,
+      2
+    ],
+    "render_report": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\changed-profile\\render-220edf02383f4ba8accfb2ad60a30940.json"
+  },
+  "interrupted_command": [
+    "D:\\Apps\\Blender-5.2.4\\blender-5.2.4-windows-x64\\blender.exe",
+    "--background",
+    "--factory-startup",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "D:\\projects\\molecular-animation\\bioadk-pass2\\bioadk\\blender_worker.py",
+    "--",
+    "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\frames\\request-interrupt.json"
+  ]
+}

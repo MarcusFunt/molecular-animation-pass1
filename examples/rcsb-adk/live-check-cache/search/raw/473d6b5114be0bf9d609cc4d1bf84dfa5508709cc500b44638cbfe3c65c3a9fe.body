@@ -1,0 +1,15 @@
+{
+  "query_id" : "d03db974-401c-4436-bb69-a2151603f997",
+  "result_type" : "polymer_entity",
+  "total_count" : 25,
+  "result_set" : [ {
+    "identifier" : "1AKE_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "1ANK_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "1E4V_1",
+    "score" : 1.0
+  } ]
+}

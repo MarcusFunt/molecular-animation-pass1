@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "chignolin-visual-review",
+  "review_type": "visual",
+  "reviewer": "unassigned",
+  "artifact_hash": "558279b2565ecb3e1677e6ade736b4250faf3e7d484a63bbb24e0c417de8b141",
+  "decision": "unreviewed",
+  "observations": [
+    "C-alpha trace and retimed display require human playback review."
+  ],
+  "unresolved_issues": [
+    "Human playback and visual approval are pending.",
+    "21 adjacent frame pairs exceed the 4 angstrom reference-aligned displacement screening threshold."
+  ],
+  "created_at": "2026-12-15T23:12:24.683771+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "chignolin-folding",
+  "learning_goal": "Show a documented simulated Chignolin folding event",
+  "asset_ids": [
+    "iida-v0.2-topology",
+    "iida-v0.2-trajectory",
+    "pdb:5AWL"
+  ],
+  "motion_id": "e177dd572c7bd2d6af7d4fd5b566b6ebc24b6da4f3e5e9b8101f2b8bd3ebbc72",
+  "camera": {
+    "type": "orthographic",
+    "placement": "automatic fixed view from all source coordinates"
+  },
+  "frame_start": 1,
+  "frame_end": 240,
+  "fps": 24,
+  "review_requirements": [
+    "scientific",
+    "visual"
+  ],
+  "created_at": "2026-12-16T07:04:57.876425+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "tested_at": "2026-12-16T15:10:10.045232+00:00",
+  "comparison_sha256": "575faf6d2bb4860b841a3ad6ae61d1beef894bf09b96547ff72df72364b12640",
+  "panes": [
+    {
+      "structures": 1,
+      "cells": [
+        "Root",
+        "http://127.0.0.1:49587/structures/01f41b1b42318a1a5df7f650dbab881677aa0e8d825f7c42dd26ae16a94c0948.cif",
+        "CIF File",
+        "1AKE",
+        "Model 1",
+        "Model 1",
+        "Assembly 1",
+        "Assembly 1",
+        "MVS Custom Label",
+        "Custom Selection: {label_asym_id: \"A\"}",
+        "Cartoon"
+      ],
+      "camera_changed_after_drag": true
+    },
+    {
+      "structures": 1,
+      "cells": [
+        "Root",
+        "http://127.0.0.1:49587/structures/fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9.cif",
+        "CIF File",
+        "4AKE",
+        "Model 1",
+        "Model 1",
+        "Assembly 1",
+        "Assembly 1",
+        "Assembly 1",
+        "MVS Custom Label",
+        "Custom Selection: {label_asym_id: \"A\"}",
+        "Cartoon"
+      ],
+      "camera_changed_after_drag": true
+    }
+  ],
+  "external_requests": [],
+  "page_errors": [],
+  "status": "passed"
+}

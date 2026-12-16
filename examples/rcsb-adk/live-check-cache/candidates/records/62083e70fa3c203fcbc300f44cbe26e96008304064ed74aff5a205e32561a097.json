@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "accession": "4HHB",
+  "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+  "status": "partial",
+  "entry": {
+    "returned_id": "4HHB",
+    "title": "THE CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION",
+    "methods": [
+      "X-RAY DIFFRACTION"
+    ],
+    "resolution_angstrom": [
+      1.74
+    ],
+    "resolution_applicable": true,
+    "citation": {
+      "title": "The crystal structure of human deoxyhaemoglobin at 1.74 A resolution",
+      "rcsb_journal_abbrev": "J Mol Biol",
+      "year": 1984,
+      "pdbx_database_id_DOI": "10.1016/0022-2836(84)90472-8"
+    },
+    "revision": {
+      "deposit_date": "1984-03-07T00:00:00Z",
+      "initial_release_date": "1984-07-17T00:00:00Z",
+      "revision_date": "2026-08-12T00:00:00Z"
+    }
+  },
+  "polymer_entities": [
+    {
+      "entity_id": "1",
+      "description": "Hemoglobin subunit alpha",
+      "polymer_type": "polypeptide(L)",
+      "sequence": "VLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR",
+      "sequence_length": 141,
+      "asymmetric_unit_copy_count": 2,
+      "label_asym_ids": [
+        "A",
+        "C"
+      ],
+      "author_asym_ids": [
+        "A",
+        "C"
+      ],
+      "organisms": [
+        {
+          "name": "Homo sapiens",
+          "taxonomy_id": 9606
+        }
+      ],
+      "uniprot": [
+        "P69905"
+      ]
+    },
+    {
+      "entity_id": "2",
+      "description": "Hemoglobin subunit beta",
+      "polymer_type": "polypeptide(L)",
+      "sequence": "VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH",
+      "sequence_length": 146,
+      "asymmetric_unit_copy_count": 2,
+      "label_asym_ids": [
+        "B",
+        "D"
+      ],
+      "author_asym_ids": [
+        "B",
+        "D"
+      ],
+      "organisms": [
+        {
+          "name": "Homo sapiens",
+          "taxonomy_id": 9606
+        }
+      ],
+      "uniprot": [
+        "P68871"
+      ]
+    }
+  ],
+  "nonpolymer_entities": [
+    {
+      "entity_id": "3",
+      "component_id": "HEM",
+      "description": "PROTOPORPHYRIN IX CONTAINING FE",
+      "asymmetric_unit_copy_count": 4,
+      "label_asym_ids": [
+        "E",
+        "G",
+        "H",
+        "J"
+      ],
+      "author_asym_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "entity_id": "4",
+      "component_id": "PO4",
+      "description": "PHOSPHATE ION",
+      "asymmetric_unit_copy_count": 2,
+      "label_asym_ids": [
+        "F",
+        "I"
+      ],
+      "author_asym_ids": [
+        "B",
+        "D"
+      ]
+    }
+  ],
+  "branched_entities": [],
+  "assemblies": [
+    {
+      "assembly_id": "1",
+      "polymer_instance_count": 4,
+      "nonpolymer_instance_count": 6,
+      "composition": "heteromeric protein",
+      "oligomeric_details": "tetrameric",
+      "oligomeric_count": 4,
+      "generators": [
+        {
+          "assembly_id": "1",
+          "oper_expression": "1",
+          "asym_id_list": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ]
+        }
+      ],
+      "entity_copy_counts": null,
+      "known_entity_copy_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 2
+      },
+      "polymer_entity_copy_counts": {
+        "1": 2,
+        "2": 2
+      },
+      "unresolved_generator_chains": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ]
+    }
+  ],
+  "unavailable_fields": [
+    "assembly 1 entity copy counts"
+  ],
+  "errors": [],
+  "provenance": {
+    "url": "https://data.rcsb.org/graphql",
+    "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+    "raw_sha256": "64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84",
+    "raw_relative_path": "candidates/raw/64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84.json",
+    "request_sha256": "941d41f00a5cbb04aae20b273a874939828428772082e631a0c9f595be0eb603",
+    "request_ids": [
+      "4AKE",
+      "1AKE",
+      "4HHB"
+    ]
+  },
+  "canonical_accession": "pdb_00004hhb",
+  "record_sha256": "62083e70fa3c203fcbc300f44cbe26e96008304064ed74aff5a205e32561a097"
+}

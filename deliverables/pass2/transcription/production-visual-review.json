@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "transcription-production-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex sampled video review",
+  "artifact_hash": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
+  "decision": "needs work",
+  "observations": [
+    "Production samples at 0 through 5 seconds show the orange RNA extension lengthening and the teal DNA strand traveling against the cutaway. Labels remain legible in the samples.",
+    "Strand travel is subtle in the overview and the exit path is small."
+  ],
+  "unresolved_issues": [
+    "Independent continuous playback and visual acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T10:17:39.642372+00:00"
+}

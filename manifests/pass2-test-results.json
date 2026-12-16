@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "tested_revision": "eb10d7c3013b49cfcc6684378f24571778385b44",
+  "recorded_at_utc": "2026-12-16T11:06:10.6507641Z",
+  "command": "python -m unittest discover -s bioadk_tests -v",
+  "python": "Python 3.11.4",
+  "platform": "Windows",
+  "tests_run": 41,
+  "skipped": 0,
+  "duration_seconds": 62.001,
+  "integration": [
+    "Blender scene build and inspection",
+    "Chignolin trajectory",
+    "render interruption and recovery"
+  ],
+  "log": "docs/pass2/TEST_RESULTS.txt",
+  "log_sha256": "226a00a8e76ad5cdd9850aedacdee6603af00d30629688acdc54812971ab47a2",
+  "master_frames_verified": 1104,
+  "shot_status_sha256": "edfaaaf7d3eeb4f59e3b5ef326d200c485ee1cc95afdc2191be7cbaa2f02937e",
+  "playback_screen_sha256": "23a0aa525a93bf2d64e54410529cffbba3085f5f3d4d77f65797a66e1fc852eb",
+  "clean_reproduction_sha256": "6bf2508993d4aab907407f8729bce3a1452acdb5f8344f9eea4f21e93e5c3a77",
+  "human_acceptance": "pending"
+}

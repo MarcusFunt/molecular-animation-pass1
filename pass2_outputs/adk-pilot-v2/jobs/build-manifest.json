@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "prepared_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-pilot-v2\\prepared.json",
+  "prepared_sha256": "14b06a274f12d75aedd0629b7f54891a542538a2e35364fa537534fb646a8866",
+  "fps": 24,
+  "render": {
+    "width": 640,
+    "height": 360
+  },
+  "scale": 0.1
+}

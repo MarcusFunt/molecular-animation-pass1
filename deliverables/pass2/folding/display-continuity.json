@@ -1,0 +1,996 @@
+{
+  "schema_version": 1,
+  "source_interval": [
+    0,
+    119
+  ],
+  "source_sample_count": 120,
+  "display_frame_count": 240,
+  "minimum_substeps_per_source_interval": 2,
+  "adaptive": true,
+  "interval_substeps": [
+    {
+      "source_frames": [
+        0,
+        1
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.6167416472562894
+    },
+    {
+      "source_frames": [
+        1,
+        2
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.3624391183461246
+    },
+    {
+      "source_frames": [
+        2,
+        3
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.553491270052967
+    },
+    {
+      "source_frames": [
+        3,
+        4
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.8019041728462466
+    },
+    {
+      "source_frames": [
+        4,
+        5
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.9164186449296734
+    },
+    {
+      "source_frames": [
+        5,
+        6
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.5496273440693744
+    },
+    {
+      "source_frames": [
+        6,
+        7
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.5149366434583733
+    },
+    {
+      "source_frames": [
+        7,
+        8
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.5900794215737388
+    },
+    {
+      "source_frames": [
+        8,
+        9
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.049356249718033
+    },
+    {
+      "source_frames": [
+        9,
+        10
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.5303823369447036
+    },
+    {
+      "source_frames": [
+        10,
+        11
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.1090271991153755
+    },
+    {
+      "source_frames": [
+        11,
+        12
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.379516414417333
+    },
+    {
+      "source_frames": [
+        12,
+        13
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.2846766955117976
+    },
+    {
+      "source_frames": [
+        13,
+        14
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.037216970849063
+    },
+    {
+      "source_frames": [
+        14,
+        15
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.9420189978262392
+    },
+    {
+      "source_frames": [
+        15,
+        16
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.8648888544343247
+    },
+    {
+      "source_frames": [
+        16,
+        17
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.8052216856135397
+    },
+    {
+      "source_frames": [
+        17,
+        18
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.9157132470242588
+    },
+    {
+      "source_frames": [
+        18,
+        19
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.3955477900874174
+    },
+    {
+      "source_frames": [
+        19,
+        20
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.347563859630361
+    },
+    {
+      "source_frames": [
+        20,
+        21
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.0548461353969185
+    },
+    {
+      "source_frames": [
+        21,
+        22
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.658348777220174
+    },
+    {
+      "source_frames": [
+        22,
+        23
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.4883392094553545
+    },
+    {
+      "source_frames": [
+        23,
+        24
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.7753788336475225
+    },
+    {
+      "source_frames": [
+        24,
+        25
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7674206807318943
+    },
+    {
+      "source_frames": [
+        25,
+        26
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.0819101710006387
+    },
+    {
+      "source_frames": [
+        26,
+        27
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.3881731334843257
+    },
+    {
+      "source_frames": [
+        27,
+        28
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.6720969648113891
+    },
+    {
+      "source_frames": [
+        28,
+        29
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.8491266307900376
+    },
+    {
+      "source_frames": [
+        29,
+        30
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.454477871918428
+    },
+    {
+      "source_frames": [
+        30,
+        31
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.763745065860104
+    },
+    {
+      "source_frames": [
+        31,
+        32
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.9338411147242058
+    },
+    {
+      "source_frames": [
+        32,
+        33
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.606699156890048
+    },
+    {
+      "source_frames": [
+        33,
+        34
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.436210912850059
+    },
+    {
+      "source_frames": [
+        34,
+        35
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.175659262777774
+    },
+    {
+      "source_frames": [
+        35,
+        36
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.541261105890279
+    },
+    {
+      "source_frames": [
+        36,
+        37
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.3442443761322798
+    },
+    {
+      "source_frames": [
+        37,
+        38
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.0065939368396348
+    },
+    {
+      "source_frames": [
+        38,
+        39
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1201087530873193
+    },
+    {
+      "source_frames": [
+        39,
+        40
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.8882419281218648
+    },
+    {
+      "source_frames": [
+        40,
+        41
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.0682648078684325
+    },
+    {
+      "source_frames": [
+        41,
+        42
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.3311454463287586
+    },
+    {
+      "source_frames": [
+        42,
+        43
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.8678709661710234
+    },
+    {
+      "source_frames": [
+        43,
+        44
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.8248419421959896
+    },
+    {
+      "source_frames": [
+        44,
+        45
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.0492318590980536
+    },
+    {
+      "source_frames": [
+        45,
+        46
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.601025882215815
+    },
+    {
+      "source_frames": [
+        46,
+        47
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.8083694359211858
+    },
+    {
+      "source_frames": [
+        47,
+        48
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.9087001116111697
+    },
+    {
+      "source_frames": [
+        48,
+        49
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.025758889553026
+    },
+    {
+      "source_frames": [
+        49,
+        50
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1708569709950825
+    },
+    {
+      "source_frames": [
+        50,
+        51
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.5602947408951784
+    },
+    {
+      "source_frames": [
+        51,
+        52
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7179436547922491
+    },
+    {
+      "source_frames": [
+        52,
+        53
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.4344787599403123
+    },
+    {
+      "source_frames": [
+        53,
+        54
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.6398547046982617
+    },
+    {
+      "source_frames": [
+        54,
+        55
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.0619815152471497
+    },
+    {
+      "source_frames": [
+        55,
+        56
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.7459756769097456
+    },
+    {
+      "source_frames": [
+        56,
+        57
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.4564330909267775
+    },
+    {
+      "source_frames": [
+        57,
+        58
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.2670314601611192
+    },
+    {
+      "source_frames": [
+        58,
+        59
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.6938724786314503
+    },
+    {
+      "source_frames": [
+        59,
+        60
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.4203491313948256
+    },
+    {
+      "source_frames": [
+        60,
+        61
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.4652205500955038
+    },
+    {
+      "source_frames": [
+        61,
+        62
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7740126355481108
+    },
+    {
+      "source_frames": [
+        62,
+        63
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.4938906299712536
+    },
+    {
+      "source_frames": [
+        63,
+        64
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.3439918212084792
+    },
+    {
+      "source_frames": [
+        64,
+        65
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.2431350608036387
+    },
+    {
+      "source_frames": [
+        65,
+        66
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.1093899534107905
+    },
+    {
+      "source_frames": [
+        66,
+        67
+      ],
+      "substeps": 3,
+      "max_display_displacement_angstrom": 3.166700835283235
+    },
+    {
+      "source_frames": [
+        67,
+        68
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.0544231783235305
+    },
+    {
+      "source_frames": [
+        68,
+        69
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7907100294781148
+    },
+    {
+      "source_frames": [
+        69,
+        70
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.370428471677464
+    },
+    {
+      "source_frames": [
+        70,
+        71
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.7514161313259298
+    },
+    {
+      "source_frames": [
+        71,
+        72
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.6920515728740932
+    },
+    {
+      "source_frames": [
+        72,
+        73
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.6877683396502197
+    },
+    {
+      "source_frames": [
+        73,
+        74
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.3300472974251212
+    },
+    {
+      "source_frames": [
+        74,
+        75
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.4989760134119776
+    },
+    {
+      "source_frames": [
+        75,
+        76
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.376352336214507
+    },
+    {
+      "source_frames": [
+        76,
+        77
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1447571790060866
+    },
+    {
+      "source_frames": [
+        77,
+        78
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1254329585774896
+    },
+    {
+      "source_frames": [
+        78,
+        79
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.4419393898492014
+    },
+    {
+      "source_frames": [
+        79,
+        80
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.0130690649376186
+    },
+    {
+      "source_frames": [
+        80,
+        81
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.807262961405428
+    },
+    {
+      "source_frames": [
+        81,
+        82
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 3.1851991952515317
+    },
+    {
+      "source_frames": [
+        82,
+        83
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.4407125923187398
+    },
+    {
+      "source_frames": [
+        83,
+        84
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.3072972886769096
+    },
+    {
+      "source_frames": [
+        84,
+        85
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.9953680073102955
+    },
+    {
+      "source_frames": [
+        85,
+        86
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1230937033017008
+    },
+    {
+      "source_frames": [
+        86,
+        87
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.8164600327566806
+    },
+    {
+      "source_frames": [
+        87,
+        88
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.082061310551048
+    },
+    {
+      "source_frames": [
+        88,
+        89
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7516503982749682
+    },
+    {
+      "source_frames": [
+        89,
+        90
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.8352503470357927
+    },
+    {
+      "source_frames": [
+        90,
+        91
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.535316967470438
+    },
+    {
+      "source_frames": [
+        91,
+        92
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.5267708543333078
+    },
+    {
+      "source_frames": [
+        92,
+        93
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.5140427379101444
+    },
+    {
+      "source_frames": [
+        93,
+        94
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7407660026553153
+    },
+    {
+      "source_frames": [
+        94,
+        95
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.7057008946640762
+    },
+    {
+      "source_frames": [
+        95,
+        96
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.220541956526657
+    },
+    {
+      "source_frames": [
+        96,
+        97
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7727258695785588
+    },
+    {
+      "source_frames": [
+        97,
+        98
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.9229187593593507
+    },
+    {
+      "source_frames": [
+        98,
+        99
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7497740288716919
+    },
+    {
+      "source_frames": [
+        99,
+        100
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.105886499619055
+    },
+    {
+      "source_frames": [
+        100,
+        101
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.5297369134730823
+    },
+    {
+      "source_frames": [
+        101,
+        102
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.6573582123916657
+    },
+    {
+      "source_frames": [
+        102,
+        103
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7621701979147679
+    },
+    {
+      "source_frames": [
+        103,
+        104
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.3957141582910857
+    },
+    {
+      "source_frames": [
+        104,
+        105
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1450225996628673
+    },
+    {
+      "source_frames": [
+        105,
+        106
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.2019634173607736
+    },
+    {
+      "source_frames": [
+        106,
+        107
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.064078725662991
+    },
+    {
+      "source_frames": [
+        107,
+        108
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.1590258873350914
+    },
+    {
+      "source_frames": [
+        108,
+        109
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 2.011966664080182
+    },
+    {
+      "source_frames": [
+        109,
+        110
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1493269398125243
+    },
+    {
+      "source_frames": [
+        110,
+        111
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.547014327708838
+    },
+    {
+      "source_frames": [
+        111,
+        112
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.912896966513661
+    },
+    {
+      "source_frames": [
+        112,
+        113
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.9496253358682558
+    },
+    {
+      "source_frames": [
+        113,
+        114
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.9116596772001906
+    },
+    {
+      "source_frames": [
+        114,
+        115
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 1.1301181491453611
+    },
+    {
+      "source_frames": [
+        115,
+        116
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.6216732095876062
+    },
+    {
+      "source_frames": [
+        116,
+        117
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.5251676613065421
+    },
+    {
+      "source_frames": [
+        117,
+        118
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.7684064855302667
+    },
+    {
+      "source_frames": [
+        118,
+        119
+      ],
+      "substeps": 2,
+      "max_display_displacement_angstrom": 0.8675408458974643
+    }
+  ],
+  "method": "interpolate CA bond lengths, angles and shortest wrapped torsions; rigidly fit each display pose",
+  "display_displacement_threshold_angstrom": 4.0,
+  "max_adjacent_display_displacement_angstrom": 3.763745065860104,
+  "display_continuity_warnings": [],
+  "ca_neighbor_range_angstrom": [
+    3.6548876549698393,
+    4.034606952556765
+  ],
+  "nonlocal_selection": "CA pairs with sequence separation >= 3",
+  "nonlocal_threshold_angstrom": 3.0,
+  "minimum_nonlocal_distance_angstrom": 4.380879710615817,
+  "nonlocal_screen_passed": true,
+  "source_max_adjacent_displacement_angstrom": 7.264554941033787,
+  "limitations": [
+    "Inserted poses are modeled for display; their times are linear estimates between saved samples.",
+    "C-alpha geometry and a coarse nonlocal distance screen do not establish atomic validity or physical dynamics."
+  ],
+  "source_endpoint_metrics": [
+    {
+      "source_frame": 0,
+      "time_ps": 0.0,
+      "rmsd_angstrom": 8.351526147439625,
+      "native_contact_fraction": 0.0
+    },
+    {
+      "source_frame": 119,
+      "time_ps": 11900.0,
+      "rmsd_angstrom": 1.814997284022797,
+      "native_contact_fraction": 0.8333333333333334
+    }
+  ]
+}

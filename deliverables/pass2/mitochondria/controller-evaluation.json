@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "controllers": {
+    "flow": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "inlet",
+        "transforms": {
+          "out": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          },
+          "in": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 0.4965034965034965,
+        "phase": "inlet",
+        "transforms": {
+          "out": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              -37.60140509888664
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          },
+          "in": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              37.60140509888664
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "inlet",
+        "transforms": {
+          "out": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              -76.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          },
+          "in": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              76.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      }
+    }
+  },
+  "phase_transitions": {
+    "flow": [
+      {
+        "frame": 1,
+        "phase": "inlet",
+        "contacts": {
+          "out": false,
+          "in": false
+        }
+      }
+    ]
+  }
+}

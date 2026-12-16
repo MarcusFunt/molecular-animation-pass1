@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "scene_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-pilot-v2\\jobs\\scene.blend",
+  "scene_sha256": "cd8f03f91ab29906459e0f48bb57ef7ac8e8bf940c64d0155c1c1b19f813864e",
+  "identity": "3ec772d53a31cbcd26841bcf7476cc82b83de2c0a58276b98b0b33d0f309a868",
+  "frames": [
+    1,
+    2
+  ],
+  "profile": {
+    "engine": "BLENDER_WORKBENCH",
+    "width": 322,
+    "height": 180,
+    "fps": 24
+  }
+}

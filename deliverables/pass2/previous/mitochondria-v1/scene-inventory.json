@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "shot_id": "mitochondria",
+  "scene_spec_sha256": "07ea1a261d3b590318db4ccd8988b708bc2a81798c58ce2584269360ed98de2b",
+  "scene_sha256": "d7c9c109115f61b41530a1367775eb7a4150d28dc40eadcbb291297eb7766bb0",
+  "frame_range": [
+    1,
+    144
+  ],
+  "fps": 24,
+  "object_count": 52,
+  "molecular_trace_count": 4,
+  "context_object_count": 34,
+  "controller_count": 1,
+  "import_instance_count": 0,
+  "controllers": {
+    "flow": {
+      "cycle_frames": 144,
+      "cycles": 1,
+      "evidence": "illustrative",
+      "reference_frame": "schematic flow across inferred membrane",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "inlet",
+          "contacts": {
+            "out": false,
+            "in": false
+          }
+        }
+      ]
+    }
+  },
+  "source_count": 2,
+  "source_hashes": {
+    "pdb:5GUP": "66b3c361716e9b05ee19b2f8b05fb8df9480ad02e68f125018f52e4383afeef0",
+    "pdb:8H9T": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+  },
+  "render_engine_at_build": "BLENDER_WORKBENCH",
+  "resolution": [
+    640,
+    360
+  ],
+  "external_dependencies": []
+}

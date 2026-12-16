@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "controllers": {
+    "gait": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "both_bound",
+        "transforms": {
+          "lead": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "trail": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "camera": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "settle",
+        "transforms": {
+          "lead": {
+            "translation_angstrom": [
+              718.3297988955637,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -19.027037232686112,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "trail": {
+            "translation_angstrom": [
+              718.3297988955637,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -19.027037232686112,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "camera": {
+            "translation_angstrom": [
+              718.3297988955637,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 1,
+        "cycle_fraction": 1.0,
+        "phase": "settle",
+        "transforms": {
+          "lead": {
+            "translation_angstrom": [
+              1436.6595977911275,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -38.054074465372224,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "trail": {
+            "translation_angstrom": [
+              1436.6595977911275,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -38.054074465372224,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "camera": {
+            "translation_angstrom": [
+              1436.6595977911275,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      }
+    }
+  },
+  "phase_transitions": {
+    "gait": [
+      {
+        "frame": 1,
+        "phase": "both_bound",
+        "contacts": {
+          "lead": true,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 9,
+        "phase": "trail_release",
+        "contacts": {
+          "lead": true,
+          "trail": false,
+          "camera": false
+        }
+      },
+      {
+        "frame": 14,
+        "phase": "trail_swing",
+        "contacts": {
+          "lead": true,
+          "trail": false,
+          "camera": false
+        }
+      },
+      {
+        "frame": 27,
+        "phase": "trail_rebind",
+        "contacts": {
+          "lead": true,
+          "trail": false,
+          "camera": false
+        }
+      },
+      {
+        "frame": 32,
+        "phase": "both_bound_2",
+        "contacts": {
+          "lead": true,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 37,
+        "phase": "lead_release",
+        "contacts": {
+          "lead": false,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 42,
+        "phase": "lead_swing",
+        "contacts": {
+          "lead": false,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 57,
+        "phase": "lead_rebind",
+        "contacts": {
+          "lead": false,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 63,
+        "phase": "settle",
+        "contacts": {
+          "lead": true,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 73,
+        "phase": "both_bound",
+        "contacts": {
+          "lead": true,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 81,
+        "phase": "trail_release",
+        "contacts": {
+          "lead": true,
+          "trail": false,
+          "camera": false
+        }
+      },
+      {
+        "frame": 86,
+        "phase": "trail_swing",
+        "contacts": {
+          "lead": true,
+          "trail": false,
+          "camera": false
+        }
+      },
+      {
+        "frame": 99,
+        "phase": "trail_rebind",
+        "contacts": {
+          "lead": true,
+          "trail": false,
+          "camera": false
+        }
+      },
+      {
+        "frame": 104,
+        "phase": "both_bound_2",
+        "contacts": {
+          "lead": true,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 109,
+        "phase": "lead_release",
+        "contacts": {
+          "lead": false,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 114,
+        "phase": "lead_swing",
+        "contacts": {
+          "lead": false,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 129,
+        "phase": "lead_rebind",
+        "contacts": {
+          "lead": false,
+          "trail": true,
+          "camera": false
+        }
+      },
+      {
+        "frame": 135,
+        "phase": "settle",
+        "contacts": {
+          "lead": true,
+          "trail": true,
+          "camera": false
+        }
+      }
+    ]
+  }
+}

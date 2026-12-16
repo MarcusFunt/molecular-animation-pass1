@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "shot_id": "atp-synthase",
+  "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+  "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
+  "software": {
+    "numpy": "2.4.6",
+    "biopython": "1.88"
+  },
+  "sources": [
+    {
+      "accession": "8H9T",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/8H9T-assembly1.cif",
+      "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+      "metadata": {
+        "title": [
+          "Human ATP synthase state 2 (combined)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of the human ATP synthase."
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2023.04.029"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  ],
+  "analysis": {
+    "registration": "c-ring centroid and least-squares plane; +Z toward gamma",
+    "rotor_chains": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "Y"
+    ],
+    "stator_chains": [
+      "A",
+      "B",
+      "C",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Z",
+      "AA"
+    ],
+    "limits": [
+      "8H9T supplies a single structural state; rotor and stator assignments follow subunit identities.",
+      "The 120-degree steps, proton markers and paired ADP/Pi product cue are illustrative, not reconstructed kinetics or reaction chemistry.",
+      "The membrane plane is inferred from the c ring; the proton paths are schematic."
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "folding-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+  "decision": "needs work",
+  "observations": [
+    "The selected Iida trajectory spans 0 to 11900 ps; C-alpha RMSD changes from 8.35 to 1.81 angstrom and native-contact fraction from 0 to 0.833.",
+    "All 120 selected samples remain in the 240-frame display; inserted poses are modeled. The maximum adjacent displacement is 3.764 angstrom and the nonlocal minimum is 4.381 angstrom."
+  ],
+  "unresolved_issues": [
+    "Qualified review of the exact production video and the limits of the C-alpha representation remains pending."
+  ],
+  "created_at": "2026-12-16T09:50:41.525495+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "shot_id": "mitochondria",
+  "scene_sha256": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
+  "scene_spec_sha256": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+  "sampled_frames": [
+    1,
+    144
+  ],
+  "motion_parent_count": 4,
+  "maximum_transform_error": 9.536743217353205e-08,
+  "missing_objects": [],
+  "shape_state_checks": [],
+  "external_dependencies": [],
+  "issues": [],
+  "blender_version": "5.2.4 LTS"
+}

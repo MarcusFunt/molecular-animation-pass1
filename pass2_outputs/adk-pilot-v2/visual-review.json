@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "adk-visual-review",
+  "review_type": "visual",
+  "reviewer": "unassigned",
+  "artifact_hash": "9ba8090a1b7c81b6290929f1b14237407317740805e97892634c0a513bea3649",
+  "decision": "unreviewed",
+  "observations": [
+    "This short engineering preview requires normal-speed human review."
+  ],
+  "unresolved_issues": [
+    "Human playback and visual approval are pending."
+  ],
+  "created_at": "2026-12-15T23:12:18.003150+00:00"
+}

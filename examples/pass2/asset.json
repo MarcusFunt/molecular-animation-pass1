@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "pdb:4AKE",
+  "source": "pdb",
+  "accession": "4AKE",
+  "source_version": "local Pass 1 coordinate snapshot",
+  "original_url": "https://www.rcsb.org/structure/4AKE",
+  "citation": "RCSB PDB 4AKE and its primary publication",
+  "rights": "unresolved",
+  "file_hash": "fcb2ff49a3e255797fee277ce28e0acace67f6e6ddf432841f8451f00cbde9e9",
+  "media_type": "chemical/x-mmcif",
+  "identity": "adenylate kinase",
+  "units": "angstrom",
+  "created_at": "2026-12-15"
+}

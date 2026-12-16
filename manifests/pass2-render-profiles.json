@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "inspection": {"engine": "BLENDER_WORKBENCH", "width": 640, "height": 360, "fps": 24},
+    "visual": {"engine": "BLENDER_EEVEE_NEXT", "width": 960, "height": 540, "fps": 24, "samples": 16, "device": "AUTO", "master_exr": false},
+    "candidate": {"engine": "CYCLES", "width": 1920, "height": 1080, "fps": 24, "samples": 32, "device": "OPTIX", "master_exr": true},
+    "target": {"engine": "CYCLES", "width": 1920, "height": 1080, "fps": 24, "samples": 128, "device": "OPTIX", "master_exr": true}
+  },
+  "note": "The full length production candidate uses 1080p at 32 samples. The 128 sample target remains available for final rendering; measured quality and timing inform the choice."
+}

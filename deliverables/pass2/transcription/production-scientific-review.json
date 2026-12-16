@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "transcription-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
+  "decision": "needs work",
+  "observations": [
+    "1Y77 chain A is assigned as template by antiparallel complementarity to chain C RNA; chain B is non-template. DNA travel and RNA extension are modeled in the polymerase frame.",
+    "The deposited complex constrains the exit path; bubble kinetics and nucleotide chemistry are omitted."
+  ],
+  "unresolved_issues": [
+    "Qualified scientific review of the exact production video remains pending."
+  ],
+  "created_at": "2026-12-16T10:17:39.642372+00:00"
+}

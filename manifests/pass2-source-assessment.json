@@ -1,0 +1,1801 @@
+{
+  "schema_version": 1,
+  "entries": {
+    "7PLT": {
+      "title": [
+        "Cryo-EM structure of the actomyosin-V complex in the rigor state (central 1er)"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "3.3"
+      ],
+      "citation_title": [
+        "High-resolution structures of the actomyosin-V complex in three nucleotide states provide insights into the force generation mechanism."
+      ],
+      "citation_doi": [
+        "10.7554/eLife.73724"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "Unconventional myosin-Va",
+          "organisms": [
+            "Gallus gallus"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "Actin, alpha skeletal muscle",
+          "organisms": [
+            "Oryctolagus cuniculus"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "Phalloidin",
+          "organisms": [
+            "Amanita phalloides"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "Myosin light chain 6B",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/7PLT.cif",
+      "metadata_source_sha256": "9b0f80663342a5e14fb3881a3ede1d92ae5b34d79872d76d1c19f9f47763fc70",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "7PMD": {
+      "title": [
+        "Cryo-EM structure of the actomyosin-V complex in the post-rigor transition state (AppNHp, central 1er)"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "2.9"
+      ],
+      "citation_title": [
+        "High-resolution structures of the actomyosin-V complex in three nucleotide states provide insights into the force generation mechanism."
+      ],
+      "citation_doi": [
+        "10.7554/eLife.73724"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "Unconventional myosin-Va",
+          "organisms": [
+            "Gallus gallus"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "Actin, alpha skeletal muscle",
+          "organisms": [
+            "Oryctolagus cuniculus"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "Phalloidin",
+          "organisms": [
+            "Amanita phalloides"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "Myosin light chain 6B",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/7PMD.cif",
+      "metadata_source_sha256": "48e0a94b2536aa5dbda2736564d3a5b8b0b36614c14c1083c910bef33b6a0c5a",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "6C1D": {
+      "title": [
+        "High-Resolution Cryo-EM Structures of Actin-bound Myosin States Reveal the Mechanism of Myosin Force Sensing"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "3.2"
+      ],
+      "citation_title": [
+        "High-resolution cryo-EM structures of actin-bound myosin states reveal the mechanism of myosin force sensing."
+      ],
+      "citation_doi": [
+        "10.1073/pnas.1718316115"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "Actin, alpha skeletal muscle",
+          "organisms": [
+            "Oryctolagus cuniculus"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "Unconventional myosin-Ib",
+          "organisms": [
+            "Rattus norvegicus"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "Calmodulin",
+          "organisms": [
+            "unidentified"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "Phalloidin",
+          "organisms": [
+            "Amanita phalloides"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/6C1D.cif",
+      "metadata_source_sha256": "ba480c3ec5408d094e415d18d541e0598a6ca1599e277e0f5a4e343dfd2e31c1",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "8EFH": {
+      "title": [
+        "Helical reconstruction of the human cardiac actin-tropomyosin-myosin complex in complex with ADP-Mg2+"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "3.3"
+      ],
+      "citation_title": [
+        "Conformational changes linked to ADP release from human cardiac myosin bound to actin-tropomyosin."
+      ],
+      "citation_doi": [
+        "10.1085/jgp.202213267"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "beta-cardiac myosin II",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "Actin, alpha cardiac muscle 1",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "Tropomyosin alpha-1 chain",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/8EFH.cif",
+      "metadata_source_sha256": "ed1b4dcc6be5a8fadcd8d5d65e5f17de21cf88da8331338d977e398c29ca5973",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "9I8P": {
+      "title": [
+        "Human beta-cardiac myosin wild type motor domain in the pre-powerstroke state, MgADP.VO4 form"
+      ],
+      "methods": [
+        "X-RAY DIFFRACTION"
+      ],
+      "resolution_angstrom": [
+        "2.601"
+      ],
+      "citation_title": [
+        "Hypertrophic cardiomyopathy mutations Y115H and E497D disrupt the folded-back state of human beta-cardiac myosin allosterically."
+      ],
+      "citation_doi": [
+        "10.1038/s41467-025-63816-1"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "Myosin-7",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/9I8P.cif",
+      "metadata_source_sha256": "a67db3f2658d785dbd6f2d515d9e17d9ec3a61413c0b96a71c5219473c991322",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "8H9T": {
+      "title": [
+        "Human ATP synthase state 2 (combined)"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "2.77"
+      ],
+      "citation_title": [
+        "Structure of the human ATP synthase."
+      ],
+      "citation_doi": [
+        "10.1016/j.molcel.2023.04.029"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "ATP synthase F(0) complex subunit B1, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "10",
+          "description": "ATP synthase subunit g, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "11",
+          "description": "ATP synthase subunit e, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "12",
+          "description": "ATP synthase protein 8",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "13",
+          "description": "ATP synthase subunit alpha, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "14",
+          "description": "ATP synthase subunit beta, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "15",
+          "description": "ATP synthase subunit gamma, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "16",
+          "description": "ATP synthase subunit O, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "ATP synthase-coupling factor 6, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "ATP synthase subunit d, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "ATP synthase F(0) complex subunit C1, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "5",
+          "description": "ATP synthase subunit delta, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "6",
+          "description": "ATP synthase subunit epsilon, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "7",
+          "description": "ATP synthase subunit a",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "8",
+          "description": "ATP synthase subunit ATP5MJ, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        },
+        {
+          "id": "9",
+          "description": "ATP synthase subunit f, mitochondrial",
+          "organisms": [
+            "Homo sapiens"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/8H9T.cif",
+      "metadata_source_sha256": "2162e6dcff3c97e94aee61c3546c784ee43ee50c5883dcb6f3d3a727f794d9ca",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "1Y77": {
+      "title": [
+        "Complete RNA Polymerase II elongation complex with substrate analogue GMPCPP"
+      ],
+      "methods": [
+        "X-RAY DIFFRACTION"
+      ],
+      "resolution_angstrom": [
+        "4.5"
+      ],
+      "citation_title": [
+        "Complete RNA Polymerase II Elongation Complex Structure and Its Interactions with NTP and TFIIS"
+      ],
+      "citation_doi": [
+        "10.1016/j.molcel.2004.11.040"
+      ],
+      "entities": [
+        {
+          "id": "10",
+          "description": "DNA-directed RNA polymerase II 19 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "11",
+          "description": "DNA-directed RNA polymerases I, II, and III 14.5 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "12",
+          "description": "DNA-directed RNA polymerase II subunit 9",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "13",
+          "description": "DNA-directed RNA polymerases I/II/III subunit 10",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "14",
+          "description": "DNA-directed RNA polymerase II 13.6 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "15",
+          "description": "DNA-directed RNA polymerases I, II, and III 7.7 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "DNA-directed RNA polymerase II largest subunit",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "5",
+          "description": "DNA-directed RNA polymerase II 140 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "6",
+          "description": "DNA-directed RNA polymerase II 45 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "7",
+          "description": "DNA-directed RNA polymerase II 32 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "8",
+          "description": "DNA-directed RNA polymerases I, II, and III 27 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        },
+        {
+          "id": "9",
+          "description": "DNA-directed RNA polymerases I, II, and III 23 kDa polypeptide",
+          "organisms": [
+            "Saccharomyces cerevisiae"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/1Y77.cif",
+      "metadata_source_sha256": "a4b0a11669150d56516fcaa0423ca45f4f3799d4321f636dd23583a8c901ddcd",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "7ST6": {
+      "title": [
+        "Pre translocation, non-rotated 70S ribosome (Structure I)"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "3.0"
+      ],
+      "citation_title": [
+        "Time-resolved cryo-EM visualizes ribosomal translocation with EF-G and GTP."
+      ],
+      "citation_doi": [
+        "10.1038/s41467-021-27415-0"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "16S rRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "10",
+          "description": "50S ribosomal protein L6",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "11",
+          "description": "50S ribosomal protein L9",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "12",
+          "description": "50S ribosomal protein L11",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "13",
+          "description": "50S ribosomal protein L13",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "14",
+          "description": "50S ribosomal protein L14",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "15",
+          "description": "50S ribosomal protein L15",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "16",
+          "description": "50S ribosomal protein L16",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "17",
+          "description": "50S ribosomal protein L17",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "18",
+          "description": "50S ribosomal protein L18",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "19",
+          "description": "50S ribosomal protein L19",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "23S rRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "20",
+          "description": "50S ribosomal protein L20",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "21",
+          "description": "50S ribosomal protein L21",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "22",
+          "description": "50S ribosomal protein L22",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "23",
+          "description": "50S ribosomal protein L23",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "24",
+          "description": "50S ribosomal protein L24",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "25",
+          "description": "50S ribosomal protein L25",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "26",
+          "description": "50S ribosomal protein L27",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "27",
+          "description": "50S ribosomal protein L28",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "28",
+          "description": "50S ribosomal protein L29",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "29",
+          "description": "50S ribosomal protein L30",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "5S rRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "30",
+          "description": "50S ribosomal protein L31",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "31",
+          "description": "50S ribosomal protein L32",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "32",
+          "description": "50S ribosomal protein L33",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "33",
+          "description": "50S ribosomal protein L34",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "34",
+          "description": "50S ribosomal protein L35",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "35",
+          "description": "50S ribosomal protein L36",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "36",
+          "description": "mRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "37",
+          "description": "30S ribosomal protein S2",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "38",
+          "description": "30S ribosomal protein S3",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "39",
+          "description": "30S ribosomal protein S4",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "tRNA Pro",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "40",
+          "description": "30S ribosomal protein S5",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "41",
+          "description": "30S ribosomal protein S6",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "42",
+          "description": "30S ribosomal protein S7",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "43",
+          "description": "30S ribosomal protein S8",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "44",
+          "description": "30S ribosomal protein S9",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "45",
+          "description": "30S ribosomal protein S10",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "46",
+          "description": "30S ribosomal protein S11",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "47",
+          "description": "30S ribosomal protein S12",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "48",
+          "description": "30S ribosomal protein S13",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "49",
+          "description": "30S ribosomal protein S14",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "5",
+          "description": "tRNA fMet",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "50",
+          "description": "30S ribosomal protein S15",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "51",
+          "description": "30S ribosomal protein S16",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "52",
+          "description": "30S ribosomal protein S17",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "53",
+          "description": "30S ribosomal protein S18",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "54",
+          "description": "30S ribosomal protein S19",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "55",
+          "description": "30S ribosomal protein S20",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "56",
+          "description": "30S ribosomal protein S21",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "6",
+          "description": "50S ribosomal protein L2",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "7",
+          "description": "50S ribosomal protein L3",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "8",
+          "description": "50S ribosomal protein L4",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "9",
+          "description": "50S ribosomal protein L5",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/7ST6.cif",
+      "metadata_source_sha256": "75f9d7a64f122954cd64adef4ebae7fe68451c160de04a311c39ed62f7724169",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "7ST2": {
+      "title": [
+        "Post translocation, non-rotated 70S ribosome with EF-G dissociated (Structure VII)"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "2.9"
+      ],
+      "citation_title": [
+        "Time-resolved cryo-EM visualizes ribosomal translocation with EF-G and GTP."
+      ],
+      "citation_doi": [
+        "10.1038/s41467-021-27415-0"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "16S rRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "10",
+          "description": "50S ribosomal protein L9",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "11",
+          "description": "50S ribosomal protein L1",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "12",
+          "description": "50S ribosomal protein L10",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "13",
+          "description": "50S ribosomal protein L11",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "14",
+          "description": "50S ribosomal protein L13",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "15",
+          "description": "50S ribosomal protein L14",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "16",
+          "description": "50S ribosomal protein L15",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "17",
+          "description": "50S ribosomal protein L16",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "18",
+          "description": "50S ribosomal protein L17",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "19",
+          "description": "50S ribosomal protein L18",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "23S rRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "20",
+          "description": "50S ribosomal protein L19",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "21",
+          "description": "50S ribosomal protein L20",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "22",
+          "description": "50S ribosomal protein L21",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "23",
+          "description": "50S ribosomal protein L22",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "24",
+          "description": "50S ribosomal protein L23",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "25",
+          "description": "50S ribosomal protein L24",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "26",
+          "description": "50S ribosomal protein L25",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "27",
+          "description": "50S ribosomal protein L27",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "28",
+          "description": "50S ribosomal protein L28",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "29",
+          "description": "50S ribosomal protein L29",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "5S rRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "30",
+          "description": "50S ribosomal protein L30",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "31",
+          "description": "50S ribosomal protein L31",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "32",
+          "description": "50S ribosomal protein L32",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "33",
+          "description": "50S ribosomal protein L33",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "34",
+          "description": "50S ribosomal protein L34",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "35",
+          "description": "50S ribosomal protein L35",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "36",
+          "description": "50S ribosomal protein L36",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "37",
+          "description": "mRNA",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "38",
+          "description": "tRNA Pro",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "39",
+          "description": "30S ribosomal protein S2",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "tRNA fMet",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "40",
+          "description": "30S ribosomal protein S3",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "41",
+          "description": "30S ribosomal protein S4",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "42",
+          "description": "30S ribosomal protein S5",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "43",
+          "description": "30S ribosomal protein S6",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "44",
+          "description": "30S ribosomal protein S7",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "45",
+          "description": "30S ribosomal protein S8",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "46",
+          "description": "30S ribosomal protein S9",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "47",
+          "description": "30S ribosomal protein S10",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "48",
+          "description": "30S ribosomal protein S11",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "49",
+          "description": "30S ribosomal protein S12",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "5",
+          "description": "50S ribosomal protein L2",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "50",
+          "description": "30S ribosomal protein S13",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "51",
+          "description": "30S ribosomal protein S14",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "52",
+          "description": "30S ribosomal protein S15",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "53",
+          "description": "30S ribosomal protein S16",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "54",
+          "description": "30S ribosomal protein S17",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "55",
+          "description": "30S ribosomal protein S18",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "56",
+          "description": "30S ribosomal protein S19",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "57",
+          "description": "30S ribosomal protein S20",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "58",
+          "description": "30S ribosomal protein S21",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "6",
+          "description": "50S ribosomal protein L3",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "7",
+          "description": "50S ribosomal protein L4",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "8",
+          "description": "50S ribosomal protein L5",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        },
+        {
+          "id": "9",
+          "description": "50S ribosomal protein L6",
+          "organisms": [
+            "Escherichia coli K-12"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/7ST2.cif",
+      "metadata_source_sha256": "8a565792221c1a8b46220b87832a69009cef5e629788d4a42d16c6655be12e4f",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    "5GUP": {
+      "title": [
+        "Cryo-EM structure of mammalian respiratory supercomplex I1III2IV1"
+      ],
+      "methods": [
+        "ELECTRON MICROSCOPY"
+      ],
+      "resolution_angstrom": [
+        "4.0"
+      ],
+      "citation_title": [
+        "Structure of Mammalian Respiratory Supercomplex I1III2IV1"
+      ],
+      "citation_doi": [
+        "10.1016/j.cell.2016.11.012"
+      ],
+      "entities": [
+        {
+          "id": "1",
+          "description": "Cytochrome c oxidase subunit 6C",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "10",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 4, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "11",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 12",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "12",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 9, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "13",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 7",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "14",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 5",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "15",
+          "description": "Acyl carrier protein, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "16",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 2",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "17",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 6",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "18",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 1",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "19",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 3",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "2",
+          "description": "NADH dehydrogenase [ubiquinone] flavoprotein 1, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "20",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 10, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "21",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 11",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "22",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 13",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "23",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 2, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "24",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 3",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "25",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 5, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "26",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 6",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "27",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 8, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "28",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 10",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "29",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 11, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "3",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 2, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "30",
+          "description": "NADH dehydrogenase [ubiquinone] 1 subunit C1, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "31",
+          "description": "NADH dehydrogenase [ubiquinone] 1 subunit C2",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "32",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 5",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "33",
+          "description": "NADH-ubiquinone oxidoreductase chain 2",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "34",
+          "description": "NADH-ubiquinone oxidoreductase chain 3",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "35",
+          "description": "NADH-ubiquinone oxidoreductase chain 4L",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "36",
+          "description": "NADH-ubiquinone oxidoreductase chain 5",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "37",
+          "description": "NADH-ubiquinone oxidoreductase chain 6",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "38",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 1",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "39",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 4",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "4",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 3, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "40",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 9",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "41",
+          "description": "NADH-ubiquinone oxidoreductase chain 4",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "42",
+          "description": "NADH-ubiquinone oxidoreductase chain 1",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "43",
+          "description": "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 8",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "44",
+          "description": "NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 7",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "45",
+          "description": "Cytochrome b-c1 complex subunit 1, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "46",
+          "description": "Cytochrome b-c1 complex subunit 2, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "47",
+          "description": "Cytochrome b",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "48",
+          "description": "Cytochrome c1, heme protein, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "49",
+          "description": "Cytochrome b-c1 complex subunit 7",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "5",
+          "description": "NADH dehydrogenase [ubiquinone] flavoprotein 2, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "50",
+          "description": "Cytochrome b-c1 complex subunit 8",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "51",
+          "description": "Cytochrome b-c1 complex subunit 6, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "52",
+          "description": "Cytochrome b-c1 complex subunit 9",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "53",
+          "description": "Cytochrome b-c1 complex subunit Rieske, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "54",
+          "description": "Cytochrome b-c1 complex subunit 10",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "55",
+          "description": "Cytochrome b-c1 complex subunit Rieske transit peptide, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "56",
+          "description": "Cytochrome c oxidase subunit 8B, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "57",
+          "description": "Cytochrome c oxidase subunit 7A1, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "58",
+          "description": "Cytochrome c oxidase subunit 7B, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "59",
+          "description": "Cytochrome c oxidase subunit 7C, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "6",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 6, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "60",
+          "description": "Cytochrome c oxidase subunit 1",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "61",
+          "description": "Cytochrome c oxidase subunit 2",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "62",
+          "description": "Cytochrome c oxidase subunit 3",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "63",
+          "description": "Cytochrome c oxidase subunit 4 isoform 1, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "64",
+          "description": "Cytochrome c oxidase subunit 5A, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "65",
+          "description": "Cytochrome c oxidase subunit 5B, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "66",
+          "description": "Cytochrome c oxidase subunit 6A, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "67",
+          "description": "Cytochrome c oxidase subunit 6B1",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "7",
+          "description": "NADH-ubiquinone oxidoreductase 75 kDa subunit, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "8",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 8, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        },
+        {
+          "id": "9",
+          "description": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 7, mitochondrial",
+          "organisms": [
+            "Sus scrofa"
+          ]
+        }
+      ],
+      "metadata_source_url": "https://files.rcsb.org/download/5GUP.cif",
+      "metadata_source_sha256": "2aa09c2ad6e3b096412b8434057317f4cded1bee53868f384bc406202432d694",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  },
+  "note": "Metadata comes from asymmetric unit files; shot coordinates may use generated biological assemblies."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "translation-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "062f740ff70b82fabe7df74ba105d3658730cb85612a30bc7a3d813873609e3a",
+  "decision": "needs work",
+  "observations": [
+    "The cutaway reveals blue and orange tRNA traces and the labeled mRNA in sampled frames.",
+    "The peptide cue is small and may need a closer view for teaching."
+  ],
+  "unresolved_issues": [
+    "Independent human visual review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:42:53.045654+00:00"
+}

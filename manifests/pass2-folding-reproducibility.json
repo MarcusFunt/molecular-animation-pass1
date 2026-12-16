@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "checks": {
+    "display_matches": true,
+    "continuity_matches": true,
+    "no_display_warnings": true,
+    "nonlocal_screen_passed": true
+  },
+  "source_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
+  "display_file_sha256": "77a8c3dc8e4333fade54f9f4b39e718ec94c6de5bdb2629b2138e906db3ad4de",
+  "display_recomputed_identity": "a375ab01345f7f3ec577e0f273d107365b0466da09b2671d69837217c2055fc3",
+  "display_expected_identity": "a375ab01345f7f3ec577e0f273d107365b0466da09b2671d69837217c2055fc3",
+  "continuity_file_sha256": "bf79f1ff99374bee11e55a6f0b238930bb507ec098ccb2c28ee8ee662c71e893"
+}

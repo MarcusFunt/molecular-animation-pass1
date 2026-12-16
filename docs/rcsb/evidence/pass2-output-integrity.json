@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "tested_at": "2026-12-16T15:13:07.197420+00:00",
+  "baseline_head": "384f3c9ea72d4216081fe737e8347e2838e960f3",
+  "followup_head": "b939806a613381d31eb5ed35d31cee9215ce88f3",
+  "baseline_tree": "5cd5097b361d2cf6ecad8c961f00ef4a89727453",
+  "followup_tree": "5cd5097b361d2cf6ecad8c961f00ef4a89727453",
+  "baseline_lock": "4e6ce1f67a8a273115141e78f3fa41997123913e",
+  "followup_lock": "4e6ce1f67a8a273115141e78f3fa41997123913e",
+  "baseline_tracked_status": "",
+  "shots": {
+    "myosin-v": {
+      "frames_checked": 144,
+      "scene": {
+        "expected": "a39197a3aea403e8cde97a209270adf402d736876211603bdeebebca70d58dc5",
+        "actual": "a39197a3aea403e8cde97a209270adf402d736876211603bdeebebca70d58dc5",
+        "matches": true
+      },
+      "video": {
+        "expected": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
+        "actual": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
+        "matches": true
+      },
+      "scene_spec": {
+        "expected": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
+        "actual": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
+        "matches": true
+      },
+      "master_hashes_sha256": "c1fa22a4db867c0389ed30e5c98940bb12607418affcb84c6ce6fd6399e1eb03",
+      "expected_frame_count": 144
+    },
+    "myosin-ii": {
+      "frames_checked": 144,
+      "scene": {
+        "expected": "f6c5c858178704a1d2c3579abd7e9c9d2f9073429ac5a300cc0149437768299a",
+        "actual": "f6c5c858178704a1d2c3579abd7e9c9d2f9073429ac5a300cc0149437768299a",
+        "matches": true
+      },
+      "video": {
+        "expected": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+        "actual": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+        "matches": true
+      },
+      "scene_spec": {
+        "expected": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+        "actual": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+        "matches": true
+      },
+      "master_hashes_sha256": "cbf500f75cf7e84f15ad847221a074ce62c6d1f35af82e9e2f732a71254ffd8d",
+      "expected_frame_count": 144
+    },
+    "atp-synthase": {
+      "frames_checked": 144,
+      "scene": {
+        "expected": "7d55dbef935cc27bfb16be292b850c221f62da5590368b5a12cf43f7486cb98c",
+        "actual": "7d55dbef935cc27bfb16be292b850c221f62da5590368b5a12cf43f7486cb98c",
+        "matches": true
+      },
+      "video": {
+        "expected": "02e1cb95115a79d6209fe1ca2bcd442875d910c2b88f500cf7442a232471ab94",
+        "actual": "02e1cb95115a79d6209fe1ca2bcd442875d910c2b88f500cf7442a232471ab94",
+        "matches": true
+      },
+      "scene_spec": {
+        "expected": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+        "actual": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+        "matches": true
+      },
+      "master_hashes_sha256": "d0bc5d43d983a71201bc52511fb8f23e99c62c4449702b29b4ae9d97021e1e94",
+      "expected_frame_count": 144
+    },
+    "transcription": {
+      "frames_checked": 144,
+      "scene": {
+        "expected": "4b18a9694c5dfaf10d7f90492886b681eac10c7795d29fab762b7205ead61277",
+        "actual": "4b18a9694c5dfaf10d7f90492886b681eac10c7795d29fab762b7205ead61277",
+        "matches": true
+      },
+      "video": {
+        "expected": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
+        "actual": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
+        "matches": true
+      },
+      "scene_spec": {
+        "expected": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+        "actual": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+        "matches": true
+      },
+      "master_hashes_sha256": "9f59923026f76aa590e0c02f380b1ea4e054d8ede2b453ffa5202b2769b07fff",
+      "expected_frame_count": 144
+    },
+    "translation": {
+      "frames_checked": 144,
+      "scene": {
+        "expected": "5bf0075894355459047117fdfec56c3754acadade58e68b2acab77c2f0e07641",
+        "actual": "5bf0075894355459047117fdfec56c3754acadade58e68b2acab77c2f0e07641",
+        "matches": true
+      },
+      "video": {
+        "expected": "7734d96a857dfd30160c59ef965cb3707872f49f231432dfbfa3c9439fd2bada",
+        "actual": "7734d96a857dfd30160c59ef965cb3707872f49f231432dfbfa3c9439fd2bada",
+        "matches": true
+      },
+      "scene_spec": {
+        "expected": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+        "actual": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+        "matches": true
+      },
+      "master_hashes_sha256": "9bfd51ee3b3053c1d72a8519e5a70a3d3b6b0bff7b2c20215df400af0a5ab0e8",
+      "expected_frame_count": 144
+    },
+    "mitochondria": {
+      "frames_checked": 144,
+      "scene": {
+        "expected": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
+        "actual": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
+        "matches": true
+      },
+      "video": {
+        "expected": "d46048916cbd8e1d185e41a25ccd31b58e102dffa6bba8dad0cf23da7fcb7266",
+        "actual": "d46048916cbd8e1d185e41a25ccd31b58e102dffa6bba8dad0cf23da7fcb7266",
+        "matches": true
+      },
+      "scene_spec": {
+        "expected": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+        "actual": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+        "matches": true
+      },
+      "master_hashes_sha256": "067f0d567a88689f40f7fcf5050d54252b897525bde2cb5c670575506a2254c8",
+      "expected_frame_count": 144
+    },
+    "folding": {
+      "frames_checked": 240,
+      "scene": {
+        "expected": "0e256cd3051156df770b63cb05483408dcebe957d727562c6b2213cd9fe39224",
+        "actual": "0e256cd3051156df770b63cb05483408dcebe957d727562c6b2213cd9fe39224",
+        "matches": true
+      },
+      "video": {
+        "expected": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+        "actual": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+        "matches": true
+      },
+      "display_prepared": {
+        "expected": "77a8c3dc8e4333fade54f9f4b39e718ec94c6de5bdb2629b2138e906db3ad4de",
+        "actual": "77a8c3dc8e4333fade54f9f4b39e718ec94c6de5bdb2629b2138e906db3ad4de",
+        "matches": true
+      },
+      "master_hashes_sha256": "a7837b178441894cdf05f130c3056d34ca29484dbedfdd861627c15a34ed2979",
+      "expected_frame_count": 240
+    }
+  },
+  "mismatches": [],
+  "status": "passed"
+}

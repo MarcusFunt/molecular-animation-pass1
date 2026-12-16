@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": "probe",
+  "operation": "probe",
+  "input_manifest": null,
+  "output_dir": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-pilot-v2\\jobs",
+  "required_artifacts": [
+    "environment.json"
+  ],
+  "profile_id": "native-workbench-1"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "shot_id": "atp-synthase",
+  "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "contact_screens": {},
+  "mechanism_screens": {
+    "rotor_stator_roles": {
+      "passed": true,
+      "expected_rotor": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "Y"
+      ],
+      "actual_rotor": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "Y"
+      ]
+    },
+    "rotor_rotation": {
+      "passed": true,
+      "degrees": [
+        0.0,
+        0.0,
+        360.0
+      ]
+    },
+    "proton_direction": {
+      "passed": true,
+      "displacement_angstrom": [
+        0.0,
+        0.0,
+        55.0
+      ]
+    }
+  },
+  "object_count": 2,
+  "controller_count": 3,
+  "limits": [
+    "Distances use smoothed backbone display traces, not atomic contacts or force fields.",
+    "Passing structural checks does not establish a biological mechanism."
+  ]
+}

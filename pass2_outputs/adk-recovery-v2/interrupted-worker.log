@@ -1,0 +1,5 @@
+00:01.360  blend            | Read blend: "D:\projects\molecular-animation\bioadk-pass2\pass2_outputs\adk-pilot-v2\jobs\scene.blend"
+00:02.078  render           | Saved: 'D:\projects\molecular-animation\bioadk-pass2\pass2_outputs\adk-recovery-v2\frames\frame_0001.interrupt.partial.png'
+BIOADK_FRAME_COMPLETE 1
+00:02.110  render           | Saved: 'D:\projects\molecular-animation\bioadk-pass2\pass2_outputs\adk-recovery-v2\frames\frame_0002.interrupt.partial.png'
+BIOADK_FRAME_COMPLETE 2

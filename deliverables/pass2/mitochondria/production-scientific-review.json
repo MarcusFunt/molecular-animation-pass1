@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "mitochondria-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "d46048916cbd8e1d185e41a25ccd31b58e102dffa6bba8dad0cf23da7fcb7266",
+  "decision": "needs work",
+  "observations": [
+    "5GUP supplies pig respiratory complexes and 8H9T supplies human ATP synthase. The membrane layout is inferred and the opposing proton paths are schematic.",
+    "The guides are offset for visibility and do not locate physical channels or establish crista density."
+  ],
+  "unresolved_issues": [
+    "Qualified scientific review of the exact production video remains pending."
+  ],
+  "created_at": "2026-12-16T10:48:27.909781+00:00"
+}

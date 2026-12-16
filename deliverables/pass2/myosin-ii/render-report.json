@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "identity": "9af28ddbe7377bc3d2413ba18b881d315d9c359e201e196d8565500ea916083e",
+  "scene_sha256": "f6c5c858178704a1d2c3579abd7e9c9d2f9073429ac5a300cc0149437768299a",
+  "profile": {
+    "engine": "CYCLES",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "samples": 32,
+    "device": "OPTIX",
+    "master_exr": true
+  },
+  "actual_engine": "CYCLES",
+  "view_transform": "AgX",
+  "lighting": "scene lights",
+  "color_mode": "materials",
+  "device": "OPTIX",
+  "frames": [
+    {
+      "frame": 84,
+      "seconds": 6.3603376999963075
+    },
+    {
+      "frame": 85,
+      "seconds": 6.285249099993962
+    },
+    {
+      "frame": 86,
+      "seconds": 6.364844199997606
+    },
+    {
+      "frame": 87,
+      "seconds": 6.5652742000092985
+    },
+    {
+      "frame": 88,
+      "seconds": 6.2653264999971725
+    },
+    {
+      "frame": 89,
+      "seconds": 6.317421100000502
+    },
+    {
+      "frame": 90,
+      "seconds": 6.216379800011055
+    },
+    {
+      "frame": 91,
+      "seconds": 6.471800200000871
+    },
+    {
+      "frame": 92,
+      "seconds": 6.584299699999974
+    },
+    {
+      "frame": 93,
+      "seconds": 6.759373300010338
+    },
+    {
+      "frame": 94,
+      "seconds": 6.556897900009062
+    },
+    {
+      "frame": 95,
+      "seconds": 6.392514499995741
+    },
+    {
+      "frame": 96,
+      "seconds": 6.355720499996096
+    },
+    {
+      "frame": 97,
+      "seconds": 6.324895700003253
+    },
+    {
+      "frame": 98,
+      "seconds": 6.354016400000546
+    },
+    {
+      "frame": 99,
+      "seconds": 6.443344999992405
+    },
+    {
+      "frame": 100,
+      "seconds": 6.392077700002119
+    },
+    {
+      "frame": 101,
+      "seconds": 6.362797199995839
+    },
+    {
+      "frame": 102,
+      "seconds": 6.221857099997578
+    },
+    {
+      "frame": 103,
+      "seconds": 6.34654369999771
+    },
+    {
+      "frame": 104,
+      "seconds": 6.183142900001258
+    },
+    {
+      "frame": 105,
+      "seconds": 6.401741800000309
+    },
+    {
+      "frame": 106,
+      "seconds": 6.302528999993228
+    },
+    {
+      "frame": 107,
+      "seconds": 6.743711899995105
+    },
+    {
+      "frame": 108,
+      "seconds": 6.808581699995557
+    },
+    {
+      "frame": 109,
+      "seconds": 7.188857300003292
+    },
+    {
+      "frame": 110,
+      "seconds": 6.873426099991775
+    },
+    {
+      "frame": 111,
+      "seconds": 6.6395564999984344
+    },
+    {
+      "frame": 112,
+      "seconds": 6.945530599987251
+    },
+    {
+      "frame": 113,
+      "seconds": 7.290681400001631
+    },
+    {
+      "frame": 114,
+      "seconds": 6.525997100005043
+    },
+    {
+      "frame": 115,
+      "seconds": 6.680745400008163
+    },
+    {
+      "frame": 116,
+      "seconds": 6.323465900000883
+    },
+    {
+      "frame": 117,
+      "seconds": 6.242039799995837
+    },
+    {
+      "frame": 118,
+      "seconds": 6.577440099994419
+    },
+    {
+      "frame": 119,
+      "seconds": 6.595235699991463
+    },
+    {
+      "frame": 120,
+      "seconds": 6.3872632999991765
+    },
+    {
+      "frame": 121,
+      "seconds": 6.235612599994056
+    },
+    {
+      "frame": 122,
+      "seconds": 6.302193800001987
+    },
+    {
+      "frame": 123,
+      "seconds": 6.246360199991614
+    },
+    {
+      "frame": 124,
+      "seconds": 6.204383099990082
+    },
+    {
+      "frame": 125,
+      "seconds": 6.1962773999985075
+    },
+    {
+      "frame": 126,
+      "seconds": 6.158556900001713
+    },
+    {
+      "frame": 127,
+      "seconds": 6.203156500007026
+    },
+    {
+      "frame": 128,
+      "seconds": 6.199173700006213
+    },
+    {
+      "frame": 129,
+      "seconds": 6.245435300006648
+    },
+    {
+      "frame": 130,
+      "seconds": 6.198175999990781
+    },
+    {
+      "frame": 131,
+      "seconds": 6.1565507000050275
+    },
+    {
+      "frame": 132,
+      "seconds": 6.1855725000059465
+    },
+    {
+      "frame": 133,
+      "seconds": 6.048180800004047
+    },
+    {
+      "frame": 134,
+      "seconds": 6.319566699996358
+    },
+    {
+      "frame": 135,
+      "seconds": 6.214648699999088
+    },
+    {
+      "frame": 136,
+      "seconds": 6.386303399995086
+    },
+    {
+      "frame": 137,
+      "seconds": 6.444966500013834
+    },
+    {
+      "frame": 138,
+      "seconds": 8.650970799993956
+    },
+    {
+      "frame": 139,
+      "seconds": 6.594369899990852
+    },
+    {
+      "frame": 140,
+      "seconds": 6.462589000002481
+    },
+    {
+      "frame": 141,
+      "seconds": 6.67333819999476
+    },
+    {
+      "frame": 142,
+      "seconds": 6.488403800001834
+    },
+    {
+      "frame": 143,
+      "seconds": 6.244268100010231
+    },
+    {
+      "frame": 144,
+      "seconds": 6.524661399991601
+    }
+  ],
+  "process_usage": {
+    "peak_working_set_bytes": 2474397696,
+    "cpu_seconds": 2702.0625
+  },
+  "vram": "not measured per process"
+}

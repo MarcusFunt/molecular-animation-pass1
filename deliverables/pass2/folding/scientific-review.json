@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "folding-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "77a8c3dc8e4333fade54f9f4b39e718ec94c6de5bdb2629b2138e906db3ad4de",
+  "decision": "needs work",
+  "observations": [
+    "The selected Chignolin source interval covers 0 to 11900 ps. C-alpha RMSD changes from 8.35 to 1.81 angstrom and native-contact fraction from 0 to 0.833.",
+    "All 120 selected samples are retained in 240 display frames. Inserted poses use internal-coordinate interpolation and estimated times.",
+    "The largest adjacent display displacement is 3.764 angstrom, below the 4 angstrom screen. The nonlocal minimum is 4.381 angstrom, above 3 angstrom.",
+    "The trace does not validate all atom geometry or establish a general folding rate."
+  ],
+  "unresolved_issues": [
+    "Independent human scientific review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:46:33.095084+00:00"
+}

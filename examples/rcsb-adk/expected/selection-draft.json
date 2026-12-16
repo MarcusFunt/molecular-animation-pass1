@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "input_identity": "5de6a6f52bbb8d08bc0eefce1ab0ee255348c65df1c46cfc6b3d3fef52b0e463",
+  "inputs": {
+    "intent": {
+      "molecule": "ADENYLATE KINASE",
+      "organism": "Escherichia coli",
+      "mechanism": "domain motion"
+    },
+    "candidates": [
+      {
+        "id": "1AKE",
+        "molecule": "ADENYLATE KINASE",
+        "organism": "Escherichia coli",
+        "mechanism": "domain motion"
+      },
+      {
+        "id": "4AKE",
+        "molecule": "ADENYLATE KINASE",
+        "organism": "Escherichia coli",
+        "mechanism": "domain motion"
+      }
+    ],
+    "source_sha256": {},
+    "comparison_sha256": "8f787d0ceffc4af02a073b48b4aa10a1e04d59242713d709240c7fa8d2a0a446",
+    "metadata_sha256": {
+      "1AKE": "42ed7acc6a1d6324772446ebaaf1e214fdd1e8ea697006b21417878b5c3002ac",
+      "4AKE": "a8a9df5f68ab2e3f830cb719c621d809e22c9fc11a4ec813b5537f1ca58bb4b5"
+    },
+    "assessment_sha256": {
+      "1AKE": "e1eb79cea5cf089f215571b5a39b335592404b9c3c0df6e510345f9e425be58c",
+      "4AKE": "41c853745d9a6f17ebf81909a06441eddd262464eac71bfa1fb7cb73cabde451"
+    },
+    "mapping_sha256": [
+      "9b88ea2a30e8a868835506d6459d22a19f63c9dde6080fb8b32efb11e54affc5"
+    ]
+  },
+  "comparison": {
+    "status": "selection_needed",
+    "candidates": [
+      {
+        "id": "1AKE",
+        "molecule": "ADENYLATE KINASE",
+        "organism": "Escherichia coli",
+        "mechanism": "domain motion"
+      },
+      {
+        "id": "4AKE",
+        "molecule": "ADENYLATE KINASE",
+        "organism": "Escherichia coli",
+        "mechanism": "domain motion"
+      }
+    ],
+    "reasons": [
+      "Multiple candidates meet the supplied constraints.",
+      "Candidate metadata is incomplete or unavailable and requires review."
+    ],
+    "candidate_evidence": {
+      "1AKE": {
+        "record_sha256": "42ed7acc6a1d6324772446ebaaf1e214fdd1e8ea697006b21417878b5c3002ac",
+        "status": "partial",
+        "matching_entity_ids": [
+          "1"
+        ],
+        "mechanism_evidence_status": "review_required"
+      },
+      "4AKE": {
+        "record_sha256": "a8a9df5f68ab2e3f830cb719c621d809e22c9fc11a4ec813b5537f1ca58bb4b5",
+        "status": "partial",
+        "matching_entity_ids": [
+          "1"
+        ],
+        "mechanism_evidence_status": "review_required"
+      }
+    }
+  },
+  "decision": null,
+  "status": "selection_needed"
+}

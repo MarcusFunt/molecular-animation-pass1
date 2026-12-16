@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "accession": "1AKE",
+  "retrieved_at": "2026-12-16T15:12:32.802475+00:00",
+  "status": "partial",
+  "entry": {
+    "returned_id": "1AKE",
+    "title": "STRUCTURE OF THE COMPLEX BETWEEN ADENYLATE KINASE FROM ESCHERICHIA COLI AND THE INHIBITOR AP5A REFINED AT 1.9 ANGSTROMS RESOLUTION: A MODEL FOR A CATALYTIC TRANSITION STATE",
+    "methods": [
+      "X-RAY DIFFRACTION"
+    ],
+    "resolution_angstrom": [
+      2.0
+    ],
+    "resolution_applicable": true,
+    "citation": {
+      "title": "Structure of the complex between adenylate kinase from Escherichia coli and the inhibitor Ap5A refined at 1.9 A resolution. A model for a catalytic transition state.",
+      "rcsb_journal_abbrev": "J Mol Biol",
+      "year": 1992,
+      "pdbx_database_id_DOI": "10.1016/0022-2836(92)90582-5"
+    },
+    "revision": {
+      "deposit_date": "1991-11-08T00:00:00Z",
+      "initial_release_date": "1994-01-31T00:00:00Z",
+      "revision_date": "2024-12-25T00:00:00Z"
+    }
+  },
+  "polymer_entities": [
+    {
+      "entity_id": "1",
+      "description": "ADENYLATE KINASE",
+      "polymer_type": "polypeptide(L)",
+      "sequence": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+      "sequence_length": 214,
+      "asymmetric_unit_copy_count": 2,
+      "label_asym_ids": [
+        "A",
+        "B"
+      ],
+      "author_asym_ids": [
+        "A",
+        "B"
+      ],
+      "organisms": [
+        {
+          "name": "Escherichia coli",
+          "taxonomy_id": 562
+        }
+      ],
+      "uniprot": [
+        "P69441"
+      ]
+    }
+  ],
+  "nonpolymer_entities": [
+    {
+      "entity_id": "2",
+      "component_id": "AP5",
+      "description": "BIS(ADENOSINE)-5'-PENTAPHOSPHATE",
+      "asymmetric_unit_copy_count": 2,
+      "label_asym_ids": [
+        "C",
+        "D"
+      ],
+      "author_asym_ids": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "branched_entities": [],
+  "assemblies": [
+    {
+      "assembly_id": "1",
+      "polymer_instance_count": 1,
+      "nonpolymer_instance_count": 1,
+      "composition": "homomeric protein",
+      "oligomeric_details": "monomeric",
+      "oligomeric_count": 1,
+      "generators": [
+        {
+          "assembly_id": "1",
+          "oper_expression": "1",
+          "asym_id_list": [
+            "A",
+            "C",
+            "E"
+          ]
+        }
+      ],
+      "entity_copy_counts": null,
+      "known_entity_copy_counts": {
+        "1": 1,
+        "2": 1
+      },
+      "polymer_entity_copy_counts": {
+        "1": 1
+      },
+      "unresolved_generator_chains": [
+        "E"
+      ]
+    },
+    {
+      "assembly_id": "2",
+      "polymer_instance_count": 1,
+      "nonpolymer_instance_count": 1,
+      "composition": "homomeric protein",
+      "oligomeric_details": "monomeric",
+      "oligomeric_count": 1,
+      "generators": [
+        {
+          "assembly_id": "2",
+          "oper_expression": "1",
+          "asym_id_list": [
+            "B",
+            "D",
+            "F"
+          ]
+        }
+      ],
+      "entity_copy_counts": null,
+      "known_entity_copy_counts": {
+        "1": 1,
+        "2": 1
+      },
+      "polymer_entity_copy_counts": {
+        "1": 1
+      },
+      "unresolved_generator_chains": [
+        "F"
+      ]
+    }
+  ],
+  "unavailable_fields": [
+    "assembly 1 entity copy counts",
+    "assembly 2 entity copy counts"
+  ],
+  "errors": [],
+  "provenance": {
+    "url": "https://data.rcsb.org/graphql",
+    "retrieved_at": "2026-12-16T15:12:32.802475+00:00",
+    "raw_sha256": "64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84",
+    "raw_relative_path": "candidates/raw/64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84.json",
+    "request_sha256": "941d41f00a5cbb04aae20b273a874939828428772082e631a0c9f595be0eb603",
+    "request_ids": [
+      "4AKE",
+      "1AKE",
+      "4HHB"
+    ]
+  },
+  "canonical_accession": "pdb_00001ake",
+  "record_sha256": "b2e0172cef7bf1148339a2aae3d68c2b5107e7add7b5f4811348869fc89854a8"
+}

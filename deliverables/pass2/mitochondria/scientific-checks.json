@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "shot_id": "mitochondria",
+  "scene_spec_sha256": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "contact_screens": {},
+  "mechanism_screens": {
+    "opposed_proton_paths": {
+      "passed": true,
+      "pump_displacement_angstrom": [
+        0.0,
+        0.0,
+        -76.0
+      ],
+      "return_displacement_angstrom": [
+        0.0,
+        0.0,
+        76.0
+      ]
+    },
+    "membrane_context": {
+      "passed": true
+    },
+    "visible_flow_guides": {
+      "passed": true,
+      "guides": {
+        "pump_0": true,
+        "pump_1": true,
+        "pump_2": true,
+        "return": true
+      },
+      "front_structure_y_angstrom": -83.35187910082094,
+      "minimum_foreground_offset_angstrom": 5
+    }
+  },
+  "object_count": 4,
+  "controller_count": 1,
+  "limits": [
+    "Distances use smoothed backbone display traces, not atomic contacts or force fields.",
+    "Passing structural checks does not establish a biological mechanism."
+  ]
+}

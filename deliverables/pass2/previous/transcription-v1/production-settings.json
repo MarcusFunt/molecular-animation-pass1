@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
+  "profile": {
+    "engine": "CYCLES",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "samples": 32,
+    "device": "OPTIX",
+    "master_exr": true
+  },
+  "video_sha256": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
+  "render_identity": "dda2f12c274afbd9ce56a5a6957ca18574c2cd27ae3c5d3e687031af45ec2a83",
+  "resources": {
+    "resource_preflight": {
+      "schema_version": 1,
+      "estimated_output_bytes": 4120657919,
+      "free_disk_bytes": 307732766720,
+      "max_output_gib": 20,
+      "min_free_gib": 2,
+      "min_free_vram_mib": 512,
+      "memory": {
+        "total_bytes": 34116288512,
+        "available_bytes": 12372598784
+      },
+      "nvidia_gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3060",
+          "total_mib": 12288,
+          "free_mib": 1923,
+          "driver": "610.88"
+        }
+      ],
+      "logical_cpus": 20
+    },
+    "system_gpu_peak_used_mib": {
+      "NVIDIA GeForce RTX 3060": 11349
+    },
+    "gpu_measurement": "system wide nvidia-smi; includes other processes",
+    "runtime_budget": {
+      "limits": {
+        "max_output_gib": 20,
+        "min_free_gib": 2,
+        "min_free_ram_mib": 512,
+        "min_runtime_vram_mib": 128
+      },
+      "samples": 67,
+      "min_free_disk_bytes": 306395025408,
+      "min_available_ram_mib": 6495.2578125,
+      "min_free_vram_mib": 989,
+      "max_output_bytes": 549058820,
+      "gpu_scope": "system wide; includes other processes"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "prepared_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-relocated-v2\\prepared.json",
+  "prepared_sha256": "14b06a274f12d75aedd0629b7f54891a542538a2e35364fa537534fb646a8866",
+  "scene_path": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-relocated-v2\\scene.blend",
+  "scene_sha256": "cd8f03f91ab29906459e0f48bb57ef7ac8e8bf940c64d0155c1c1b19f813864e",
+  "frames": [
+    1,
+    12,
+    24
+  ],
+  "tolerance_scene_units": 1e-05
+}

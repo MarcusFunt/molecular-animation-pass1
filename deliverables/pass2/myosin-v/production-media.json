@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "sha256": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
+  "frame_identity": "3a5c0f76f9bfcce80c88aab58d1f5a30d4c78c2f0f0d9a86b0abc5400420adea",
+  "frame_count": 144,
+  "fps": "24/1",
+  "duration_seconds": 6.0,
+  "width": 1920,
+  "height": 1080,
+  "codec": "h264",
+  "audio_streams": 0,
+  "color": {
+    "space": "bt709",
+    "transfer": "iec61966-2-1",
+    "primaries": "bt709",
+    "range": "tv"
+  },
+  "decoded_without_error": true
+}

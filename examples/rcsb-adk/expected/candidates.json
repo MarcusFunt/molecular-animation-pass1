@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1AKE",
+    "molecule": "ADENYLATE KINASE",
+    "organism": "Escherichia coli",
+    "mechanism": "domain motion"
+  },
+  {
+    "id": "4AKE",
+    "molecule": "ADENYLATE KINASE",
+    "organism": "Escherichia coli",
+    "mechanism": "domain motion"
+  }
+]

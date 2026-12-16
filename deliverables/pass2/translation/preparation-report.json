@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "shot_id": "translation",
+  "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+  "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
+  "software": {
+    "numpy": "2.4.6",
+    "biopython": "1.88"
+  },
+  "sources": [
+    {
+      "accession": "7ST6",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/7ST6-assembly1.cif",
+      "sha256": "636989f229a62df828d72169dd69704891b6ef3808801865fa842e9c643dbcb8",
+      "metadata": {
+        "title": [
+          "Pre translocation, non-rotated 70S ribosome (Structure I)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Time-resolved cryo-EM visualizes ribosomal translocation with EF-G and GTP."
+        ],
+        "citation_doi": [
+          "10.1038/s41467-021-27415-0"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    {
+      "accession": "7ST2",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/7ST2-assembly1.cif",
+      "sha256": "d019177d56712f8d1c0ea3acbc2f198a48cc9765609e46716c3a2902041742d3",
+      "metadata": {
+        "title": [
+          "Post translocation, non-rotated 70S ribosome with EF-G dissociated (Structure VII)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Time-resolved cryo-EM visualizes ribosomal translocation with EF-G and GTP."
+        ],
+        "citation_doi": [
+          "10.1038/s41467-021-27415-0"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  ],
+  "analysis": {
+    "ribosome_fit": {
+      "rotation_row_vector": [
+        [
+          -0.5126354176108926,
+          0.25857655268072677,
+          0.8187448290002548
+        ],
+        [
+          0.17985256213978573,
+          0.9647580474816356,
+          -0.1920806229456179
+        ],
+        [
+          -0.8395582079300161,
+          0.04878602487570928,
+          -0.5410748000731197
+        ]
+      ],
+      "translation_angstrom": [
+        423.6583654869884,
+        -56.62159857798673,
+        168.42417752838702
+      ],
+      "fit": {
+        "sequence_alignment_pairs": 1539,
+        "retained_pairs": 1533,
+        "identity_fraction": 1.0,
+        "rmsd_angstrom": 0.7489031432130443,
+        "max_retained_residual_angstrom": 4.311314980910902,
+        "outlier_cutoff_angstrom": 5.0
+      },
+      "limitations": [
+        "Sequence-guided least-squares rigid fitting; no domain-specific mapping was inferred.",
+        "Rigid-fit quality and sequence identity do not establish state compatibility or mechanism."
+      ]
+    },
+    "moving_components": {
+      "fmet": {
+        "pre_chain": "KA",
+        "post_chain": "D",
+        "matched": 77,
+        "rigid_rmsd_angstrom": 3.2203961364948968,
+        "pivot_angstrom": [
+          232.70493506493509,
+          178.76353246753249,
+          191.73267532467537
+        ],
+        "translation_angstrom": [
+          -5.930769401793697,
+          -37.68670965692519,
+          4.0976869783904135
+        ],
+        "rotation_degrees": [
+          43.91755606413841,
+          1.2931145510598068,
+          -12.397538900584074
+        ]
+      },
+      "pro": {
+        "pre_chain": "D",
+        "post_chain": "LA",
+        "matched": 77,
+        "rigid_rmsd_angstrom": 1.7929707564810125,
+        "pivot_angstrom": [
+          236.2417142857142,
+          205.60748051948056,
+          180.100038961039
+        ],
+        "translation_angstrom": [
+          -3.5917358075830634,
+          -27.02593830876927,
+          11.616690068814506
+        ],
+        "rotation_degrees": [
+          20.134957643061252,
+          -6.219194718091153,
+          -29.20062212207068
+        ]
+      },
+      "mrna": {
+        "pre_chain": "JA",
+        "post_chain": "KA",
+        "matched": 18,
+        "rigid_rmsd_angstrom": 6.525338647492483,
+        "pivot_angstrom": [
+          224.92583333333332,
+          155.25077777777778,
+          145.59344444444446
+        ],
+        "translation_angstrom": [
+          -1.7309079007919195,
+          -7.458213149638908,
+          2.141568246779883
+        ],
+        "rotation_degrees": [
+          17.18834472418756,
+          4.561622019314615,
+          2.021310427935212
+        ]
+      }
+    },
+    "limits": [
+      "The two E. coli structures supply pre and post translocation endpoints.",
+      "Pre KA fMet moves P to E; pre D Pro moves A to P. The extra pre E fMet is omitted.",
+      "The ribosome is held fixed after 16S alignment; tRNA and mRNA travel on rigid display paths.",
+      "Foreground rRNA and protein traces are cut away to reveal the moving tRNAs and mRNA.",
+      "The growing peptide marker is schematic; chemistry, exit tunnel and ribosome rotation are omitted."
+    ]
+  }
+}

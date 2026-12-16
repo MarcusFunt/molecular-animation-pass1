@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "adk-modeled-path-pilot",
+  "learning_goal": "Inspect a modeled AdK conformational transition",
+  "asset_ids": [
+    "4AKE",
+    "1AKE",
+    "adk_path"
+  ],
+  "motion_id": "9bf76a12f369f90ed9d577ebfcc51a98bb1aeba53e75909981f796b3c0361ac9",
+  "camera": {
+    "type": "orthographic",
+    "placement": "automatic fixed view from all modeled coordinates"
+  },
+  "frame_start": 1,
+  "frame_end": 24,
+  "fps": 24,
+  "review_requirements": [
+    "scientific",
+    "visual"
+  ],
+  "created_at": "2026-12-15T23:12:10.232475+00:00"
+}

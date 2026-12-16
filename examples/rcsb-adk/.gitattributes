@@ -1,0 +1,6 @@
+*.json text eol=lf
+*.md text eol=lf
+*.body -text -diff
+*.cif -text -diff
+*.gz -text -diff
+**/raw/** -text -diff

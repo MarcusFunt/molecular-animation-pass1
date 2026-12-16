@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": "interrupt",
+  "operation": "render",
+  "input_manifest": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\frames\\manifest-interrupt.json",
+  "output_dir": "D:\\projects\\molecular-animation\\bioadk-pass2\\pass2_outputs\\adk-recovery-v2\\frames",
+  "required_artifacts": [
+    "interrupt.json"
+  ],
+  "profile_id": "native-workbench-1"
+}

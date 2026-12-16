@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "shot_id": "mitochondria",
+  "scene_spec_sha256": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+  "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
+  "software": {
+    "numpy": "2.4.6",
+    "biopython": "1.88"
+  },
+  "sources": [
+    {
+      "accession": "5GUP",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/5GUP-assembly1.cif",
+      "sha256": "66b3c361716e9b05ee19b2f8b05fb8df9480ad02e68f125018f52e4383afeef0",
+      "metadata": {
+        "title": [
+          "Cryo-EM structure of mammalian respiratory supercomplex I1III2IV1"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of Mammalian Respiratory Supercomplex I1III2IV1"
+        ],
+        "citation_doi": [
+          "10.1016/j.cell.2016.11.012"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    {
+      "accession": "8H9T",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/8H9T-assembly1.cif",
+      "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+      "metadata": {
+        "title": [
+          "Human ATP synthase state 2 (combined)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of the human ATP synthase."
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2023.04.029"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  ],
+  "analysis": {
+    "membrane_normal_source_coordinates": [
+      0.004279677104893705,
+      -0.022680909594734563,
+      0.999733594866069
+    ],
+    "membrane_plane_center_angstrom": [
+      258.2111301725589,
+      242.39866680793818,
+      245.73857640770882
+    ],
+    "membrane_subunits": [
+      "IA",
+      "JA",
+      "KA",
+      "LA",
+      "MA",
+      "QA",
+      "RA",
+      "WA",
+      "HB",
+      "UB",
+      "WB"
+    ],
+    "groups": {
+      "complex_i": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "AA",
+        "BA",
+        "CA",
+        "DA",
+        "EA",
+        "FA",
+        "GA",
+        "HA",
+        "IA",
+        "JA",
+        "KA",
+        "LA",
+        "MA",
+        "NA",
+        "OA",
+        "PA",
+        "QA",
+        "RA",
+        "SA",
+        "TA"
+      ],
+      "complex_iii": [
+        "UA",
+        "VA",
+        "WA",
+        "XA",
+        "YA",
+        "ZA",
+        "AB",
+        "BB",
+        "CB",
+        "DB",
+        "EB",
+        "FB",
+        "GB",
+        "HB",
+        "IB",
+        "JB",
+        "KB",
+        "LB",
+        "MB",
+        "NB",
+        "OB",
+        "PB"
+      ],
+      "complex_iv": [
+        "A",
+        "QB",
+        "RB",
+        "SB",
+        "TB",
+        "UB",
+        "VB",
+        "WB",
+        "XB",
+        "YB",
+        "ZB",
+        "AC",
+        "BC"
+      ]
+    },
+    "atp_translation_angstrom": [
+      290.21984601053236,
+      0,
+      0
+    ],
+    "limits": [
+      "5GUP provides a respiratory supercomplex; 8H9T supplies a separate ATP synthase.",
+      "The assemblies are placed side by side for illustration; their relative placement is not observed.",
+      "The membrane plane is estimated from selected membrane subunit centroids. Proton guides are schematic and offset toward the camera.",
+      "This composite does not establish species matched organization, density or a proton transfer rate."
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "shot_id": "translation",
+  "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "contact_screens": {},
+  "mechanism_screens": {
+    "pre_site_identities": {
+      "passed": true,
+      "expected": {
+        "fmet": "KA",
+        "pro": "D",
+        "mrna": "JA"
+      }
+    },
+    "translocation": {
+      "passed": true,
+      "shift_angstrom": {
+        "fmet": 38.369951121098666,
+        "pro": 29.63527283045949,
+        "mrna": 7.950301887481158
+      }
+    }
+  },
+  "object_count": 7,
+  "controller_count": 1,
+  "limits": [
+    "Distances use smoothed backbone display traces, not atomic contacts or force fields.",
+    "Passing structural checks does not establish a biological mechanism."
+  ]
+}

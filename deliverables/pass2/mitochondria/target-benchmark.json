@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "shot_id": "mitochondria",
+  "scene_sha256": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
+  "profile": {
+    "engine": "CYCLES",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "samples": 128,
+    "device": "OPTIX",
+    "master_exr": true
+  },
+  "sample_frames": [
+    1,
+    72,
+    73,
+    74
+  ],
+  "frame_seconds": [
+    8.226234400004614,
+    8.095446799998172,
+    8.158787399996072,
+    8.32275180000579
+  ],
+  "warm_median_seconds": 8.158787399996072,
+  "estimated_full_seconds": 1174.8653855994344,
+  "estimated_master_and_png_bytes": 866353212.0,
+  "process_usage": {
+    "peak_working_set_bytes": 2479538176,
+    "cpu_seconds": 172.53125
+  },
+  "system_gpu_peak_used_mib": {
+    "NVIDIA GeForce RTX 3060": 11301
+  },
+  "gpu_sampling": "system wide nvidia-smi, approximately one second; includes other processes",
+  "elapsed_seconds": 35.125
+}
