@@ -26,7 +26,7 @@ For each of myosin-v, myosin-ii, atp-synthase, transcription, translation and mi
 
     $BioShot = 'myosin-v'
     & $BioScience -m bioadk.shot_validation --spec "pass2_outputs/prepared/$BioShot/scene-spec.json" --output "pass2_outputs/prepared/$BioShot/scientific-checks.json"
-    & $BioScience -m bioadk.benchmark --prepared pass2_outputs/prepared --output pass2_outputs/release --blender $BioBlender --shot $BioShot
+    & $BioScience -m bioadk.benchmark --prepared pass2_outputs/prepared --output pass2_outputs/release-clean --blender $BioBlender --shot $BioShot
 
 Compare the four ATP synthase snapshots using the pinned source hashes:
 
@@ -35,8 +35,8 @@ Compare the four ATP synthase snapshots using the pinned source hashes:
 
 Render and resume the six shots:
 
-    & $BioScience -m bioadk.release_render --prepared pass2_outputs/prepared --output pass2_outputs/release --profile visual --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
-    & $BioScience -m bioadk.release_render --prepared pass2_outputs/prepared --output pass2_outputs/release --profile candidate --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
+    & $BioScience -m bioadk.release_render --prepared pass2_outputs/prepared --output pass2_outputs/release-clean --profile visual --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
+    & $BioScience -m bioadk.release_render --prepared pass2_outputs/prepared --output pass2_outputs/release-clean --profile candidate --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
 
 Use `--profile target` for the 128 sample profile. The profile and scene determine the cache identity. Limits can be set with `--timeout`, `--max-output-gib`, `--min-free-gib` and `--min-free-vram-mib`. OptiX is explicit; a missing device fails the job.
 
@@ -66,7 +66,7 @@ Verify the delivered folding interpolation from its retained source:
 After the visual renders and target benchmarks, package the seven scenes and previews. Add `--production --include-masters` after both candidate render commands finish. The package checks frame and master hashes and refuses to replace changed artifacts or review records.
 
     & $BioScience -m bioadk.folding_benchmark --scene pass2_outputs/folding-look/BUILD_ID/scene.blend --output pass2_outputs/folding-bench --blender $BioBlender
-    & $BioScience -m bioadk.package_release --prepared pass2_outputs/prepared --release pass2_outputs/release --folding pass2_outputs/folding-new --folding-look pass2_outputs/folding-look --folding-benchmark pass2_outputs/folding-bench/benchmark.json --output deliverables/pass2 --production --include-masters
+    & $BioScience -m bioadk.package_release --prepared pass2_outputs/prepared --release pass2_outputs/release-clean --folding pass2_outputs/folding-new --folding-look pass2_outputs/folding-look --folding-benchmark pass2_outputs/folding-bench/benchmark.json --output deliverables/pass2-new --production --include-masters
     .\.venv\Scripts\python.exe -m bioadk.release_status --verify-masters
     .\.venv\Scripts\python.exe -m bioadk.invalidation_check --output pass2_outputs/invalidation.json
     .\.venv\Scripts\python.exe -m bioadk.playback_screen --ffmpeg $BioFfmpeg --output pass2_outputs/playback-screen.json
@@ -74,6 +74,8 @@ After the visual renders and target benchmarks, package the seven scenes and pre
 The playback screen decodes each production video and flags long spans of little pixel change and abrupt transitions for inspection. Deliberate dwells and subtle motion can trigger flags; the screen does not grant visual approval.
 
 Use the directory containing the folding look's `build.json` in place of `BUILD_ID`. The package copies linear EXRs to each shot's `masters` directory and records their hashes. Git LFS stores these files. Run `git lfs pull` after cloning, and `git lfs push origin bioadk-pass2` before pushing the branch. Review each exact video and record scientific and visual decisions separately before owner acceptance.
+
+Use a new release cache and output directory for a full rebuild. The retained development cache includes earlier scene revisions, which can make a scene lookup ambiguous. See the [shape state review](SHAPE_STATE_REVIEW.md) for the corrected scenes.
 
 For each completed human review, record the reviewer, decision and observations with a unique revision. For example:
 
