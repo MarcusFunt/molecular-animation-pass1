@@ -14,6 +14,16 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def latest_production_review(folder, kind, video_hash):
+    reviews = []
+    for path in folder.glob(f"production-{kind}-review*.json"):
+        review = read(path)
+        if review["artifact_hash"] != video_hash or review["review_type"] != kind:
+            raise ValueError(f"production review hash mismatch: {path.name}")
+        reviews.append((review,path))
+    return max(reviews,key=lambda item:datetime.fromisoformat(item[0]["created_at"])) if reviews else None
+
+
 def summarize(root, *, verify_masters=False):
     root = Path(root)
     shots = []
@@ -71,15 +81,9 @@ def summarize(root, *, verify_masters=False):
                         raise ValueError(f"{shot}: master hash mismatch: {master.name}")
                 row["master_storage"] = "Git LFS verified" if verify_masters else "Git LFS size checked"
             for kind in ("scientific","visual"):
-                reviews = []
-                for review_path in folder.glob(f"production-{kind}-review*.json"):
-                    review = read(review_path)
-                    if review["artifact_hash"] != video_hash or review["review_type"] != kind:
-                        raise ValueError(f"{shot}: production review hash mismatch")
-                    reviews.append(review)
-                if reviews:
-                    latest = max(reviews,key=lambda r:datetime.fromisoformat(r["created_at"]))
-                    row[kind+"_production_review"] = latest["decision"]
+                latest = latest_production_review(folder,kind,video_hash)
+                if latest:
+                    row[kind+"_production_review"] = latest[0]["decision"]
         shots.append(row)
     return {"schema_version": 1, "scope": "full Pass 2", "owner_acceptance": "unreviewed",
             "scope_exception": "none", "shots": shots}
@@ -90,8 +94,13 @@ def main(argv=None):
     parser.add_argument("--root", default="deliverables/pass2")
     parser.add_argument("--output", default="docs/pass2/shot-status.json")
     parser.add_argument("--verify-masters",action="store_true",help="hash every packaged EXR")
+    parser.add_argument("--owner-decision",help="apply an explicit owner decision if its release identity is current")
     args = parser.parse_args(argv)
-    atomic_json(args.output, summarize(args.root,verify_masters=args.verify_masters))
+    status = summarize(args.root,verify_masters=args.verify_masters)
+    if args.owner_decision:
+        from .owner_decision import check_decision
+        status["owner_acceptance"] = check_decision(args.root,args.owner_decision)["decision"]
+    atomic_json(args.output,status)
 
 
 if __name__ == "__main__":

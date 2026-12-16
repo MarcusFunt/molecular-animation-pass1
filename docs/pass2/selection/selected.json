@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "input_identity": "08c74c42a9c6f9710b3a604a3a4f0c15d883d286c093b5c47b48be0a413bb4d3",
+  "inputs": {
+    "intent": {
+      "molecule": "ATP synthase",
+      "organism": "Homo sapiens",
+      "mechanism": "rotary coupling"
+    },
+    "candidates": [
+      {
+        "id": "8H9S",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      },
+      {
+        "id": "8H9T",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      },
+      {
+        "id": "8H9U",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      },
+      {
+        "id": "8H9V",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      }
+    ],
+    "source_sha256": {
+      "8H9S": "a1a6f67345dc77f4c5003246e2542c2c4fb4b5339661830b451726aca24dd6aa",
+      "8H9T": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+      "8H9U": "760315be56d31d9771b184619b5e5b9d355504044904beb3daba13823e132e8e",
+      "8H9V": "ce15d7287245bd950be7334aa30f50e7af110023d452dc07a8d7758074cc15e1"
+    },
+    "comparison_sha256": "0b198b969c0b8cb018bb774bed4b6c4a079ae9d1b88bb59e7a9eab7ca1d832c2"
+  },
+  "comparison": {
+    "status": "selection_needed",
+    "candidates": [
+      {
+        "id": "8H9S",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      },
+      {
+        "id": "8H9T",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      },
+      {
+        "id": "8H9U",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      },
+      {
+        "id": "8H9V",
+        "molecule": "ATP synthase",
+        "organism": "Homo sapiens",
+        "mechanism": "rotary coupling"
+      }
+    ],
+    "reasons": [
+      "Multiple candidates meet the supplied constraints."
+    ]
+  },
+  "decision": {
+    "candidate_id": "8H9T",
+    "reason": "Use the state 2 assembly as a single structural reference; the other snapshots remain comparison evidence.",
+    "reviewer": "Codex preliminary source selection",
+    "created_at": "2026-12-16T08:26:11.345683+00:00"
+  },
+  "status": "selected"
+}

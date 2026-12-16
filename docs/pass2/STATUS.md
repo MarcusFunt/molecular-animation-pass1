@@ -4,6 +4,8 @@ The seven primary scenes, source preparation, motion controllers and previews ar
 
 The [invalidation report](../../manifests/pass2-invalidation.json) exercises camera and chain mapping changes using each structural shot. The [ATP state comparison](ATP_SYNTHASE_STATES.md) was reproduced with an identical output hash.
 
+A [fresh science environment](../../manifests/pass2-clean-environment.json) reproduced the six structural scene specifications from the cached, pinned inputs and completed the AdK pilot. The [selection example](SELECTION.md) records an ambiguous request and a resolved choice.
+
 | Shot | Technical evidence | Review limitations |
 |---|---|---|
 | Myosin V | Two cycles; translated seam and coarse binding proximity pass | Dimer linkage and kinetics are modeled or omitted |

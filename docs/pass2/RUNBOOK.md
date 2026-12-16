@@ -31,6 +31,7 @@ For each of myosin-v, myosin-ii, atp-synthase, transcription, translation and mi
 Compare the four ATP synthase snapshots using the pinned source hashes:
 
     & $BioScience -m bioadk.atp_states --cache pass2_outputs/pdb-cache --output pass2_outputs/atp-states.json --download
+    & $BioScience -m bioadk.atp_comparison_preview --cache pass2_outputs/pdb-cache --comparison pass2_outputs/atp-states.json --output pass2_outputs/atp-states.png
 
 Render and resume the six shots:
 
@@ -70,6 +71,8 @@ For each completed human review, record the reviewer, decision and observations 
     .\.venv\Scripts\python.exe -m bioadk.production_review --shot myosin-v --type scientific --reviewer 'Reviewer name' --revision review-1 --decision approved --observation 'Reviewed the source mapping and complete shot.'
 
 Use `--type visual` for playback review and `--decision 'needs work'` with `--unresolved` for findings. Existing records are preserved. Run `bioadk.release_status` after recording decisions.
+
+After every production shot has approved scientific and visual reviews, the owner can record a decision with `python -m bioadk.owner_decision --owner NAME --decision accepted --note TEXT --output NEW.json`. Apply it with `python -m bioadk.release_status --owner-decision NEW.json`. Changes to the reviewed artifacts or decisions invalidate that owner record.
 
 ## Recovery
 

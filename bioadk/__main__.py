@@ -19,6 +19,12 @@ def main(argv=None):
     select = sub.add_parser("select", help="compare supplied candidates against structured intent")
     select.add_argument("intent")
     select.add_argument("candidates")
+    select.add_argument("--record",help="write a new comparison and selection record")
+    select.add_argument("--source-lock",help="JSON with candidate IDs and source SHA-256 hashes")
+    select.add_argument("--comparison",help="candidate comparison image")
+    select.add_argument("--choose",help="explicit candidate ID after resolving intent")
+    select.add_argument("--reason")
+    select.add_argument("--reviewer")
     prepare = sub.add_parser("prepare-transition", help="prepare a modeled multi-model PDB path")
     prepare.add_argument("source")
     prepare.add_argument("--chain", required=True)
@@ -63,8 +69,16 @@ def main(argv=None):
         if args.command == "validate":
             result = api.validate_file(args.kind, args.path)
         elif args.command == "select":
-            result = api.select_candidates(json.loads(Path(args.intent).read_text(encoding="utf-8")),
-                                           json.loads(Path(args.candidates).read_text(encoding="utf-8")))
+            intent = json.loads(Path(args.intent).read_text(encoding="utf-8"))
+            candidates = json.loads(Path(args.candidates).read_text(encoding="utf-8"))
+            if args.record:
+                from .selection import record_selection
+                result = record_selection(intent,candidates,args.record,source_lock=args.source_lock,
+                    comparison=args.comparison,choice=args.choose,reason=args.reason,reviewer=args.reviewer)
+            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer)):
+                raise ValueError("selection evidence and decisions require --record")
+            else:
+                result = api.select_candidates(intent,candidates)
         elif args.command == "prepare-transition":
             output = Path(args.output).resolve()
             if output.exists():

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-v-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "60fe95561a91c4e7f1c4c291e2b6efb36fb705e11b36fc77fb5477dc238d3878",
+  "decision": "needs work",
+  "observations": [
+    "The 7PLT and 7PMD templates constrain the illustrated two-head gait on the actin track; sampled frames show alternating heads.",
+    "The dimer linkage and kinetics are omitted. The proximity check is coarse."
+  ],
+  "unresolved_issues": [
+    "Qualified scientific review of the exact production video remains pending."
+  ],
+  "created_at": "2026-12-16T08:29:52.087777+00:00"
+}

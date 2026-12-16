@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "shots": {
+    "myosin-v": {
+      "left": {
+        "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "6C1D",
+            "1",
+            "ff9ce9221fa2ed6597e385588ec6de67e633b61c89fc9f45b3c9aae92f930a1c"
+          ],
+          [
+            "7PLT",
+            "1",
+            "5db94d7d84ab12b5436d81876d2e074a5cc4223c7169dc84107a5dc191507699"
+          ],
+          [
+            "7PMD",
+            "1",
+            "fbfb2b32a83ecb8f4114da9eb0f25b7af4c3ee373db9fc209aad2e081ad163e8"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "right": {
+        "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "6C1D",
+            "1",
+            "ff9ce9221fa2ed6597e385588ec6de67e633b61c89fc9f45b3c9aae92f930a1c"
+          ],
+          [
+            "7PLT",
+            "1",
+            "5db94d7d84ab12b5436d81876d2e074a5cc4223c7169dc84107a5dc191507699"
+          ],
+          [
+            "7PMD",
+            "1",
+            "fbfb2b32a83ecb8f4114da9eb0f25b7af4c3ee373db9fc209aad2e081ad163e8"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "passed": true
+    },
+    "myosin-ii": {
+      "left": {
+        "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "8EFH",
+            "1",
+            "f9df55884c5da77bf155f6eee5dd94a391e8851a4a58dfdf463a79d81dc12fed"
+          ],
+          [
+            "9I8P",
+            "",
+            "a67db3f2658d785dbd6f2d515d9e17d9ec3a61413c0b96a71c5219473c991322"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "right": {
+        "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "8EFH",
+            "1",
+            "f9df55884c5da77bf155f6eee5dd94a391e8851a4a58dfdf463a79d81dc12fed"
+          ],
+          [
+            "9I8P",
+            "",
+            "a67db3f2658d785dbd6f2d515d9e17d9ec3a61413c0b96a71c5219473c991322"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "passed": true
+    },
+    "atp-synthase": {
+      "left": {
+        "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "8H9T",
+            "1",
+            "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "right": {
+        "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "8H9T",
+            "1",
+            "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "passed": true
+    },
+    "transcription": {
+      "left": {
+        "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "1Y77",
+            "1",
+            "d3407afca8acd086a8750bbe0ac471394cd65fad5f90b477d32941b5f82d2795"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "right": {
+        "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "1Y77",
+            "1",
+            "d3407afca8acd086a8750bbe0ac471394cd65fad5f90b477d32941b5f82d2795"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "passed": true
+    },
+    "translation": {
+      "left": {
+        "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "7ST2",
+            "1",
+            "d019177d56712f8d1c0ea3acbc2f198a48cc9765609e46716c3a2902041742d3"
+          ],
+          [
+            "7ST6",
+            "1",
+            "636989f229a62df828d72169dd69704891b6ef3808801865fa842e9c643dbcb8"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "right": {
+        "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "7ST2",
+            "1",
+            "d019177d56712f8d1c0ea3acbc2f198a48cc9765609e46716c3a2902041742d3"
+          ],
+          [
+            "7ST6",
+            "1",
+            "636989f229a62df828d72169dd69704891b6ef3808801865fa842e9c643dbcb8"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "passed": true
+    },
+    "mitochondria": {
+      "left": {
+        "scene_spec_sha256": "07ea1a261d3b590318db4ccd8988b708bc2a81798c58ce2584269360ed98de2b",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "5GUP",
+            "1",
+            "66b3c361716e9b05ee19b2f8b05fb8df9480ad02e68f125018f52e4383afeef0"
+          ],
+          [
+            "8H9T",
+            "1",
+            "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "right": {
+        "scene_spec_sha256": "07ea1a261d3b590318db4ccd8988b708bc2a81798c58ce2584269360ed98de2b",
+        "report_matches": true,
+        "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+        "sources": [
+          [
+            "5GUP",
+            "1",
+            "66b3c361716e9b05ee19b2f8b05fb8df9480ad02e68f125018f52e4383afeef0"
+          ],
+          [
+            "8H9T",
+            "1",
+            "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+          ]
+        ],
+        "software": {
+          "numpy": "2.4.6",
+          "biopython": "1.88"
+        }
+      },
+      "passed": true
+    }
+  }
+}

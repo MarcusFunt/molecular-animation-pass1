@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "figure_sha256": "0b198b969c0b8cb018bb774bed4b6c4a079ae9d1b88bb59e7a9eab7ca1d832c2",
+  "comparison_sha256": "b93ca196dd33bb84498ed2a6437bbb04d81cff6d4c25c9acbab5cc7179f77a08",
+  "source_sha256": {
+    "8H9S": "a1a6f67345dc77f4c5003246e2542c2c4fb4b5339661830b451726aca24dd6aa",
+    "8H9T": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+    "8H9U": "760315be56d31d9771b184619b5e5b9d355504044904beb3daba13823e132e8e",
+    "8H9V": "ce15d7287245bd950be7334aa30f50e7af110023d452dc07a8d7758074cc15e1"
+  },
+  "matplotlib": "3.11.2",
+  "view": "fixed orthographic top and side C-alpha traces",
+  "limitations": "Snapshots share a fitted frame; the image does not establish a trajectory."
+}
