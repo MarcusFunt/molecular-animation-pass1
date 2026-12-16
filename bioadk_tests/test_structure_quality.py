@@ -46,6 +46,7 @@ class QualityTests(unittest.TestCase):
 
     def test_missing_validation_is_unverified(self):
         prepared = {"accession": "4AKE", "source_sha256": "a" * 64, "assembly": "1",
+                    "model_id": "1", "coordinate_basis": "deposited_asu_assembly_chains",
                     "chains": {"A": {"entity_id": "1", "residues": [
                         {"label_seq_id": "1", "coordinate_angstrom": [0, 0, 0]},
                         {"label_seq_id": "3", "coordinate_angstrom": [1, 0, 0]}]}}}

@@ -42,14 +42,15 @@ def _positions(chain):
 def _identifier(chain, position):
     return {"entry_id": chain.get("entry_id"), "entity_id": chain.get("entity_id"),
             "label_asym_id": chain.get("label_asym_id"), "author_asym_id": chain.get("author_asym_id"),
-            "assembly_id": chain.get("assembly_id"), "chain_instance_id": chain.get("chain_instance_id"),
+            "assembly_id": chain.get("assembly_id"), "model_id": chain.get("model_id"),
+            "chain_instance_id": chain.get("chain_instance_id"),
             **{k: position.get(k) for k in ("label_seq_id", "author_seq_id", "insertion_code",
                 "component", "letter", "observed", "coordinate_index", "altloc", "numbering_conflict")}}
 
 
 def _chain_identity(chain):
     return {k: chain.get(k) for k in ("entry_id", "entity_id", "label_asym_id",
-                                      "author_asym_id", "assembly_id", "chain_instance_id")}
+                                      "author_asym_id", "assembly_id", "model_id", "chain_instance_id")}
 
 
 def verify_mapping(record):

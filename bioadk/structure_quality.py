@@ -226,9 +226,13 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
     warnings, questions, coverage = [], [], {}
     chains = {}
     if prepared is not None:
+        from .mmcif import prepared_trace_hash
         if (normalize_pdb_id(prepared.get("accession")).canonical != identity.canonical
                 or not re.fullmatch(r"[0-9a-f]{64}", str(prepared.get("source_sha256", "")))):
             raise ValueError("prepared structure identity or source hash is invalid")
+        if not prepared.get("model_id") or prepared.get("coordinate_basis") not in (
+                "deposited_asu", "deposited_asu_assembly_chains", "archive_assembly"):
+            raise ValueError("prepared coordinate model or basis is missing")
         if requirements.get("assembly_id") is not None and prepared.get("assembly") != requirements["assembly_id"]:
             raise ValueError("prepared assembly does not match the requested assembly")
         chains = prepared.get("chains", {})
@@ -276,6 +280,11 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
         "candidate_sha256": candidate["record_sha256"], "requirements": requirements,
         "prepared_source_sha256": prepared.get("source_sha256") if prepared else None,
         "prepared_sha256": canonical_hash(prepared) if prepared else None,
+        "prepared_trace_sha256": prepared_trace_hash(prepared) if prepared else None,
+        "prepared_model_id": prepared.get("model_id") if prepared else None,
+        "prepared_assembly_id": prepared.get("assembly") if prepared else None,
+        "prepared_coordinate_basis": prepared.get("coordinate_basis") if prepared else None,
+        "prepared_chain_ids": sorted(chains),
         "criteria": {"validation": validation_criterion, "coverage": {"status": coverage_status, "chains": coverage},
             "components": {"status": component_status, "required": sorted(required_components),
                 "observed": sorted(observed_components),

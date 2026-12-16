@@ -28,7 +28,10 @@ class SelectionTests(unittest.TestCase):
         candidates = [{"id": "4AKE", **intent}]
         evidence = seal_candidate_record({"schema_version": 1, "accession": "4AKE",
             "status": "available", "assemblies": [{"assembly_id": "1"}],
+            "polymer_entities": [{"entity_id": "1", "description": "AdK", "organisms": [{"name": "E. coli"}]}],
             "provenance": {"raw_sha256": "a" * 64}})
+        evidence = seal_candidate_record({**evidence,
+            "assemblies": [{"assembly_id": "1", "polymer_entity_copy_counts": {"1": 1}}]})
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "selection.json"
             record = record_selection(intent, candidates, path, candidate_metadata=[evidence],
@@ -45,7 +48,9 @@ class SelectionTests(unittest.TestCase):
         intent = {"molecule": "AdK", "organism": "E. coli", "mechanism": "domain motion"}
         candidates = [{"id": "4AKE", **intent}]
         evidence = seal_candidate_record({"schema_version": 1, "accession": "4AKE", "status": "available",
-            "entry": {"methods": ["X-RAY DIFFRACTION"]}, "assemblies": [{"assembly_id": "1"}]})
+            "entry": {"methods": ["X-RAY DIFFRACTION"]},
+            "polymer_entities": [{"entity_id": "1", "description": "AdK", "organisms": [{"name": "E. coli"}]}],
+            "assemblies": [{"assembly_id": "1", "polymer_entity_copy_counts": {"1": 1}}]})
         first = assess_candidate(evidence, requirements={"assembly_id": "1"})
         second = assess_candidate(evidence, requirements={"assembly_id": "1", "required_chain_ids": ["A"]})
         with tempfile.TemporaryDirectory() as temp:

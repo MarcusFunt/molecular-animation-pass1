@@ -39,6 +39,12 @@ def _mapped_pairs(source_chain, target_chain, mapping):
 def align_trace(source_chain, target_chain, *, source_limit=None, target_limit=None,
                 outlier_cutoff_angstrom=5.0, residue_mapping=None):
     """Fit source trace onto target after sequence alignment; return row-vector transform."""
+    for limit in (source_limit, target_limit):
+        if limit is not None and (type(limit) is not int or limit < 1):
+            raise ValueError("fit limits must be positive integers")
+    if (type(outlier_cutoff_angstrom) not in (int, float) or not math.isfinite(outlier_cutoff_angstrom)
+            or outlier_cutoff_angstrom <= 0):
+        raise ValueError("fit outlier cutoff must be finite and positive")
     try:
         import numpy as np
     except ImportError as exc:
@@ -107,6 +113,8 @@ def align_trace(source_chain, target_chain, *, source_limit=None, target_limit=N
             if not keep[i]:
                 excluded.append({**row, "reason": "fit_outlier"})
         result.update({"mapping_sha256": residue_mapping["mapping_sha256"],
+                       "fit_parameters": {"source_limit": source_limit, "target_limit": target_limit,
+                                          "outlier_cutoff_angstrom": outlier_cutoff_angstrom},
                        "pair_residuals": details, "excluded_pairs": excluded})
     return result
 

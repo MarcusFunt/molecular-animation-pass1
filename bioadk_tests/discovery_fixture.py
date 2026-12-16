@@ -55,8 +55,9 @@ def fixture(root):
     for accession in ("4AKE", "1AKE"):
         record = seal_candidate_record({"schema_version": 1, "accession": accession, "status": "available",
             "retrieved_at": "2026-12-16T00:00:00+00:00", "entry": {"methods": ["X-RAY DIFFRACTION"]},
-            "polymer_entities": [{"entity_id": "1", "label_asym_ids": ["A"]}],
-            "assemblies": [{"assembly_id": "1"}]})
+            "polymer_entities": [{"entity_id": "1", "label_asym_ids": ["A"],
+                "description": "Synthetic", "organisms": [{"name": "Example organism"}]}],
+            "assemblies": [{"assembly_id": "1", "polymer_entity_copy_counts": {"1": 1}}]})
         candidates.append(record)
         path = root / (accession + ".cif")
         path.write_text(CIF.replace("4AKE", accession), encoding="utf-8")

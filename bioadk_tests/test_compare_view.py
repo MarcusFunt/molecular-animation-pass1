@@ -59,7 +59,7 @@ class ComparisonTests(unittest.TestCase):
             root = Path(temp)
             metadata, sources = fixture(root)
             build_comparison(metadata, root / "comparison", view_options={"sources": sources})
-            intent = {"molecule": "AdK", "organism": "E. coli", "mechanism": "domain motion"}
+            intent = {"molecule": "Synthetic", "organism": "Example organism", "mechanism": "domain motion"}
             candidates = [{"id": m["accession"], **intent} for m in metadata]
             comparison = root / "comparison" / "comparison.json"
             decision = record_selection(intent, candidates, root / "selection.json",
@@ -85,15 +85,13 @@ class ComparisonTests(unittest.TestCase):
                    "rotation_row_vector": [[0, 1, 0], [-1, 0, 0], [0, 0, 1]],
                    "translation_angstrom": [1, 2, 3]}
             manifest = build_comparison(metadata, root / "comparison", view_options={"sources": sources,
-                "mappings": [mapping], "fits": {"4AKE": {"reference_accession": "1AKE", "fit": fit}}})
+                "mappings": [mapping]})
             candidate = manifest["candidates"][0]
             self.assertEqual(candidate["annotations"][1]["visibility"], "unobserved")
-            self.assertEqual(candidate["fit_transform"]["rotation"], [0, 1, 0, -1, 0, 0, 0, 0, 1])
             self.assertEqual(manifest["mapping_sha256"], [mapping["mapping_sha256"]])
             scene = json.loads((root / "comparison" / candidate["scene"]).read_text(encoding="utf-8"))
             self.assertNotIn("Missing backbone", json.dumps(scene))
-            fit["rotation_row_vector"][0][0] = 4
-            with self.assertRaisesRegex(ValueError, "rotation"):
+            with self.assertRaisesRegex(ValueError, "operator|fit"):
                 build_comparison(metadata, root / "bad", view_options={"sources": sources, "mappings": [mapping],
                     "fits": {"4AKE": {"reference_accession": "1AKE", "fit": fit}}})
 

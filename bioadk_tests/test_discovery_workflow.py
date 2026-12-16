@@ -79,11 +79,14 @@ class DiscoveryWorkflowTests(unittest.TestCase):
                 self.assertEqual(metadata, offline)
                 self.assertEqual(validations, cached_validations)
                 self.assertEqual(refs, cached_refs)
-                prepared = {a: prepare_mmcif(sources[a]["coordinate"]["path"], accession=a)
+                prepared = {a: prepare_mmcif(sources[a]["coordinate"]["path"], accession=a,
+                                             assembly="1", assembly_from_deposited=True)
                             for a in hits["candidate_ids"]}
                 assessments = [assess_candidate(m, prepared[m["accession"]], v,
                     requirements={"required_chain_ids": ["A"]}) for m, v in zip(offline, cached_validations)]
-                left, right = (prepared[a]["chains"]["A"] for a in hits["candidate_ids"])
+                mapping_chains = {a: prepare_mmcif(sources[a]["coordinate"]["path"], accession=a)["chains"]["A"]
+                                  for a in hits["candidate_ids"]}
+                left, right = (mapping_chains[a] for a in hits["candidate_ids"])
                 mapping = map_residues(left, right, reference_mapping={"source": cached_refs[0], "target": cached_refs[1]})
                 self.assertEqual(mapping["coverage"]["observed_in_both"], 3)
                 options = {"sources": sources, "mappings": [mapping]}
@@ -91,7 +94,7 @@ class DiscoveryWorkflowTests(unittest.TestCase):
                 second = build_comparison(offline, root / "second", view_options=options)
                 self.assertEqual(first, second)
                 self.assertTrue(verify_comparison(first, directory=root / "first"))
-                intent = {"molecule": "Example", "organism": "Example organism", "mechanism": "reviewed intent"}
+                intent = {"molecule": "Synthetic", "organism": "Example organism", "mechanism": "reviewed intent"}
                 candidates = [{"id": a, **intent} for a in hits["candidate_ids"]]
                 comparison = root / "first" / "comparison.json"
                 decision = record_selection(intent, candidates, root / "selection.json", candidate_metadata=offline,

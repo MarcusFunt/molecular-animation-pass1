@@ -9,7 +9,7 @@ import shutil
 import tempfile
 
 from .contracts import canonical_hash
-from .mmcif import prepare_mmcif
+from .mmcif import assembly_chain_operations, prepare_mmcif
 from .pdb_ids import normalize_pdb_id
 from .rcsb_metadata import candidate_metadata_index
 from .residue_mapping import verify_mapping
@@ -77,21 +77,25 @@ def _missing(chain_id, chain):
     return result
 
 
-def _assembly_chains(path, assembly):
+def _assembly_operations(path, assembly):
     try:
         from Bio.PDB.MMCIF2Dict import MMCIF2Dict
     except ImportError as exc:
         raise RuntimeError("comparison preparation requires Biopython") from exc
-    cif = MMCIF2Dict(str(path))
-    def values(key):
-        value = cif.get(key, [])
-        return value if isinstance(value, list) else [value]
-    ids = values("_pdbx_struct_assembly_gen.assembly_id")
-    chains = values("_pdbx_struct_assembly_gen.asym_id_list")
-    if len(ids) != len(chains):
-        raise ValueError("invalid coordinate assembly generators")
-    return {chain.strip() for aid, group in zip(ids, chains) if str(aid) == assembly
-            for chain in str(group).split(",") if chain.strip()}
+    return assembly_chain_operations(MMCIF2Dict(str(path)), assembly)
+
+
+def _fit_matches(a, b):
+    """Compare complete recomputed fit records, allowing floating-point roundoff."""
+    if type(a) is bool or type(b) is bool:
+        return type(a) is type(b) and a == b
+    if type(a) in (float, int) and type(b) in (float, int):
+        return math.isfinite(a) and math.isfinite(b) and math.isclose(a, b, rel_tol=1e-8, abs_tol=1e-6)
+    if isinstance(a, dict) and isinstance(b, dict):
+        return a.keys() == b.keys() and all(_fit_matches(a[k], b[k]) for k in a)
+    if isinstance(a, list) and isinstance(b, list):
+        return len(a) == len(b) and all(_fit_matches(x, y) for x, y in zip(a, b))
+    return type(a) is type(b) and a == b
 
 
 def _fit_transform(fit):
@@ -146,7 +150,10 @@ def _scene(record, color):
     children = list(components)
     if record.get("fit_transform"):
         children.insert(0, _node("transform", record["fit_transform"]))
-    structure = _node("structure", {"type": "assembly", "assembly_id": record["assembly_id"]}, children)
+    params = {"type": "assembly", "assembly_id": record["assembly_id"]}
+    if record["model_index"]:
+        params["model_index"] = record["model_index"]
+    structure = _node("structure", params, children)
     parse = _node("parse", {"format": "mmcif"}, [structure])
     nodes = [_node("download", {"url": "structures/" + record["coordinate_sha256"] + ".cif"}, [parse])]
     if record["camera"] is not None:
@@ -179,7 +186,7 @@ def build_comparison(candidate_records: list[dict], output_dir: Path, *, view_op
     output_dir = Path(output_dir).resolve()
     if output_dir.exists():
         raise FileExistsError(f"comparison output already exists: {output_dir}")
-    records, paths, chain_hashes = [], {}, {}
+    records, paths, chain_hashes, prepared_chains, operations = [], {}, {}, {}, {}
     for i, candidate in enumerate(candidate_records):
         accession = _id(candidate["accession"])
         if candidate.get("status") == "unavailable":
@@ -202,10 +209,18 @@ def build_comparison(candidate_records: list[dict], output_dir: Path, *, view_op
         if (not isinstance(chains, list) or not chains or any(not isinstance(c, str) or not c for c in chains)
                 or len(set(chains)) != len(chains)):
             raise ValueError(f"{accession}: provide distinct label chain IDs")
-        documented = {c for e in candidate["polymer_entities"] for c in e.get("label_asym_ids", [])}
-        if set(chains) - documented or set(chains) - _assembly_chains(path, assembly):
+        documented = {}
+        for entity in candidate["polymer_entities"]:
+            for chain in entity.get("label_asym_ids", []):
+                if chain in documented and documented[chain] != str(entity["entity_id"]):
+                    raise ValueError(f"{accession}: ambiguous metadata for label chain {chain}")
+                documented[chain] = str(entity["entity_id"])
+        chain_ops = _assembly_operations(path, assembly)
+        if set(chains) - set(documented) or set(chains) - set(chain_ops):
             raise ValueError(f"{accession}: selected chains are not documented in the chosen assembly")
-        prepared = prepare_mmcif(path, accession=accession, include_chains=chains)
+        prepared = prepare_mmcif(path, accession=accession, include_chains=chains, model=source.get("model_id"))
+        if any(prepared["chains"][chain]["entity_id"] != documented[chain] for chain in chains):
+            raise ValueError(f"{accession}: coordinate chain and metadata entity identities differ")
         timestamp = candidate.get("retrieved_at")
         if not isinstance(timestamp, str) or not timestamp:
             raise ValueError(f"{accession}: candidate retrieval time is required")
@@ -217,6 +232,8 @@ def build_comparison(candidate_records: list[dict], output_dir: Path, *, view_op
             raise ValueError(f"{accession}: invalid candidate retrieval time") from exc
         for chain in chains:
             chain_hashes[(accession, chain)] = canonical_hash(prepared["chains"][chain])
+            prepared_chains[(accession, chain)] = prepared["chains"][chain]
+            operations[(accession, chain)] = chain_ops[chain]
         annotations = []
         for annotation in source.get("annotations", []):
             if (not isinstance(annotation, dict) or set(annotation) != {"label_asym_id", "label_seq_id", "text"}
@@ -234,6 +251,9 @@ def build_comparison(candidate_records: list[dict], output_dir: Path, *, view_op
             "metadata_retrieved_at": timestamp, "coordinate_sha256": digest,
             "coordinate_source": {k: coordinate.get(k) for k in ("url", "retrieved_at")},
             "assembly_id": assembly, "chain_ids": chains, "color": PALETTE[i],
+            "model_id": prepared["model_id"], "model_index": prepared["available_model_ids"].index(prepared["model_id"]),
+            "assembly_chain_operations": {chain: chain_ops[chain] for chain in chains},
+            "annotation_scope": "label chain and residue across all assembly copies",
             "camera": _camera(cameras.get(accession)), "annotations": annotations,
             "missing_regions": [r for chain in chains for r in _missing(chain, prepared["chains"][chain])],
             "missing_region_basis": "No selected backbone coordinate in the prepared trace.",
@@ -263,7 +283,20 @@ def build_comparison(candidate_records: list[dict], output_dir: Path, *, view_op
                 or _id(mapping["source_chain"]["entry_id"]) != accession
                 or _id(mapping["target_chain"]["entry_id"]) != reference):
             raise ValueError("fit mapping must connect this candidate to its reference")
-        record.update(fit_transform=_fit_transform(fit), fit_sha256=canonical_hash(fit), fit_reference=reference)
+        keys = [(_id(mapping[side + "_chain"]["entry_id"]), mapping[side + "_chain"]["label_asym_id"])
+                for side in ("source", "target")]
+        if any(len(operations[key]) != 1 or not operations[key][0]["identity_operation"] for key in keys):
+            raise ValueError("fitted assembly chains require one verified identity operator per chain")
+        parameters = fit.get("fit_parameters")
+        if not isinstance(parameters, dict) or set(parameters) != {"source_limit", "target_limit", "outlier_cutoff_angstrom"}:
+            raise ValueError("fit parameters are missing; regenerate the fit from the mapping")
+        from .structure_mapping import align_trace
+        recomputed = align_trace(prepared_chains[keys[0]], prepared_chains[keys[1]],
+                                 residue_mapping=mapping, **parameters)
+        if not _fit_matches(fit, recomputed):
+            raise ValueError("fit does not match the pinned chains and mapping")
+        record.update(fit_transform=_fit_transform(recomputed), fit_sha256=canonical_hash(recomputed),
+                      fit_reference=reference)
 
     output_dir.parent.mkdir(parents=True, exist_ok=True)
     temporary = Path(tempfile.mkdtemp(prefix=".bioadk-comparison-", dir=output_dir.parent))

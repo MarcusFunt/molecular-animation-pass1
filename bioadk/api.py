@@ -6,6 +6,25 @@ from pathlib import Path
 from .contracts import canonical_hash, validate
 
 
+def matching_candidate_entities(candidate, metadata):
+    """Find entities supporting both supplied names on the same entity.
+
+    Archive descriptions and scientific organism names are compared literally
+    after case and whitespace normalization. Mechanism remains a review claim.
+    """
+    def normalized(value):
+        return " ".join(value.split()).casefold() if isinstance(value, str) else None
+    molecule, organism = normalized(candidate.get("molecule")), normalized(candidate.get("organism"))
+    matches = []
+    for entity in metadata.get("polymer_entities", []):
+        if not isinstance(entity, dict) or not entity.get("entity_id"):
+            continue
+        names = {normalized(o.get("name")) for o in entity.get("organisms", []) if isinstance(o, dict)}
+        if molecule and organism and normalized(entity.get("description")) == molecule and organism in names:
+            matches.append(str(entity["entity_id"]))
+    return sorted(set(matches))
+
+
 def validate_file(kind, path):
     record = json.loads(Path(path).read_text(encoding="utf-8"))
     validate(kind, record)
@@ -37,8 +56,11 @@ def select_candidates(intent, candidates, *, candidate_metadata=None):
         keys = {c["id"]: normalize_pdb_id(c["id"]).canonical for c in candidates}
         if set(keys.values()) != set(index):
             raise ValueError("metadata must cover exactly the supplied candidate entries")
+        by_id = {c["id"]: c for c in candidates}
         evidence = {candidate_id: {"record_sha256": index[key]["record_sha256"],
-                    "status": index[key]["status"]} for candidate_id, key in keys.items()}
+                    "status": index[key]["status"],
+                    "matching_entity_ids": matching_candidate_entities(by_id[candidate_id], index[key]),
+                    "mechanism_evidence_status": "review_required"} for candidate_id, key in keys.items()}
     matches = sorted((c for c in candidates if all(c[key].casefold() == value.casefold()
                       for key, value in intent.items())), key=lambda c: c["id"])
     if not matches:
@@ -50,6 +72,10 @@ def select_candidates(intent, candidates, *, candidate_metadata=None):
         reasons.append("Multiple candidates meet the supplied constraints.")
     if evidence is not None and any(evidence[c["id"]]["status"] != "available" for c in matches):
         reasons.append("Candidate metadata is incomplete or unavailable and requires review.")
+    if evidence is not None and any(not evidence[c["id"]]["matching_entity_ids"] for c in matches):
+        reasons.append("Molecule and organism are not supported by the same documented polymer entity.")
+    if evidence is not None and any(len(evidence[c["id"]]["matching_entity_ids"]) > 1 for c in matches):
+        reasons.append("Multiple polymer entities match and require an explicit entity choice.")
     if reasons:
         result = {"status": "selection_needed", "candidates": matches, "reasons": reasons}
     else:

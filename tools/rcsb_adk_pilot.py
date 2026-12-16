@@ -13,6 +13,8 @@ from bioadk.rcsb import RCSBClient
 from bioadk.rcsb_metadata import collect_candidate_metadata
 from bioadk.residue_mapping import map_residues
 from bioadk.sequence_coordinates import fetch_sequence_alignment
+from bioadk.selection import record_selection
+from bioadk.structure_quality import assess_candidate, fetch_validation
 from bioadk.structure_mapping import align_trace, transform_point
 
 
@@ -27,6 +29,7 @@ def main():
     parser.add_argument("--assets", type=Path, required=True, help="Pass 2 assets directory")
     parser.add_argument("--metadata-cache", type=Path, required=True)
     parser.add_argument("--sequence-cache", type=Path, required=True)
+    parser.add_argument("--quality-cache", type=Path, help="optional cached 4AKE validation report")
     parser.add_argument("--output", type=Path, required=True, help="new output directory")
     parser.add_argument("--molstar-package", type=Path, help="optional local Mol* 5.13.1 package")
     args = parser.parse_args()
@@ -61,12 +64,31 @@ def main():
                    "cameras": {"1AKE": camera, "4AKE": camera}}
         first = build_comparison(metadata, args.output / "comparison", view_options=options)
         second = build_comparison(metadata, args.output / "reproduced", view_options=options)
+        validation = (fetch_validation(RCSBClient(args.quality_cache), "4AKE", offline=True)
+                      if args.quality_cache else None)
+        assessments = []
+        for candidate in metadata:
+            accession = candidate["accession"]
+            prepared = prepare_mmcif(sources[accession]["coordinate"]["path"], accession=accession,
+                                     assembly="1", include_chains=["A"], assembly_from_deposited=True)
+            assessments.append(assess_candidate(candidate, prepared, validation if accession == "4AKE" else None,
+                requirements={"assembly_id": "1", "required_chain_ids": ["A"]}))
+        intent = {"molecule": "ADENYLATE KINASE", "organism": "Escherichia coli", "mechanism": "domain motion"}
+        candidates = [{"id": a, **intent} for a in ("1AKE", "4AKE")]
+        draft = record_selection(intent, candidates, args.output / "selection-draft.json",
+            candidate_metadata=metadata, assessments=assessments, mappings=[mapping],
+            comparison=args.output / "comparison" / "comparison.json")
+        for name, value in (("assessments.json", assessments), ("mappings.json", [mapping]),
+                            ("intent.json", intent), ("candidates.json", candidates)):
+            (args.output / name).write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")
     if first != second:
         raise AssertionError("offline comparison manifests differ")
     if args.molstar_package:
         install_viewer_assets(args.molstar_package, args.output / "comparison")
     evidence = {"status": "passed", "network_disabled": True, "source_sha256": PINNED,
                 "comparison_sha256": first["comparison_sha256"], "mapping_sha256": mapping["mapping_sha256"],
+                "assessment_sha256": [a["assessment_sha256"] for a in assessments],
+                "selection_status": draft["status"], "validation_4ake": bool(validation),
                 "fit": fit["fit"], "scenes": [{k: c[k] for k in ("accession", "scene", "scene_sha256",
                     "assembly_id", "chain_ids", "missing_regions")} for c in first["candidates"]],
                 "viewer_assets_installed": bool(args.molstar_package)}

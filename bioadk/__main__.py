@@ -29,6 +29,7 @@ def main(argv=None):
     select.add_argument("--assessments", help="JSON scientific assessments to bind to the selection")
     select.add_argument("--mappings", help="JSON residue mappings to bind to the selection")
     select.add_argument("--assembly", help="documented assembly ID for the chosen candidate")
+    select.add_argument("--entity", help="matching polymer entity ID when more than one matches")
     prepare = sub.add_parser("prepare-transition", help="prepare a modeled multi-model PDB path")
     prepare.add_argument("source")
     prepare.add_argument("--chain", required=True)
@@ -98,6 +99,9 @@ def main(argv=None):
     prepare_pdb.add_argument("accession")
     prepare_pdb.add_argument("--cache", required=True)
     prepare_pdb.add_argument("--assembly")
+    prepare_pdb.add_argument("--assembly-from-deposited", action="store_true",
+        help="use deposited coordinates and select the assembly's chains without expanding copies")
+    prepare_pdb.add_argument("--model", type=int, help="explicit coordinate model identifier")
     prepare_pdb.add_argument("--chain", action="append", dest="chains")
     prepare_pdb.add_argument("--download", action="store_true", help="allow fetching missing coordinates")
     prepare_pdb.add_argument("--output", required=True, help="new JSON output file")
@@ -138,8 +142,9 @@ def main(argv=None):
                 from .selection import record_selection
                 result = record_selection(intent,candidates,args.record,source_lock=args.source_lock,
                     comparison=args.comparison,choice=args.choose,reason=args.reason,reviewer=args.reviewer,
-                    candidate_metadata=evidence,chosen_assembly=args.assembly,assessments=assessments,mappings=mappings)
-            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly,args.assessments,args.mappings)):
+                    candidate_metadata=evidence,chosen_assembly=args.assembly,chosen_entity=args.entity,
+                    assessments=assessments,mappings=mappings)
+            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly,args.entity,args.assessments,args.mappings)):
                 raise ValueError("selection evidence and decisions require --record")
             else:
                 result = api.select_candidates(intent,candidates,candidate_metadata=evidence)
@@ -245,9 +250,13 @@ def main(argv=None):
                 output = Path(args.output).resolve()
                 if output.exists():
                     raise ValueError("output already exists")
-                source = client.fetch(args.accession, assembly=args.assembly, offline=not args.download)
+                if args.assembly_from_deposited and not args.assembly:
+                    raise ValueError("--assembly-from-deposited requires --assembly")
+                source = client.fetch(args.accession, assembly=None if args.assembly_from_deposited else args.assembly,
+                                      offline=not args.download)
                 prepared = prepare_mmcif(source["path"], accession=source["accession"],
-                    assembly=args.assembly, include_chains=args.chains)
+                    assembly=args.assembly, include_chains=args.chains, model=args.model,
+                    assembly_from_deposited=args.assembly_from_deposited)
                 prepared["source_record"] = {k: source.get(k) for k in
                     ("accession", "assembly", "url", "retrieved_at", "sha256")}
                 output.parent.mkdir(parents=True, exist_ok=True)

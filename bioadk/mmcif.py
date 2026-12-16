@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 
 from .pdb_ids import cif_identity, normalize_pdb_id
+from .contracts import canonical_hash
 
 
 _AA3 = {
@@ -44,7 +45,54 @@ def _clean_id(value):
     return None if value is None or str(value).strip() in {"", ".", "?"} else str(value).strip()
 
 
-def _augment_sequences(cif, chains, *, accession, assembly, selected):
+def prepared_trace_hash(prepared):
+    """Fingerprint coordinate-derived content, excluding local paths and retrieval metadata."""
+    return canonical_hash({key: prepared.get(key) for key in
+        ("accession", "assembly", "model_id", "coordinate_basis", "chains", "observed_components")})
+
+
+def assembly_chain_operations(cif, assembly):
+    """Describe each selected assembly chain's operations without guessing copies.
+
+    Only a single, explicitly listed identity matrix is certified as identity.
+    Complex expressions remain visible and are never certified as identity.
+    """
+    def col(key):
+        return _column(cif, key)
+    ids = col("_pdbx_struct_oper_list.id")
+    matrix = [col(f"_pdbx_struct_oper_list.matrix[{i}][{j}]")
+              for i in range(1, 4) for j in range(1, 4)]
+    vector = [col(f"_pdbx_struct_oper_list.vector[{i}]") for i in range(1, 4)]
+    identity_ids = set()
+    if ids and all(len(column) == len(ids) for column in matrix + vector):
+        expected = [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+        for i, operator in enumerate(ids):
+            try:
+                values = [float(column[i]) for column in matrix + vector]
+                if all(math.isfinite(v) and abs(v - e) <= 1e-6 for v, e in zip(values, expected)):
+                    identity_ids.add(str(operator))
+            except (TypeError, ValueError):
+                continue
+    assembly_ids = col("_pdbx_struct_assembly_gen.assembly_id")
+    expressions = col("_pdbx_struct_assembly_gen.oper_expression")
+    groups = col("_pdbx_struct_assembly_gen.asym_id_list")
+    if not len(assembly_ids) == len(expressions) == len(groups):
+        raise ValueError("invalid assembly generator columns")
+    result = {}
+    for aid, expression, group in zip(assembly_ids, expressions, groups):
+        if str(aid) != str(assembly):
+            continue
+        expression = str(expression).strip()
+        match = re.fullmatch(r"(?:([A-Za-z0-9_]+)|\(([A-Za-z0-9_]+)\))", expression)
+        operator = (match.group(1) or match.group(2)) if match else None
+        for chain in (part.strip() for part in str(group).split(",")):
+            if chain:
+                result.setdefault(chain, []).append({"expression": expression, "operator_id": operator,
+                    "identity_operation": operator is not None and operator in identity_ids})
+    return result
+
+
+def _augment_sequences(cif, chains, *, accession, assembly, selected, model_id, model_count):
     """Retain declared polymer positions independently of observed coordinates."""
     def column(key):
         return _column(cif, key)
@@ -110,14 +158,18 @@ def _augment_sequences(cif, chains, *, accession, assembly, selected):
                 "scheme_author_seq_id": scheme_auth, "scheme_insertion_code": scheme_ins,
                 "pdb_seq_num": row.get("pdb_seq_num")})
         contiguous = bool(positions) and [p["label_seq_id"] for p in positions] == [str(i) for i in range(1, len(positions) + 1)]
-        chain.update({"entry_id": accession, "assembly_id": assembly,
-            "chain_instance_id": f"{normalize_pdb_id(accession).canonical}:{assembly or 'asu'}:{chain_id}",
+        instance = f"{normalize_pdb_id(accession).canonical}:{assembly or 'asu'}:{chain_id}"
+        if model_count > 1:
+            instance += f":model-{model_id}"
+        chain.update({"entry_id": accession, "assembly_id": assembly, "model_id": model_id,
+            "chain_instance_id": instance,
             "sequence_positions": positions, "full_sequence": "".join(p["letter"] for p in positions) if declared and contiguous else None,
             "sequence_basis": ("entity_poly_seq" if monomers else "entity_poly_canonical" if full else "observed_only"),
             "sequence_complete": bool(declared and contiguous)})
 
 
-def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
+def prepare_mmcif(source, *, accession, assembly=None, include_chains=None, model=None,
+                  assembly_from_deposited=False):
     """Extract one representative backbone atom per observed polymer residue.
 
     Protein chains use C-alpha. DNA/RNA chains use phosphate, falling back to
@@ -131,7 +183,9 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
         raise ValueError(f"coordinate source does not exist: {path}")
     data_bytes = path.read_bytes()
     accession = normalize_pdb_id(accession).accession
-    identity = cif_identity(data_bytes, accession, assembly=assembly is not None)
+    if assembly_from_deposited and assembly is None:
+        raise ValueError("a deposited assembly view requires an assembly ID")
+    identity = cif_identity(data_bytes, accession, assembly=assembly is not None and not assembly_from_deposited)
     if identity["status"] == "rejected":
         raise ValueError("coordinate file identity does not match the requested PDB entry")
     try:
@@ -188,12 +242,40 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
     selected = None if include_chains is None else set(include_chains)
     if selected is not None and (not selected or any(not isinstance(x, str) or not x for x in selected)):
         raise ValueError("include_chains must be a nonempty collection of label chain IDs")
+    if columns["model"]:
+        raw_models = [_clean_id(v) for v in columns["model"]]
+        if any(v is None or not v.isdigit() or int(v) < 1 for v in raw_models):
+            raise ValueError("invalid or missing atom-site model identifiers")
+        row_models = [str(int(v)) for v in raw_models]
+        model_ids = list(dict.fromkeys(row_models))
+    else:
+        row_models, model_ids = ["1"] * row_count, ["1"]
+    if not model_ids:
+        raise ValueError("coordinate source has no models")
+    if model is not None and (type(model) not in (int, str) or not str(model).isdigit() or int(model) < 1):
+        raise ValueError("model must be a positive model identifier")
+    model_id = str(int(model)) if model is not None else model_ids[0]
+    if model_id not in model_ids:
+        raise ValueError(f"model {model_id} is unavailable; available models are {model_ids}")
+    assembly_members = None
+    if assembly_from_deposited:
+        assembly_members = set(assembly_chain_operations(cif, assembly))
+        if not assembly_members or (selected is not None and not selected <= assembly_members):
+            raise ValueError("selected chains are absent from the requested assembly")
+        if selected is None:
+            selected = {str(chain) for chain, entity in zip(_column(cif, "_struct_asym.id"),
+                        _column(cif, "_struct_asym.entity_id")) if str(chain) in assembly_members
+                        and any(kind in entity_type.get(str(entity), "") for kind in ("polypeptide", "nucleotide"))}
 
     residues, components = {}, {}
     choices = {"polypeptide": ("CA",), "polyribonucleotide": ("P", "C4'", "C4*")}
     for i in range(row_count):
+        if row_models[i] != model_id:
+            continue
         chain = str(columns["chain"][i])
         entity = str(columns["entity"][i])
+        if assembly_members is not None and chain not in assembly_members:
+            continue
         if entity_kinds.get(entity) in {"non-polymer", "branched"}:
             try:
                 xyz = [float(columns[k][i]) for k in ("x", "y", "z")]
@@ -256,10 +338,14 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
         polymer_type = item["polymer_type"]
         item["sequence"] = "".join(_sequence_letter(row["component"], polymer_type) for row in item["residues"])
         item["atom_selection"] = "CA" if "polypeptide" in polymer_type else "P or C4' fallback"
-    _augment_sequences(cif, chains, accession=accession, assembly=assembly, selected=selected)
+    _augment_sequences(cif, chains, accession=accession, assembly=assembly, selected=selected,
+                       model_id=model_id, model_count=len(model_ids))
     if selected is not None and selected - set(chains):
         raise ValueError(f"selected label chain IDs have no polymer backbone coordinates: {sorted(selected - set(chains))}")
+    basis = ("deposited_asu_assembly_chains" if assembly_from_deposited else
+             "archive_assembly" if assembly is not None else "deposited_asu")
     return {"schema_version": 1, "accession": accession, "assembly": assembly,
+            "model_id": model_id, "available_model_ids": model_ids, "coordinate_basis": basis,
             "coordinate_identity": identity,
             "source_path": str(path), "source_sha256": hashlib.sha256(data_bytes).hexdigest(),
             "metadata": metadata,
