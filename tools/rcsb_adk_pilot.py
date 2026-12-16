@@ -57,7 +57,7 @@ def main():
                   + [transform_point(r["coordinate_angstrom"], fit) for r in chains["4AKE"]["residues"]])
         center = [(min(p[i] for p in points) + max(p[i] for p in points)) / 2 for i in range(3)]
         radius = max(math.dist(center, p) for p in points)
-        camera = {"target": center, "position": [center[0], center[1], center[2] + radius * 3.5],
+        camera = {"target": center, "position": [center[0], center[1], center[2] + radius * 2.35],
                   "up": [0, 1, 0]}
         options = {"sources": sources, "mappings": [mapping],
                    "fits": {"4AKE": {"reference_accession": "1AKE", "fit": fit}},
