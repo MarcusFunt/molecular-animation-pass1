@@ -64,9 +64,12 @@
       "preview_sha256": "5ff311bee38c8bea76439be8d3bef529d46166fcf1f99fbf05282333362231e0",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "scientific_production_review": "unreviewed",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "needs work",
+      "visual_production_review": "needs work",
+      "production_sha256": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
+      "master_frames": 144,
+      "master_storage": "Git LFS verified"
     },
     {
       "id": "translation",
