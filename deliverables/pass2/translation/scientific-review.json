@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "translation-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+  "decision": "needs work",
+  "observations": [
+    "7ST6 and 7ST2 are aligned by 16S rRNA. Pre KA fMet moves from P to E and pre D Pro moves from A to P.",
+    "Pre E is an extra fMet already near the post E position and is deliberately omitted. The mRNA and tRNA paths are modeled rigid fits.",
+    "Peptide extension is a schematic cue; ribosome rotation, EF-G and chemistry are omitted."
+  ],
+  "unresolved_issues": [
+    "Independent human scientific review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:42:53.040090+00:00"
+}

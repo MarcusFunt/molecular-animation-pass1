@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "shot_id": "transcription",
+  "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+  "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+  "software": {
+    "numpy": "2.4.6",
+    "biopython": "1.88"
+  },
+  "sources": [
+    {
+      "accession": "1Y77",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/1Y77-assembly1.cif",
+      "sha256": "d3407afca8acd086a8750bbe0ac471394cd65fad5f90b477d32941b5f82d2795",
+      "metadata": {
+        "title": [
+          "Complete RNA Polymerase II elongation complex with substrate analogue GMPCPP"
+        ],
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Complete RNA Polymerase II Elongation Complex Structure and Its Interactions with NTP and TFIIS"
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2004.11.040"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  ],
+  "analysis": {
+    "dna_sequences": {
+      "A": "AGTACTTACGCCTGGTCTG",
+      "B": "AAGTACT"
+    },
+    "rna_sequence": "AAGACCAGGC",
+    "template_chain": "A",
+    "non_template_chain": "B",
+    "longest_template_rna_complement_nt": 9,
+    "travel_axis": [
+      -0.3288675452105714,
+      -0.9385465190292864,
+      0.10476912391149418
+    ],
+    "limits": [
+      "1Y77 provides a Pol II elongation complex with short DNA and RNA fragments.",
+      "Strand displacement and the emerging RNA extension are illustrative; no nucleotide chemistry or rate is modeled.",
+      "The foreground polymerase trace is cut away to reveal the strands.",
+      "Chain A is the template (antiparallel RNA complement); chain B is non-template.",
+      "The transcription bubble is represented by the deposited fragments; its changing boundaries are omitted."
+    ]
+  }
+}

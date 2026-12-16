@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "frame_sha256": "9d4eda8aea45a0e3c15a72102971f8c7e6c20c019f980a61c9ba9a17d6f06368",
+  "video_sha256": "e81ec54fdaecc199657470fa2dcdbe7e1552d1304d53c6fd04e84b77566fe40e",
+  "video_frame_index": 72,
+  "mean_absolute_error_8bit": 2.440515046296296,
+  "p95_absolute_error_8bit": 6,
+  "psnr_db": 37.18557406115812,
+  "method": "RGB display PNG compared with BT.709 matrix decoded limited range video",
+  "screen_passed": true,
+  "limit": "Compression and chroma subsampling cause differences; visual review remains separate."
+}

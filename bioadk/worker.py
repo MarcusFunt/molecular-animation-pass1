@@ -10,7 +10,7 @@ import uuid
 
 
 _ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$")
-_OPERATIONS = {"probe", "build", "inspect", "render"}
+_OPERATIONS = {"probe", "build", "build_shot", "inspect", "render"}
 
 
 def sha256_file(path):
@@ -127,7 +127,10 @@ def run_worker(request, blender_executable, *, timeout=300):
         raise ValueError("job ID already exists in output directory")
     atomic_json(req, request)
     script = Path(__file__).with_name("blender_worker.py").resolve()
-    cmd = [str(executable), "--background", "--factory-startup", "--python-exit-code", "1",
+    threads = os.environ.get("BIOADK_THREADS","8")
+    if not threads.isdigit() or not 1 <= int(threads) <= 64:
+        raise ValueError("BIOADK_THREADS must be an integer from 1 to 64")
+    cmd = [str(executable), "--background", "--factory-startup", "--threads", threads, "--python-exit-code", "1",
            "--python", str(script), "--", str(req)]
     try:
         completed = subprocess.run(cmd, capture_output=True, text=True, errors="replace", timeout=timeout)

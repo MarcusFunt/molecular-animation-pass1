@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-v",
+  "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
+  "profile": {
+    "engine": "CYCLES",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "samples": 128,
+    "device": "OPTIX",
+    "master_exr": true
+  },
+  "sample_frames": [
+    1,
+    72,
+    73,
+    74
+  ],
+  "frame_seconds": [
+    7.584709199989447,
+    7.715906899989932,
+    7.845161600009305,
+    7.952873800008092
+  ],
+  "warm_median_seconds": 7.845161600009305,
+  "estimated_full_seconds": 1129.70327040134,
+  "estimated_master_and_png_bytes": 514087236.0,
+  "process_usage": {
+    "peak_working_set_bytes": 2515800064,
+    "cpu_seconds": 196.234375
+  },
+  "system_gpu_peak_used_mib": {
+    "NVIDIA GeForce RTX 3060": 11800
+  },
+  "gpu_sampling": "system wide nvidia-smi, approximately one second; includes other processes",
+  "elapsed_seconds": 33.171999999991385
+}

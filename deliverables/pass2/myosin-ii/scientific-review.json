@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "myosin-ii-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+  "decision": "needs work",
+  "observations": [
+    "9I8P is registered to the 8EFH actin-bound motor. The lever rotation is fitted about a selected display pivot.",
+    "The actin-relative stroke and detached reset are illustrative; the 25 angstrom stroke and timing are assumed.",
+    "Light chains, nucleotide chemistry and linker strain are omitted. The coarse proximity screen is not an atomic contact test."
+  ],
+  "unresolved_issues": [
+    "Independent human scientific review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:42:52.477926+00:00"
+}

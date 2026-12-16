@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "controllers": {
+    "rotation": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "dwell",
+        "transforms": {
+          "rotor": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 0.4965034965034965,
+        "phase": "rotate",
+        "transforms": {
+          "rotor": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              163.94687120923078
+            ],
+            "contact": true
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "rotate",
+        "transforms": {
+          "rotor": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              360.0
+            ],
+            "contact": true
+          }
+        }
+      }
+    },
+    "protons": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "inlet",
+        "transforms": {
+          "ion": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 0.4965034965034965,
+        "phase": "inlet",
+        "transforms": {
+          "ion": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              27.211543163667965
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "inlet",
+        "transforms": {
+          "ion": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      }
+    },
+    "ligands": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "substrates",
+        "transforms": {
+          "adp": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          },
+          "phosphate": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 0.4965034965034965,
+        "phase": "bind",
+        "transforms": {
+          "adp": {
+            "translation_angstrom": [
+              -33.828088345234974,
+              -15.800646787615314,
+              -9.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          },
+          "phosphate": {
+            "translation_angstrom": [
+              -28.42088337487671,
+              -24.21266999303581,
+              -9.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "schematic_catalysis",
+        "transforms": {
+          "adp": {
+            "translation_angstrom": [
+              -13.758251099425259,
+              23.253183151671166,
+              3.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          },
+          "phosphate": {
+            "translation_angstrom": [
+              -8.351046129066994,
+              14.84115994625067,
+              3.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": false
+          }
+        }
+      }
+    }
+  },
+  "phase_transitions": {
+    "rotation": [
+      {
+        "frame": 1,
+        "phase": "dwell",
+        "contacts": {
+          "rotor": true
+        }
+      },
+      {
+        "frame": 8,
+        "phase": "rotate",
+        "contacts": {
+          "rotor": true
+        }
+      },
+      {
+        "frame": 49,
+        "phase": "dwell",
+        "contacts": {
+          "rotor": true
+        }
+      },
+      {
+        "frame": 56,
+        "phase": "rotate",
+        "contacts": {
+          "rotor": true
+        }
+      },
+      {
+        "frame": 97,
+        "phase": "dwell",
+        "contacts": {
+          "rotor": true
+        }
+      },
+      {
+        "frame": 103,
+        "phase": "rotate",
+        "contacts": {
+          "rotor": true
+        }
+      }
+    ],
+    "protons": [
+      {
+        "frame": 1,
+        "phase": "inlet",
+        "contacts": {
+          "ion": false
+        }
+      }
+    ],
+    "ligands": [
+      {
+        "frame": 1,
+        "phase": "substrates",
+        "contacts": {
+          "adp": false,
+          "phosphate": false
+        }
+      },
+      {
+        "frame": 59,
+        "phase": "bind",
+        "contacts": {
+          "adp": false,
+          "phosphate": false
+        }
+      },
+      {
+        "frame": 83,
+        "phase": "schematic_catalysis",
+        "contacts": {
+          "adp": false,
+          "phosphate": false
+        }
+      }
+    ]
+  }
+}

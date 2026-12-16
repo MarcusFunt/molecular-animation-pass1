@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source": "Iida, Molecular dynamics trajectories of protein folding, v0.2",
+  "doi": "https://doi.org/10.5281/zenodo.6349893",
+  "license": "CC BY 4.0, per Pass 1 source register",
+  "reference": "https://www.rcsb.org/structure/5AWL",
+  "input_sha256": {
+    "topology": "eae4327ed5e6dd8a58aac449fac5acd188019c8132aa4b278c8887a367b12efc",
+    "trajectory": "79df4a43892f236a85ef275a606095944d5a6a89ea41089dac90cb8836f475cc",
+    "reference": "aba71038539ee94ddefd088028d47aa5f71edacf73108c5362ecde016cdd28fb"
+  },
+  "input_paths": {
+    "topology": "D:\\projects\\molecular-animation\\pass1\\assets\\chignolin\\nvt_prod_2.tpr",
+    "trajectory": "D:\\projects\\molecular-animation\\pass1\\assets\\chignolin\\nvt_prod_2.xtc",
+    "reference": "D:\\projects\\molecular-animation\\pass1\\assets\\chignolin\\5awl.pdb"
+  },
+  "evidence": "simulated",
+  "notes": [
+    "Selected Chignolin nvt_prod_2 frames 0\u2013119, ending at the first sample meeting the declared folded screen.",
+    "All 120 selected source samples are retained; inserted frames are modeled display poses with estimated times, not simulation samples.",
+    "The full 0\u2013150 source analysis and original coordinates remain in analysis.json and prepared.json.",
+    "Minimum-image reconstruction and 5AWL C-alpha alignment precede internal-coordinate display interpolation."
+  ]
+}

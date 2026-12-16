@@ -1,5 +1,7 @@
 # ATP synthase: preliminary source review
 
+This is the initial feasibility record. The current scene uses a labeled illustrative rotor and stator model; see [status](STATUS.md) and the [shot](../../deliverables/pass2/atp-synthase/).
+
 RCSB metadata retrieved on 15 December 2026 identifies [8H9S](https://www.rcsb.org/structure/8H9S), [8H9T](https://www.rcsb.org/structure/8H9T), [8H9U](https://www.rcsb.org/structure/8H9U) and [8H9V](https://www.rcsb.org/structure/8H9V) as human combined states 1, 2, 3a and 3b. Each entry lists assembly 1. Their reported resolutions are 2.53, 2.77, 2.61 and 3.02 Å respectively. These are candidate structural snapshots, not a continuous trajectory or a timing model.
 
 The [entity snapshot](atp-synthase-entity-snapshot.json) preserves the returned entity descriptions, label and author chain IDs, and sequence hashes. The following are **label asym IDs** from the metadata, not approved rotor/stator mappings:

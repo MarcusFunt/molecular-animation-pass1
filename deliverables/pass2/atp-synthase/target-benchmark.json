@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "shot_id": "atp-synthase",
+  "scene_sha256": "7d55dbef935cc27bfb16be292b850c221f62da5590368b5a12cf43f7486cb98c",
+  "profile": {
+    "engine": "CYCLES",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "samples": 128,
+    "device": "OPTIX",
+    "master_exr": true
+  },
+  "sample_frames": [
+    1,
+    72,
+    73,
+    74
+  ],
+  "frame_seconds": [
+    7.201844600000186,
+    6.993605399999069,
+    6.995508399995742,
+    7.0708197000058135
+  ],
+  "warm_median_seconds": 6.995508399995742,
+  "estimated_full_seconds": 1007.3532095993869,
+  "estimated_master_and_png_bytes": 570308868.0,
+  "process_usage": {
+    "peak_working_set_bytes": 2450108416,
+    "cpu_seconds": 173.09375
+  },
+  "system_gpu_peak_used_mib": {
+    "NVIDIA GeForce RTX 3060": 11743
+  },
+  "gpu_sampling": "system wide nvidia-smi, approximately one second; includes other processes",
+  "elapsed_seconds": 30.235000000000582
+}

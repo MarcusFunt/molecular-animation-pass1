@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "shot_id": "myosin-ii",
+  "scene_sha256": "f6c5c858178704a1d2c3579abd7e9c9d2f9073429ac5a300cc0149437768299a",
+  "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+  "sampled_frames": [
+    1,
+    21,
+    62,
+    77,
+    93,
+    120,
+    138,
+    144
+  ],
+  "motion_parent_count": 2,
+  "maximum_transform_error": 1.9567400499909127e-07,
+  "missing_objects": [],
+  "external_dependencies": [],
+  "issues": [],
+  "blender_version": "5.2.4 LTS"
+}

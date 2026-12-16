@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-ii",
+  "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+  "scene_sha256": "f6c5c858178704a1d2c3579abd7e9c9d2f9073429ac5a300cc0149437768299a",
+  "frame_range": [
+    1,
+    144
+  ],
+  "fps": 24,
+  "object_count": 15,
+  "molecular_trace_count": 4,
+  "context_object_count": 0,
+  "controller_count": 1,
+  "import_instance_count": 0,
+  "controllers": {
+    "stroke": {
+      "cycle_frames": 144,
+      "cycles": 1,
+      "evidence": "illustrative",
+      "reference_frame": "actin track; rigid core and pivoted lever",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "bound_pre",
+          "contacts": {
+            "core": true,
+            "lever": true
+          }
+        },
+        {
+          "frame": 22,
+          "phase": "stroke",
+          "contacts": {
+            "core": true,
+            "lever": true
+          }
+        },
+        {
+          "frame": 63,
+          "phase": "release",
+          "contacts": {
+            "core": true,
+            "lever": true
+          }
+        },
+        {
+          "frame": 77,
+          "phase": "detach",
+          "contacts": {
+            "core": false,
+            "lever": false
+          }
+        },
+        {
+          "frame": 93,
+          "phase": "recovery",
+          "contacts": {
+            "core": false,
+            "lever": false
+          }
+        },
+        {
+          "frame": 120,
+          "phase": "rebind",
+          "contacts": {
+            "core": false,
+            "lever": false
+          }
+        },
+        {
+          "frame": 139,
+          "phase": "settle",
+          "contacts": {
+            "core": true,
+            "lever": true
+          }
+        }
+      ]
+    }
+  },
+  "source_count": 2,
+  "source_hashes": {
+    "pdb:8EFH": "f9df55884c5da77bf155f6eee5dd94a391e8851a4a58dfdf463a79d81dc12fed",
+    "pdb:9I8P": "a67db3f2658d785dbd6f2d515d9e17d9ec3a61413c0b96a71c5219473c991322"
+  },
+  "render_engine_at_build": "BLENDER_WORKBENCH",
+  "resolution": [
+    640,
+    360
+  ],
+  "external_dependencies": []
+}

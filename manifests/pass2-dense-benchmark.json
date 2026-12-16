@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scene": {
+    "schema_version": 1,
+    "scene_sha256": "1d659a6969546712387397aa21174ad1f9349d94483f7b212d1d56cd9fd950e0",
+    "source_scene_sha256": "d7c9c109115f61b41530a1367775eb7a4150d28dc40eadcbb291297eb7766bb0",
+    "copies": 6,
+    "offsets_scene_units": [
+      [
+        -53.82187366485596,
+        0.0,
+        0
+      ],
+      [
+        0.0,
+        0.0,
+        0
+      ],
+      [
+        53.82187366485596,
+        0.0,
+        0
+      ],
+      [
+        -53.82187366485596,
+        25.190174102783203,
+        0
+      ],
+      [
+        0.0,
+        25.190174102783203,
+        0
+      ],
+      [
+        53.82187366485596,
+        25.190174102783203,
+        0
+      ]
+    ],
+    "shared_mesh_templates": [
+      "complex_i",
+      "complex_iii",
+      "complex_iv",
+      "atp_synthase"
+    ],
+    "note": "Illustrative grid of repeated assemblies; density and placement are not experimentally measured."
+  },
+  "profile": {
+    "engine": "CYCLES",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "samples": 128,
+    "device": "OPTIX",
+    "master_exr": true
+  },
+  "sample_frames": [
+    {
+      "frame": 1,
+      "seconds": 8.294643899993389
+    },
+    {
+      "frame": 2,
+      "seconds": 9.821491999988211
+    },
+    {
+      "frame": 3,
+      "seconds": 11.716059099999256
+    }
+  ],
+  "process_usage": {
+    "peak_working_set_bytes": 2667139072,
+    "cpu_seconds": 153.421875
+  },
+  "system_gpu_peak_used_mib": {
+    "NVIDIA GeForce RTX 3060": 11843
+  },
+  "gpu_sampling": "System wide GPU readings include other applications.",
+  "actual_engine": "CYCLES",
+  "device": "OPTIX",
+  "view_transform": "AgX"
+}

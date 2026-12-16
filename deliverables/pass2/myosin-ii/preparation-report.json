@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-ii",
+  "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+  "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+  "software": {
+    "numpy": "2.4.6",
+    "biopython": "1.88"
+  },
+  "sources": [
+    {
+      "accession": "8EFH",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/8EFH-assembly1.cif",
+      "sha256": "f9df55884c5da77bf155f6eee5dd94a391e8851a4a58dfdf463a79d81dc12fed",
+      "metadata": {
+        "title": [
+          "Helical reconstruction of the human cardiac actin-tropomyosin-myosin complex in complex with ADP-Mg2+"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Conformational changes linked to ADP release from human cardiac myosin bound to actin-tropomyosin."
+        ],
+        "citation_doi": [
+          "10.1085/jgp.202213267"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    {
+      "accession": "9I8P",
+      "assembly": null,
+      "url": "https://files.rcsb.org/download/9I8P.cif",
+      "sha256": "a67db3f2658d785dbd6f2d515d9e17d9ec3a61413c0b96a71c5219473c991322",
+      "metadata": {
+        "title": [
+          "Human beta-cardiac myosin wild type motor domain in the pre-powerstroke state, MgADP.VO4 form"
+        ],
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "organisms": [
+          "Homo sapiens"
+        ],
+        "resolution_angstrom": [
+          "2.601"
+        ],
+        "citation_title": [
+          "Hypertrophic cardiomyopathy mutations Y115H and E497D disrupt the folded-back state of human beta-cardiac myosin allosterically."
+        ],
+        "citation_doi": [
+          "10.1038/s41467-025-63816-1"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  ],
+  "analysis": {
+    "core_fit": {
+      "rotation_row_vector": [
+        [
+          -0.3220112601214664,
+          -0.618546812588974,
+          0.7167346712633668
+        ],
+        [
+          0.9083622500776495,
+          0.011496235673372338,
+          0.4180261465497263
+        ],
+        [
+          -0.26680849122330574,
+          0.7856638449116541,
+          0.5581626571258427
+        ]
+      ],
+      "translation_angstrom": [
+        142.10449877501216,
+        239.7832121945313,
+        220.73263474152446
+      ],
+      "fit": {
+        "sequence_alignment_pairs": 555,
+        "retained_pairs": 479,
+        "identity_fraction": 0.9963963963963964,
+        "rmsd_angstrom": 2.5708286652230345,
+        "max_retained_residual_angstrom": 4.954564865285566,
+        "outlier_cutoff_angstrom": 5.0
+      },
+      "limitations": [
+        "Sequence-guided least-squares rigid fitting; no domain-specific mapping was inferred.",
+        "Rigid-fit quality and sequence identity do not establish state compatibility or mechanism."
+      ]
+    },
+    "lever_fit_rmsd_angstrom": 4.535700380718357,
+    "lever_euler_degrees": [
+      -39.38695733232473,
+      64.26363636937914,
+      -7.2215366303583695
+    ],
+    "pivot_angstrom": [
+      22.024954760606278,
+      9.123603702278842,
+      70.27254872395903
+    ],
+    "split_observed_index": 640,
+    "limits": [
+      "The pre-stroke structure is registered to the actin-bound cardiac motor core.",
+      "Lever rotation is fitted about a chosen C-alpha pivot; the 25 \u00c5 stroke and timing are illustrative.",
+      "The chosen split is a display rig; linker strain, nucleotide chemistry and light chains are omitted."
+    ]
+  }
+}

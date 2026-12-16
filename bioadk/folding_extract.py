@@ -23,6 +23,7 @@ from Bio.SeqUtils import seq1
 from threadpoolctl import threadpool_limits
 
 from .worker import atomic_json, sha256_file
+from .trajectory_display import resample_display
 
 
 def extract(source_dir, output):
@@ -127,6 +128,17 @@ def extract(source_dir, output):
                                 "Adjacent reference-aligned displacements over 4 angstrom are flagged for visual review; alignment may contribute to the displacement.",
                                 "C-alpha geometry and endpoint screens do not replace scientific review."]}
     atomic_json(output / "prepared.json", prepared)
+    # Frame 119 is the first source sample meeting the declared folded screen.
+    # The full source interval and its analysis remain available above.
+    if not (samples[119]["rmsd_angstrom"] < 2 and samples[119]["native_contact_fraction"] >= 0.75):
+        raise ValueError("selected display endpoint no longer meets the folded screen")
+    display, continuity = resample_display(prepared, first_source_frame=0, last_source_frame=119,
+                                            substeps=2, adaptive=True)
+    if continuity["display_continuity_warnings"] or not continuity["nonlocal_screen_passed"]:
+        raise ValueError("modeled display interpolation failed its continuity or proximity screen")
+    continuity["source_endpoint_metrics"] = [samples[0], samples[119]]
+    atomic_json(output / "display-prepared.json", display)
+    atomic_json(output / "display-continuity.json", continuity)
     analysis = {"schema_version": 1, "source": "Iida v0.2: https://doi.org/10.5281/zenodo.6349893",
                 "input_paths": {name: str(path) for name, path in inputs.items()}, "input_sha256": hashes,
                 "source_interval": [0, 150], "sampling": "all 151 source frames; no interpolation at rendered integer frames",
@@ -152,6 +164,8 @@ def extract(source_dir, output):
     fig.savefig(output / "analysis.png", dpi=140)
     plt.close(fig)
     return {"status": "passed", "prepared": str(output / "prepared.json"),
+            "display_prepared": str(output / "display-prepared.json"),
+            "display_continuity": str(output / "display-continuity.json"),
             "analysis": str(output / "analysis.json"), "source_frames": [indices[0], indices[-1]],
             "display_frames": len(frames), "source_time_ps": [times[0], times[-1]]}
 

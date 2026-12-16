@@ -36,9 +36,10 @@ def run_folding(output, *, source_dir, science_python, blender, ffmpeg, ffprobe,
     (output / "extraction.log").write_text(process.stdout + "\n--- stderr ---\n" + process.stderr, encoding="utf-8")
     if process.returncode:
         raise RuntimeError(f"folding extraction failed; see {output / 'extraction.log'}")
-    prepared_path = output / "prepared.json"
+    prepared_path = output / "display-prepared.json"
     prepared = json.loads(prepared_path.read_text(encoding="utf-8"))
     analysis = json.loads((output / "analysis.json").read_text(encoding="utf-8"))
+    continuity = json.loads((output / "display-continuity.json").read_text(encoding="utf-8"))
     frame_count = len(prepared["coordinates"])
     prepared_hash = sha256_file(prepared_path)
     jobs = output / "jobs"
@@ -49,9 +50,10 @@ def run_folding(output, *, source_dir, science_python, blender, ffmpeg, ffprobe,
     camera = {"type": "orthographic", "placement": "automatic fixed view from all source coordinates"}
     identities = stage_identities(asset_hashes=analysis["input_sha256"],
         selected_assets=sorted(analysis["input_sha256"]), mapping={"reference_chain": "A", "atom": "CA"},
-        preparation={"source_interval": [0, 150], "selected_frames": prepared["source_frame_indices"],
-                     "alignment": "5AWL C-alpha Kabsch"},
-        motion={"type": "trajectory", "evidence": "simulated", "source_times_ps": prepared["physical_times_ps"]},
+        preparation={"source_interval": [0, 119], "display_mapping": prepared["display_frame_mapping"],
+                     "alignment": "5AWL C-alpha Kabsch; internal-coordinate display interpolation"},
+        motion={"type": "trajectory_with_modeled_display_interpolation", "evidence": "simulated",
+                "display_times_ps": prepared["physical_times_ps"]},
         camera=camera, render=profile, tools={"preparation": analysis["software"],
             "blender": environment["build_hash"], "renderer": profile["engine"]})
     created = datetime.now(timezone.utc).isoformat()
@@ -66,9 +68,10 @@ def run_folding(output, *, source_dir, science_python, blender, ffmpeg, ffprobe,
         "doi": "https://doi.org/10.5281/zenodo.6349893", "license": "CC BY 4.0, per Pass 1 source register",
         "reference": "https://www.rcsb.org/structure/5AWL", "input_sha256": analysis["input_sha256"],
         "input_paths": analysis["input_paths"], "evidence": "simulated",
-        "notes": ["Selected Chignolin nvt_prod_2 frames 0–150; one folding event, not a general folding rate.",
-                  "All 151 source frames are displayed at 24 fps; original picosecond times remain in prepared.json and analysis.json.",
-                  "Minimum-image reconstruction and 5AWL C-alpha alignment; rendered integer frames are source samples. Blender interpolates between frames."]})
+        "notes": ["Selected Chignolin nvt_prod_2 frames 0–119, ending at the first sample meeting the declared folded screen.",
+                  "All 120 selected source samples are retained; inserted frames are modeled display poses with estimated times, not simulation samples.",
+                  "The full 0–150 source analysis and original coordinates remain in analysis.json and prepared.json.",
+                  "Minimum-image reconstruction and 5AWL C-alpha alignment precede internal-coordinate display interpolation."]})
     build_manifest = jobs / "build-manifest.json"
     atomic_json(build_manifest, {"schema_version": 1, "prepared_path": str(prepared_path), "prepared_sha256": prepared_hash,
                                  "fps": 24, "render": {"width": width, "height": height}, "scale": 0.1})
@@ -92,9 +95,9 @@ def run_folding(output, *, source_dir, science_python, blender, ffmpeg, ffprobe,
         "created_at": created}
     visual = {"schema_version": 1, "id": "chignolin-visual-review", "review_type": "visual",
         "reviewer": "unassigned", "artifact_hash": video["sha256"], "decision": "unreviewed",
-        "observations": ["C-alpha trace and retimed display require human playback review."],
+        "observations": ["C-alpha trace uses labeled display-only internal-coordinate interpolation; see display-continuity.json."],
         "unresolved_issues": ["Human playback and visual approval are pending.",
-            f"{len(analysis['continuity_warnings'])} adjacent frame pairs exceed the 4 angstrom reference-aligned displacement screening threshold."],
+            "Source samples retain their original spacing in time; inserted poses are modeled and require playback review."],
         "created_at": created}
     validate("review", science)
     validate("review", visual)
@@ -105,9 +108,11 @@ def run_folding(output, *, source_dir, science_python, blender, ffmpeg, ffprobe,
         "duration_seconds": frame_count / 24, "source_time_ps": [prepared["physical_times_ps"][0], prepared["physical_times_ps"][-1]],
         "prepared_sha256": prepared_hash, "scene_sha256": scene_hash, "video_sha256": video["sha256"],
         "render": rendered, "extraction_command": command, "elapsed_seconds": time.monotonic() - started,
-        "continuity_warnings": analysis["continuity_warnings"],
+        "source_continuity_warnings": analysis["continuity_warnings"],
+        "continuity_warnings": continuity["display_continuity_warnings"],
+        "display_continuity": continuity,
         "limits": ["Scientific and visual approval remain unreviewed.",
-                   "Reference-aligned adjacent displacements over 4 angstrom require visual inspection.",
+                   "Inserted display poses are modeled and do not provide additional simulation evidence.",
                    "Device, RAM and VRAM use have not been independently measured."]}
     atomic_json(output / "run.json", report)
     return report

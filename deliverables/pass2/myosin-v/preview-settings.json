@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
+  "profile": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "width": 960,
+    "height": 540,
+    "fps": 24,
+    "samples": 16,
+    "device": "AUTO",
+    "master_exr": false
+  },
+  "video_sha256": "fd6588de5b304ad2477a68112b2598c97bfce01fe6d52b0a70b9eaf7074a4edd",
+  "render_identity": "45ed018a865fe4ebe65ccf06985c6d3859b548431a7307f958bc178b15cde6d4",
+  "resources": {
+    "resource_preflight": {
+      "schema_version": 1,
+      "estimated_output_bytes": 343388160,
+      "free_disk_bytes": 312321732608,
+      "max_output_gib": 20,
+      "min_free_gib": 2,
+      "min_free_vram_mib": 512,
+      "memory": {
+        "total_bytes": 34116288512,
+        "available_bytes": 9179774976
+      },
+      "nvidia_gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3060",
+          "total_mib": 12288,
+          "free_mib": 1411,
+          "driver": "610.88"
+        }
+      ],
+      "logical_cpus": 20
+    },
+    "system_gpu_peak_used_mib": {
+      "NVIDIA GeForce RTX 3060": 11930
+    },
+    "gpu_measurement": "system wide nvidia-smi; includes other processes"
+  }
+}

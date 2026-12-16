@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-ii",
+  "scene_spec_sha256": "6483c6c09fb4301e91804ed9b0c37b9eddda44e8f7765d4dc893412ca0903017",
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "contact_screens": {
+    "motor_core": {
+      "bound_frames": 82,
+      "minimum_display_trace_distance_angstrom": 0.6733691051337063,
+      "maximum_display_trace_distance_angstrom": 4.397267161555361,
+      "screen_threshold_angstrom": 18,
+      "screen_passed": true
+    }
+  },
+  "mechanism_screens": {},
+  "object_count": 4,
+  "controller_count": 1,
+  "limits": [
+    "Distances use smoothed backbone display traces, not atomic contacts or force fields.",
+    "Passing structural checks does not establish a biological mechanism."
+  ]
+}

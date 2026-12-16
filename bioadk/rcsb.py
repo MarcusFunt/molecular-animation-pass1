@@ -25,8 +25,22 @@ def _now():
     return datetime.now(timezone.utc)
 
 
-def _basic_cif(data, accession):
-    return data.lstrip().lower().startswith(("data_" + accession.lower()).encode()) and b"_atom_site." in data
+def _basic_cif(data, accession, *, assembly=False):
+    """Check a downloaded coordinate document against its requested entry.
+
+    RCSB's biological-assembly CIF endpoint writes generated files with the
+    placeholder block name ``data_XXXX`` (and sometimes omits ``_entry.id``).
+    The URL and cached accession bind those files to the requested entry, so
+    assembly mode accepts that format only when coordinates and a structure
+    title are present. Ordinary entry files still require their accession in
+    the data-block name.
+    """
+    header = data.lstrip().lower()
+    if b"_atom_site." not in data:
+        return False
+    if re.match(rb"data_" + re.escape(accession.lower().encode()) + rb"(?:\s|#|$)", header):
+        return True
+    return bool(assembly and header.startswith(b"data_xxxx") and b"_struct.title" in data)
 
 
 class RCSBClient:
@@ -119,7 +133,8 @@ class RCSBClient:
             cached = (self.cache_dir / record["relative_path"]).resolve()
             if (not cached.is_relative_to(self.cache_dir) or not cached.is_file()
                     or record["accession"] != accession or record["assembly"] != assembly
-                    or sha256_file(cached) != record["sha256"] or not _basic_cif(cached.read_bytes(), accession)):
+                    or sha256_file(cached) != record["sha256"]
+                    or not _basic_cif(cached.read_bytes(), accession, assembly=assembly is not None)):
                 raise ValueError("cached coordinate file failed validation")
             return {**record, "path": str(cached), "reused": True}
         except (OSError, ValueError, KeyError, TypeError):
@@ -128,7 +143,7 @@ class RCSBClient:
             raise RuntimeError(f"no verified offline coordinate file for {name}")
         url = f"{self.files_url}/{name}.cif"
         data = self._request(url, max_bytes=100 * 1024 * 1024)
-        if not _basic_cif(data, accession):
+        if not _basic_cif(data, accession, assembly=assembly is not None):
             raise RuntimeError("download is not a recognizable PDBx/mmCIF coordinate file")
         import hashlib
         digest = hashlib.sha256(data).hexdigest()

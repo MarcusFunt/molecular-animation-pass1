@@ -1,62 +1,78 @@
 {
   "schema_version": 1,
   "scope": "full Pass 2",
-  "overall": "incomplete",
   "owner_acceptance": "unreviewed",
   "scope_exception": "none",
   "shots": [
     {
-      "id": "myosin_v",
-      "technical": "blocked",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "reason": "Compatible Va states, actin polarity and two-head controller are not mapped."
-    },
-    {
-      "id": "myosin_ii",
-      "technical": "blocked",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "reason": "Motor and lever states, actin context and power stroke are not mapped."
-    },
-    {
-      "id": "atp_synthase",
-      "technical": "blocked",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "reason": "Membrane registration and symmetry-aware rotor/stator mapping remain unvalidated."
-    },
-    {
-      "id": "protein_folding",
+      "id": "myosin-v",
       "technical": "passed",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "scene_sha256": "495db523e38384ef5774988c13414dbd292e9938b70a54913b3a8da6a2e0626e",
-      "video_sha256": "558279b2565ecb3e1677e6ade736b4250faf3e7d484a63bbb24e0c417de8b141",
-      "prepared_sha256": "524310c0003523aa04d71d4ba49f2db99111bcdf8e788c43f9f980a82d31c090",
-      "continuity_warning_count": 21,
-      "local_output": "pass2_outputs/chignolin-folding-v2"
+      "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
+      "preview_sha256": "fd6588de5b304ad2477a68112b2598c97bfce01fe6d52b0a70b9eaf7074a4edd",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
+    },
+    {
+      "id": "myosin-ii",
+      "technical": "passed",
+      "scene_sha256": "f6c5c858178704a1d2c3579abd7e9c9d2f9073429ac5a300cc0149437768299a",
+      "preview_sha256": "294e2fe15df662fb00b8f67ed45bc03f8a327f4b09cb0ff2054569e7e81c69c7",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
+    },
+    {
+      "id": "atp-synthase",
+      "technical": "passed",
+      "scene_sha256": "7d55dbef935cc27bfb16be292b850c221f62da5590368b5a12cf43f7486cb98c",
+      "preview_sha256": "e81ec54fdaecc199657470fa2dcdbe7e1552d1304d53c6fd04e84b77566fe40e",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
+    },
+    {
+      "id": "folding",
+      "technical": "passed",
+      "scene_sha256": "0e256cd3051156df770b63cb05483408dcebe957d727562c6b2213cd9fe39224",
+      "preview_sha256": "e56341311c4eac02b84c881f0acc5400df5e58ad70eddfac8791b987c57c19b5",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
     },
     {
       "id": "transcription",
-      "technical": "blocked",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "reason": "Polymerase, DNA strands and RNA exit path are not mapped."
+      "technical": "passed",
+      "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
+      "preview_sha256": "5ff311bee38c8bea76439be8d3bef529d46166fcf1f99fbf05282333362231e0",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
     },
     {
       "id": "translation",
-      "technical": "blocked",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "reason": "Compatible mRNA, tRNA and ribosome states are not mapped."
+      "technical": "passed",
+      "scene_sha256": "1b2a838c4f9dcd43edf1bf2b9d66249776a03b69d14fec9edd0c9a24567b2110",
+      "preview_sha256": "062f740ff70b82fabe7df74ba105d3658730cb85612a30bc7a3d813873609e3a",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
     },
     {
       "id": "mitochondria",
-      "technical": "blocked",
-      "scientific_review": "unreviewed",
-      "visual_review": "unreviewed",
-      "reason": "Membrane orientation, compatible complexes and crowding are not established."
+      "technical": "passed",
+      "scene_sha256": "d7c9c109115f61b41530a1367775eb7a4150d28dc40eadcbb291297eb7766bb0",
+      "preview_sha256": "dd2a54a384e80588c8c10fa4aa4cf77f39a685597d37e389769ab38ec2f33e54",
+      "scientific_review": "needs work",
+      "visual_preview_review": "needs work",
+      "production": "pending",
+      "visual_production_review": "unreviewed"
     }
   ]
 }

@@ -11,6 +11,32 @@ import zlib
 
 from .contracts import canonical_hash
 from .worker import atomic_json, run_worker, sha256_file
+from .resources import GpuSampler, preflight
+
+
+def validate_profile(profile):
+    base = {"engine","width","height","fps"}
+    if not isinstance(profile,dict):
+        raise ValueError("render profile must be an object")
+    engine = profile.get("engine")
+    if engine not in {"BLENDER_WORKBENCH","BLENDER_EEVEE_NEXT","CYCLES"}:
+        raise ValueError("unsupported render engine")
+    expected = base if engine == "BLENDER_WORKBENCH" else base|{"samples","device","master_exr"}
+    if (set(profile) != expected or any(type(profile[k]) is not int or profile[k] <= 0 for k in ("width","height","fps"))
+            or profile["width"] > 4096 or profile["height"] > 4096):
+        raise ValueError("invalid render profile")
+    if engine != "BLENDER_WORKBENCH":
+        if (type(profile["samples"]) is not int or not 1 <= profile["samples"] <= 256
+                or type(profile["master_exr"]) is not bool
+                or profile["device"] not in ({"CPU","OPTIX"} if engine == "CYCLES" else {"AUTO"})):
+            raise ValueError("invalid production render settings")
+    return profile
+
+
+def validate_exr(path):
+    with Path(path).open("rb") as stream:
+        if stream.read(4) != b"\x76\x2f\x31\x01" or Path(path).stat().st_size < 128:
+            raise ValueError("invalid OpenEXR master")
 
 
 def validate_png(path, *, width, height):
@@ -66,7 +92,7 @@ def validate_png(path, *, width, height):
     return actual_width, actual_height
 
 
-def write_checkpoint(frame_path, *, frame_number, identity, width, height):
+def write_checkpoint(frame_path, *, frame_number, identity, width, height, master_exr=False):
     if type(frame_number) is not int or frame_number < 1:
         raise ValueError("frame number must be positive")
     if not isinstance(identity, str) or not re.fullmatch(r"[0-9a-f]{64}", identity):
@@ -74,11 +100,15 @@ def write_checkpoint(frame_path, *, frame_number, identity, width, height):
     validate_png(frame_path, width=width, height=height)
     record = {"schema_version": 1, "frame": frame_number, "identity": identity,
               "width": width, "height": height, "sha256": sha256_file(frame_path)}
+    if master_exr:
+        master = Path(frame_path).with_suffix(".exr")
+        validate_exr(master)
+        record["master_sha256"] = sha256_file(master)
     atomic_json(Path(frame_path).with_suffix(".json"), record)
     return record
 
 
-def frame_reusable(frame_path, *, frame_number, identity, width, height):
+def frame_reusable(frame_path, *, frame_number, identity, width, height, master_exr=False):
     try:
         path = Path(frame_path)
         record = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
@@ -86,6 +116,11 @@ def frame_reusable(frame_path, *, frame_number, identity, width, height):
                "identity": identity, "width": width, "height": height}.items()):
             return False
         validate_png(path, width=width, height=height)
+        if master_exr:
+            master = path.with_suffix(".exr")
+            validate_exr(master)
+            if record.get("master_sha256") != sha256_file(master):
+                return False
         return record.get("sha256") == sha256_file(path)
     except (OSError, ValueError, TypeError, AttributeError, struct.error):
         return False
@@ -118,30 +153,31 @@ def exclusive_render_lock(output_dir, job_id):
 
 
 def render_sequence(scene_path, output_dir, frames, profile, blender_executable, profile_id,
-                    *, timeout=600):
+                    *, timeout=600, max_output_gib=20, min_free_gib=2, min_free_vram_mib=512):
     """Render only missing or invalid PNGs for this exact scene and profile."""
     scene_path, output_dir = Path(scene_path).resolve(), Path(output_dir).resolve()
     executable = Path(blender_executable).resolve()
     if not scene_path.is_file() or not executable.is_file():
         raise ValueError("scene and Blender executable must exist")
-    if (not isinstance(profile, dict) or set(profile) != {"engine", "width", "height", "fps"}
-            or profile["engine"] != "BLENDER_WORKBENCH"
-            or any(type(profile[key]) is not int or profile[key] <= 0 for key in ("width", "height", "fps"))
-            or profile["width"] > 4096 or profile["height"] > 4096):
-        raise ValueError("invalid Workbench render profile")
+    validate_profile(profile)
     if (not isinstance(frames, list) or not frames or any(type(f) is not int or f < 1 for f in frames)
             or frames != sorted(set(frames))):
         raise ValueError("frames must be sorted, unique positive integers")
     output_dir.mkdir(parents=True, exist_ok=True)
+    resources = preflight(output_dir,profile,len(frames),max_output_gib=max_output_gib,min_free_gib=min_free_gib,
+                          min_free_vram_mib=min_free_vram_mib)
     job_id = "render-" + uuid.uuid4().hex
-    with exclusive_render_lock(output_dir, job_id):
-        return _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout)
+    with exclusive_render_lock(output_dir, job_id), GpuSampler() as gpu:
+        result = _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout)
+        return {**result,"resource_preflight":resources,"system_gpu_peak_used_mib":gpu.peaks(),
+                "gpu_measurement":"system wide nvidia-smi; includes other processes"}
 
 
 def _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout):
     scene_hash = sha256_file(scene_path)
     identity = render_identity(scene_path, profile, executable)
-    kwargs = {"identity": identity, "width": profile["width"], "height": profile["height"]}
+    kwargs = {"identity": identity, "width": profile["width"], "height": profile["height"],
+              "master_exr":profile.get("master_exr",False)}
     reused = [f for f in frames if frame_reusable(output_dir / f"frame_{f:04d}.png", frame_number=f, **kwargs)]
     pending = [f for f in frames if f not in reused]
     report_path = None

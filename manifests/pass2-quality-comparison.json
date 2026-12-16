@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "width": 1920,
+  "height": 1080,
+  "reference_sha256": "d8d22a69e638e255658a3287132875820346c5a0686433c72a7192cc5689b015",
+  "candidate_sha256": "04bffca80d7b0117b69e7ee036e0483fc06e6ab5b9907916939970b28f4b1768",
+  "mean_absolute_error_8bit": 0.3781179269547325,
+  "psnr_db": 42.69894894649756
+}

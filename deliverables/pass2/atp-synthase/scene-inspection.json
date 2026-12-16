@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "shot_id": "atp-synthase",
+  "scene_sha256": "7d55dbef935cc27bfb16be292b850c221f62da5590368b5a12cf43f7486cb98c",
+  "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+  "sampled_frames": [
+    1,
+    7,
+    49,
+    55,
+    58,
+    83,
+    96,
+    103,
+    144
+  ],
+  "motion_parent_count": 6,
+  "maximum_transform_error": 6.076606542393392e-07,
+  "missing_objects": [],
+  "external_dependencies": [],
+  "issues": [],
+  "blender_version": "5.2.4 LTS"
+}

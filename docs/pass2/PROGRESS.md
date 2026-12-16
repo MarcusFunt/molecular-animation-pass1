@@ -1,5 +1,7 @@
 # BioADK Pass 2 implementation record
 
+This is the historical initial implementation record. See [current status](STATUS.md) for subsequent work and remaining acceptance.
+
 - Specification: `BioADK_Pass_2_Specification_v1.1 _1_.md`, supplied 2026-12-15.
 - Starting repository revision: `43ebf636f7efdc9a1c9e0943046b8c67842d7d22` on `bioadk-pass2`.
 - Pass 1 evidence remains in the original checkout and in this worktree.

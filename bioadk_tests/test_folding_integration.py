@@ -47,6 +47,12 @@ class FoldingIntegrationTests(unittest.TestCase):
             self.assertLess(analysis["samples"][-1]["rmsd_angstrom"], 2)
             self.assertGreaterEqual(analysis["samples"][-1]["native_contact_fraction"], 0.75)
             self.assertTrue((output / "analysis.png").is_file())
+            display = json.loads((output / "display-prepared.json").read_text(encoding="utf-8"))
+            continuity = json.loads((output / "display-continuity.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(display["coordinates"]), 240)
+            self.assertEqual(sum(f is not None for f in display["source_frame_indices"]), 120)
+            self.assertEqual(continuity["display_continuity_warnings"], [])
+            self.assertTrue(continuity["nonlocal_screen_passed"])
             jobs = output / "jobs"
             jobs.mkdir()
             manifest = output / "build.json"
@@ -78,9 +84,10 @@ class FoldingIntegrationTests(unittest.TestCase):
             report = run(output, source_dir=SOURCE, science_python=SCIENCE, blender=BLENDER,
                          ffmpeg=shutil.which("ffmpeg"), ffprobe=shutil.which("ffprobe"), width=160, height=90)
             self.assertEqual(report["technical_status"], "passed")
-            self.assertEqual(report["frame_count"], 151)
-            self.assertAlmostEqual(report["duration_seconds"], 151 / 24)
-            self.assertTrue(report["continuity_warnings"])
+            self.assertEqual(report["frame_count"], 240)
+            self.assertAlmostEqual(report["duration_seconds"], 240 / 24)
+            self.assertFalse(report["continuity_warnings"])
+            self.assertTrue(report["source_continuity_warnings"])
             self.assertEqual(report["scientific_review"], "unreviewed")
             self.assertEqual(report["visual_review"], "unreviewed")
             self.assertTrue((output / "review.mp4").is_file())

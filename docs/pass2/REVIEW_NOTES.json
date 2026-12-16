@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "myosin-v": {
+    "scientific": [
+      "7PLT supplies a bound Va head; 7PMD provides a comparison state. The two-head gait and helical track extension are modeled.",
+      "The controller advances two cycles with a continuous translated seam. Bound backbone traces pass the coarse proximity screen.",
+      "The connecting lever and dimer linkage are omitted; binding kinetics and atomic contacts are not established."
+    ],
+    "visual": [
+      "Sampled preview frames show alternating orange and blue heads on the cyan track; the camera follows the gait.",
+      "At some phases the heads overlap in projection and the short lever traces are difficult to distinguish."
+    ]
+  },
+  "myosin-ii": {
+    "scientific": [
+      "9I8P is registered to the 8EFH actin-bound motor. The lever rotation is fitted about a selected display pivot.",
+      "The actin-relative stroke and detached reset are illustrative; the 25 angstrom stroke and timing are assumed.",
+      "Light chains, nucleotide chemistry and linker strain are omitted. The coarse proximity screen is not an atomic contact test."
+    ],
+    "visual": [
+      "Sampled frames show a lever changing angle against the fixed cyan actin track.",
+      "The small separation between the two moving domains can be hard to see in the wider view."
+    ]
+  },
+  "atp-synthase": {
+    "scientific": [
+      "8H9T subunit identities separate the c ring and central shaft from the stationary components.",
+      "The membrane frame, proton paths, 120 degree dwells and paired substrate/product cues are schematic.",
+      "The scene does not resolve catalytic chemistry, conformational changes or experimentally measured timing."
+    ],
+    "visual": [
+      "The orange rotor contrasts with the blue stator and membrane grid; the paired ligand cue is visible in sampled views.",
+      "The ligand cue is small and the grid gives only a schematic membrane boundary."
+    ]
+  },
+  "transcription": {
+    "scientific": [
+      "1Y77 chain A is assigned as template by antiparallel complementarity to chain C RNA; chain B is non-template.",
+      "DNA advances in the polymerase frame and the RNA extension is modeled. The deposited fragments do not establish bubble kinetics.",
+      "The substrate analogue and nucleotide chemistry are omitted."
+    ],
+    "visual": [
+      "The foreground cutaway exposes the colored DNA and RNA paths in sampled frames.",
+      "Strand motion is subtle at overview scale; a close interaction view would make the exit path clearer."
+    ]
+  },
+  "translation": {
+    "scientific": [
+      "7ST6 and 7ST2 are aligned by 16S rRNA. Pre KA fMet moves from P to E and pre D Pro moves from A to P.",
+      "Pre E is an extra fMet already near the post E position and is deliberately omitted. The mRNA and tRNA paths are modeled rigid fits.",
+      "Peptide extension is a schematic cue; ribosome rotation, EF-G and chemistry are omitted."
+    ],
+    "visual": [
+      "The cutaway reveals blue and orange tRNA traces and the labeled mRNA in sampled frames.",
+      "The peptide cue is small and may need a closer view for teaching."
+    ]
+  },
+  "mitochondria": {
+    "scientific": [
+      "5GUP supplies pig respiratory complexes; 8H9T supplies a human ATP synthase. The side by side layout is inferred.",
+      "The membrane normal points toward the matrix arm. Pump and return markers follow opposing schematic paths.",
+      "The grid and repeated dense arrangement are illustrative and do not establish measured crista density or a species matched assembly."
+    ],
+    "visual": [
+      "The overview separates respiratory complexes from the gold ATP synthase and labels the two membrane sides.",
+      "Small proton cues can be hard to follow in the wide composition."
+    ]
+  },
+  "folding": {
+    "scientific": [
+      "The selected Chignolin source interval covers 0 to 11900 ps. C-alpha RMSD changes from 8.35 to 1.81 angstrom and native-contact fraction from 0 to 0.833.",
+      "All 120 selected samples are retained in 240 display frames. Inserted poses use internal-coordinate interpolation and estimated times.",
+      "The largest adjacent display displacement is 3.764 angstrom, below the 4 angstrom screen. The nonlocal minimum is 4.381 angstrom, above 3 angstrom.",
+      "The trace does not validate all atom geometry or establish a general folding rate."
+    ],
+    "visual": [
+      "The sampled sequence shows an extended trace forming a compact hairpin; the frame labels distinguish modeled display poses.",
+      "A single trace omits side chains and requires continuous playback review by the owner."
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "controllers": {
+    "stroke": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "bound_pre",
+        "transforms": {
+          "core": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "lever": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 0.4965034965034965,
+        "phase": "release",
+        "transforms": {
+          "core": {
+            "translation_angstrom": [
+              25.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "lever": {
+            "translation_angstrom": [
+              25.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              -39.38695733232473,
+              64.26363636937914,
+              -7.22153663035837
+            ],
+            "contact": true
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "settle",
+        "transforms": {
+          "core": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "lever": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          }
+        }
+      }
+    }
+  },
+  "phase_transitions": {
+    "stroke": [
+      {
+        "frame": 1,
+        "phase": "bound_pre",
+        "contacts": {
+          "core": true,
+          "lever": true
+        }
+      },
+      {
+        "frame": 22,
+        "phase": "stroke",
+        "contacts": {
+          "core": true,
+          "lever": true
+        }
+      },
+      {
+        "frame": 63,
+        "phase": "release",
+        "contacts": {
+          "core": true,
+          "lever": true
+        }
+      },
+      {
+        "frame": 77,
+        "phase": "detach",
+        "contacts": {
+          "core": false,
+          "lever": false
+        }
+      },
+      {
+        "frame": 93,
+        "phase": "recovery",
+        "contacts": {
+          "core": false,
+          "lever": false
+        }
+      },
+      {
+        "frame": 120,
+        "phase": "rebind",
+        "contacts": {
+          "core": false,
+          "lever": false
+        }
+      },
+      {
+        "frame": 139,
+        "phase": "settle",
+        "contacts": {
+          "core": true,
+          "lever": true
+        }
+      }
+    ]
+  }
+}

@@ -42,6 +42,10 @@ class Handler(BaseHTTPRequestHandler):
                 "rcsb_primary_citation": {"title": "Experimental structure"}}).encode())
         elif self.path == "/files/4AKE.cif":
             self.reply(200, b"data_4AKE\n_atom_site.Cartn_x\n0.0\n", "chemical/x-mmcif")
+        elif self.path == "/files/4AKE-assembly1.cif":
+            self.reply(200, b"data_XXXX\n_struct.title 'generated assembly'\n_atom_site.Cartn_x\n0.0\n", "chemical/x-mmcif")
+        elif self.path == "/files/3BAD-assembly1.cif":
+            self.reply(200, b"data_XXXX\n_atom_site.Cartn_x\n0.0\n", "chemical/x-mmcif")
         elif self.path == "/files/9BAD.cif":
             self.reply(200, b"<html>not coordinates</html>", "text/html")
         elif self.path == "/files/8BAD.cif":
@@ -102,6 +106,9 @@ class RCSBTests(unittest.TestCase):
             first = client.fetch("4AKE")
             self.assertTrue(Path(first["path"]).is_file())
             self.assertTrue(client.fetch("4AKE", offline=True)["reused"])
+            assembly = client.fetch("4AKE", assembly="1")
+            self.assertTrue(Path(assembly["path"]).is_file())
+            self.assertTrue(client.fetch("4AKE", assembly="1", offline=True)["reused"])
             Path(first["path"]).write_bytes(b"corrupt")
             with self.assertRaises(RuntimeError):
                 client.fetch("4AKE", offline=True)
@@ -111,6 +118,8 @@ class RCSBTests(unittest.TestCase):
             self.assertEqual(Path(first["path"]).read_bytes(), b"corrupt")
             with self.assertRaises(RuntimeError):
                 client.fetch("9BAD")
+            with self.assertRaises(RuntimeError):
+                client.fetch("3BAD", assembly="1")
             with self.assertRaises(RuntimeError):
                 client.fetch("8BAD")
             self.assertFalse(Path(temp, "records", "8BAD.json").exists())

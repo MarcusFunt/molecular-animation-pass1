@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "atp-synthase-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+  "decision": "needs work",
+  "observations": [
+    "8H9T subunit identities separate the c ring and central shaft from the stationary components.",
+    "The membrane frame, proton paths, 120 degree dwells and paired substrate/product cues are schematic.",
+    "The scene does not resolve catalytic chemistry, conformational changes or experimentally measured timing."
+  ],
+  "unresolved_issues": [
+    "Independent human scientific review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:42:52.655671+00:00"
+}

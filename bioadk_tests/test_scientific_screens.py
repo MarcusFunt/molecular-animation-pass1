@@ -1,0 +1,47 @@
+import importlib.util
+import unittest
+
+SCIENCE = bool(importlib.util.find_spec("numpy") and importlib.util.find_spec("scipy"))
+if SCIENCE:
+    from bioadk.shot_preparation import controller, transform
+    from bioadk.shot_validation import mechanism_screens
+
+
+@unittest.skipUnless(SCIENCE,"scientific Python dependencies are required")
+class ScientificScreenTests(unittest.TestCase):
+    def test_swapped_rotor_is_rejected(self):
+        rotation = controller("rotation",4,1,
+            [(0,{"rotor":transform()},{"rotor":True},"start"),
+             (1,{"rotor":transform(r=[0,0,360])},{"rotor":True},"end")],
+            {"rotor":[0,0,0]},"membrane")
+        protons = controller("protons",4,1,
+            [(0,{"ion":transform()},{"ion":False},"start"),
+             (1,{"ion":transform([0,0,55])},{"ion":False},"end")],
+            {"ion":[0,0,0]},"membrane")
+        objects = {"rotor":{"label_asym_id":"D,E,F,G,H,I,J,K,L,M,Y","controller_id":"rotation"},
+                   "stator":{"label_asym_id":"A,B,C","controller_id":None}}
+        checks = mechanism_screens({"id":"atp-synthase"},objects,{"rotation":rotation,"protons":protons})
+        self.assertTrue(all(x["passed"] for x in checks.values()))
+        objects["rotor"]["label_asym_id"] = "A,B,C"
+        checks = mechanism_screens({"id":"atp-synthase"},objects,{"rotation":rotation,"protons":protons})
+        self.assertFalse(checks["rotor_stator_roles"]["passed"])
+
+    def test_stationary_wrong_trna_is_rejected(self):
+        start = {k:transform() for k in ("fmet","pro","mrna")}
+        end = {k:transform([10,0,0]) for k in start}
+        contacts = {k:True for k in start}
+        ctrl = controller("translocate",4,1,[(0,start,contacts,"pre"),(1,end,contacts,"post")],
+                          {k:[0,0,0] for k in start},"ribosome")
+        objects = {k:{"label_asym_id":v} for k,v in {"fmet":"E","pro":"D","mrna":"JA"}.items()}
+        checks = mechanism_screens({"id":"translation"},objects,{"translocate":ctrl})
+        self.assertFalse(checks["pre_site_identities"]["passed"])
+        objects["fmet"]["label_asym_id"] = "KA"
+        self.assertTrue(mechanism_screens({"id":"translation"},objects,{"translocate":ctrl})
+                        ["pre_site_identities"]["passed"])
+        ctrl["phases"][-1]["components"]["fmet"]["to"] = transform()
+        self.assertFalse(mechanism_screens({"id":"translation"},objects,{"translocate":ctrl})
+                         ["translocation"]["passed"])
+
+
+if __name__=="__main__":
+    unittest.main()

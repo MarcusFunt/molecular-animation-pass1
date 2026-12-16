@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "folding-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "e56341311c4eac02b84c881f0acc5400df5e58ad70eddfac8791b987c57c19b5",
+  "decision": "needs work",
+  "observations": [
+    "The sampled sequence shows an extended trace forming a compact hairpin; the frame labels distinguish modeled display poses.",
+    "A single trace omits side chains and requires continuous playback review by the owner."
+  ],
+  "unresolved_issues": [
+    "Independent human visual review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:46:33.103153+00:00"
+}

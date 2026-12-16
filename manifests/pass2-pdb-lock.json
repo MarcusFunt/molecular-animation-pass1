@@ -1,0 +1,62 @@
+{
+  "va_rigor": {
+    "accession": "7PLT",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/7PLT-assembly1.cif",
+    "sha256": "5db94d7d84ab12b5436d81876d2e074a5cc4223c7169dc84107a5dc191507699"
+  },
+  "va_post": {
+    "accession": "7PMD",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/7PMD-assembly1.cif",
+    "sha256": "fbfb2b32a83ecb8f4114da9eb0f25b7af4c3ee373db9fc209aad2e081ad163e8"
+  },
+  "actin": {
+    "accession": "6C1D",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/6C1D-assembly1.cif",
+    "sha256": "ff9ce9221fa2ed6597e385588ec6de67e633b61c89fc9f45b3c9aae92f930a1c"
+  },
+  "cardiac": {
+    "accession": "8EFH",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/8EFH-assembly1.cif",
+    "sha256": "f9df55884c5da77bf155f6eee5dd94a391e8851a4a58dfdf463a79d81dc12fed"
+  },
+  "cardiac_pre": {
+    "accession": "9I8P",
+    "assembly": null,
+    "url": "https://files.rcsb.org/download/9I8P.cif",
+    "sha256": "a67db3f2658d785dbd6f2d515d9e17d9ec3a61413c0b96a71c5219473c991322"
+  },
+  "atp": {
+    "accession": "8H9T",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/8H9T-assembly1.cif",
+    "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+  },
+  "pol": {
+    "accession": "1Y77",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/1Y77-assembly1.cif",
+    "sha256": "d3407afca8acd086a8750bbe0ac471394cd65fad5f90b477d32941b5f82d2795"
+  },
+  "rib_pre": {
+    "accession": "7ST6",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/7ST6-assembly1.cif",
+    "sha256": "636989f229a62df828d72169dd69704891b6ef3808801865fa842e9c643dbcb8"
+  },
+  "rib_post": {
+    "accession": "7ST2",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/7ST2-assembly1.cif",
+    "sha256": "d019177d56712f8d1c0ea3acbc2f198a48cc9765609e46716c3a2902041742d3"
+  },
+  "resp": {
+    "accession": "5GUP",
+    "assembly": "1",
+    "url": "https://files.rcsb.org/download/5GUP-assembly1.cif",
+    "sha256": "66b3c361716e9b05ee19b2f8b05fb8df9480ad02e68f125018f52e4383afeef0"
+  }
+}

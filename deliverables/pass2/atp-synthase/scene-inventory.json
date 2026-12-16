@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "shot_id": "atp-synthase",
+  "scene_spec_sha256": "e2045b124ba1b29a89c84d3aa5dfeddb5a809c2b413d87079fe622eb5b67d5a9",
+  "scene_sha256": "7d55dbef935cc27bfb16be292b850c221f62da5590368b5a12cf43f7486cb98c",
+  "frame_range": [
+    1,
+    144
+  ],
+  "fps": 24,
+  "object_count": 55,
+  "molecular_trace_count": 2,
+  "context_object_count": 37,
+  "controller_count": 3,
+  "import_instance_count": 0,
+  "controllers": {
+    "rotation": {
+      "cycle_frames": 144,
+      "cycles": 1,
+      "evidence": "illustrative",
+      "reference_frame": "c-ring axis; matrix side +Z",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "dwell",
+          "contacts": {
+            "rotor": true
+          }
+        },
+        {
+          "frame": 8,
+          "phase": "rotate",
+          "contacts": {
+            "rotor": true
+          }
+        },
+        {
+          "frame": 49,
+          "phase": "dwell",
+          "contacts": {
+            "rotor": true
+          }
+        },
+        {
+          "frame": 56,
+          "phase": "rotate",
+          "contacts": {
+            "rotor": true
+          }
+        },
+        {
+          "frame": 97,
+          "phase": "dwell",
+          "contacts": {
+            "rotor": true
+          }
+        },
+        {
+          "frame": 103,
+          "phase": "rotate",
+          "contacts": {
+            "rotor": true
+          }
+        }
+      ]
+    },
+    "protons": {
+      "cycle_frames": 144,
+      "cycles": 1,
+      "evidence": "illustrative",
+      "reference_frame": "schematic proton passage along membrane normal",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "inlet",
+          "contacts": {
+            "ion": false
+          }
+        }
+      ]
+    },
+    "ligands": {
+      "cycle_frames": 144,
+      "cycles": 1,
+      "evidence": "illustrative",
+      "reference_frame": "schematic beta catalytic site; enlarged ligand cues",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "substrates",
+          "contacts": {
+            "adp": false,
+            "phosphate": false
+          }
+        },
+        {
+          "frame": 59,
+          "phase": "bind",
+          "contacts": {
+            "adp": false,
+            "phosphate": false
+          }
+        },
+        {
+          "frame": 83,
+          "phase": "schematic_catalysis",
+          "contacts": {
+            "adp": false,
+            "phosphate": false
+          }
+        }
+      ]
+    }
+  },
+  "source_count": 1,
+  "source_hashes": {
+    "pdb:8H9T": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730"
+  },
+  "render_engine_at_build": "BLENDER_WORKBENCH",
+  "resolution": [
+    640,
+    360
+  ],
+  "external_dependencies": []
+}

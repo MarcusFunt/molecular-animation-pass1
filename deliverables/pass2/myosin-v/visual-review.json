@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-v-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "fd6588de5b304ad2477a68112b2598c97bfce01fe6d52b0a70b9eaf7074a4edd",
+  "decision": "needs work",
+  "observations": [
+    "Sampled preview frames show alternating orange and blue heads on the cyan track; the camera follows the gait.",
+    "At some phases the heads overlap in projection and the short lever traces are difficult to distinguish."
+  ],
+  "unresolved_issues": [
+    "Independent human visual review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:42:52.314914+00:00"
+}

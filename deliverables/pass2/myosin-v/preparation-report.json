@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-v",
+  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+  "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+  "software": {
+    "numpy": "2.4.6",
+    "biopython": "1.88"
+  },
+  "sources": [
+    {
+      "accession": "7PLT",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/7PLT-assembly1.cif",
+      "sha256": "5db94d7d84ab12b5436d81876d2e074a5cc4223c7169dc84107a5dc191507699",
+      "metadata": {
+        "title": [
+          "Cryo-EM structure of the actomyosin-V complex in the rigor state (central 1er)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "High-resolution structures of the actomyosin-V complex in three nucleotide states provide insights into the force generation mechanism."
+        ],
+        "citation_doi": [
+          "10.7554/eLife.73724"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    {
+      "accession": "7PMD",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/7PMD-assembly1.cif",
+      "sha256": "fbfb2b32a83ecb8f4114da9eb0f25b7af4c3ee373db9fc209aad2e081ad163e8",
+      "metadata": {
+        "title": [
+          "Cryo-EM structure of the actomyosin-V complex in the post-rigor transition state (AppNHp, central 1er)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "High-resolution structures of the actomyosin-V complex in three nucleotide states provide insights into the force generation mechanism."
+        ],
+        "citation_doi": [
+          "10.7554/eLife.73724"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    },
+    {
+      "accession": "6C1D",
+      "assembly": "1",
+      "url": "https://files.rcsb.org/download/6C1D-assembly1.cif",
+      "sha256": "ff9ce9221fa2ed6597e385588ec6de67e633b61c89fc9f45b3c9aae92f930a1c",
+      "metadata": {
+        "title": [
+          "High-Resolution Cryo-EM Structures of Actin-bound Myosin States Reveal the Mechanism of Myosin Force Sensing"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "High-resolution cryo-EM structures of actin-bound myosin states reveal the mechanism of myosin force sensing."
+        ],
+        "citation_doi": [
+          "10.1073/pnas.1718316115"
+        ]
+      },
+      "rights": "PDB archive CC0; cite original authors",
+      "rights_url": "https://www.rcsb.org/pages/usage-policy"
+    }
+  ],
+  "analysis": {
+    "actin_registration": {
+      "rotation_row_vector": [
+        [
+          0.42061930980961776,
+          -0.9069720436537316,
+          0.02193417985370259
+        ],
+        [
+          -0.9071175394747549,
+          -0.42004817137507455,
+          0.02640650112609004
+        ],
+        [
+          -0.014736546153914676,
+          -0.031003963537430332,
+          -0.9994106205421391
+        ]
+      ],
+      "translation_angstrom": [
+        396.7436869856678,
+        453.51654557462143,
+        384.64130209729797
+      ],
+      "fit": {
+        "sequence_alignment_pairs": 372,
+        "retained_pairs": 372,
+        "identity_fraction": 0.9973118279569892,
+        "rmsd_angstrom": 0.7432049546868215,
+        "max_retained_residual_angstrom": 4.5013720213689625,
+        "outlier_cutoff_angstrom": 5.0
+      },
+      "limitations": [
+        "Sequence-guided least-squares rigid fitting; no domain-specific mapping was inferred.",
+        "Rigid-fit quality and sequence identity do not establish state compatibility or mechanism."
+      ]
+    },
+    "actin_step_fit": {
+      "rotation_row_vector": [
+        [
+          0.9999999999999999,
+          6.635242770280237e-17,
+          1.648750333887645e-17
+        ],
+        [
+          1.265615419700243e-16,
+          -0.9739191917380098,
+          -0.2268951475117573
+        ],
+        [
+          1.1764731565462002e-16,
+          0.22689514751175727,
+          -0.9739191917380094
+        ]
+      ],
+      "translation_angstrom": [
+        27.62806918829091,
+        -1.5276668818842154e-13,
+        2.2026824808563106e-13
+      ],
+      "fit": {
+        "sequence_alignment_pairs": 375,
+        "retained_pairs": 375,
+        "identity_fraction": 1.0,
+        "rmsd_angstrom": 0.0007178292851280403,
+        "max_retained_residual_angstrom": 0.001247398443105975,
+        "outlier_cutoff_angstrom": 5.0
+      },
+      "limitations": [
+        "Sequence-guided least-squares rigid fitting; no domain-specific mapping was inferred.",
+        "Rigid-fit quality and sequence identity do not establish state compatibility or mechanism."
+      ]
+    },
+    "actin_rise_angstrom": 27.628069188290866,
+    "cycle_displacement_angstrom": 718.3297988955637,
+    "cycle_rotation_degrees": -19.027037232686112,
+    "post_rigor_core_fit": {
+      "rotation_row_vector": [
+        [
+          0.9996075331174621,
+          -0.011341869515234184,
+          -0.02561526362780139
+        ],
+        [
+          0.012668750369531032,
+          0.9985538513152035,
+          0.052246615083173506
+        ],
+        [
+          0.024985645857109676,
+          -0.052550623397578364,
+          0.9983056393117432
+        ]
+      ],
+      "translation_angstrom": [
+        -11.755161357194538,
+        1.7065593335319704,
+        -11.155865090291684
+      ],
+      "fit": {
+        "sequence_alignment_pairs": 597,
+        "retained_pairs": 597,
+        "identity_fraction": 1.0,
+        "rmsd_angstrom": 0.432392515355819,
+        "max_retained_residual_angstrom": 3.406570385546381,
+        "outlier_cutoff_angstrom": 5.0
+      },
+      "limitations": [
+        "Sequence-guided least-squares rigid fitting; no domain-specific mapping was inferred.",
+        "Rigid-fit quality and sequence identity do not establish state compatibility or mechanism."
+      ]
+    },
+    "limits": [
+      "Two-head hand-over-hand gait and track polarity are schematic.",
+      "7PLT supplies a bound motor and light chain; 7PMD is a post-rigor comparison, not a timed step.",
+      "The second head and track extension are modeled; linker geometry is omitted.",
+      "Bound endpoints follow the fitted actin screw repeat; the swing path is illustrative."
+    ]
+  }
+}
