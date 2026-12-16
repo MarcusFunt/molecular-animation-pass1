@@ -10,6 +10,8 @@ import hashlib
 import math
 from pathlib import Path
 
+from .pdb_ids import cif_identity, normalize_pdb_id
+
 
 _AA3 = {
     "ALA":"A", "ARG":"R", "ASN":"N", "ASP":"D", "CYS":"C", "GLN":"Q",
@@ -50,8 +52,10 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
     if not path.is_file():
         raise ValueError(f"coordinate source does not exist: {path}")
     data_bytes = path.read_bytes()
-    if not data_bytes.lstrip().lower().startswith(b"data_") or b"_atom_site." not in data_bytes:
-        raise ValueError("source is not a recognizable PDBx/mmCIF coordinate file")
+    accession = normalize_pdb_id(accession).accession
+    identity = cif_identity(data_bytes, accession, assembly=assembly is not None)
+    if identity["status"] == "rejected":
+        raise ValueError("coordinate file identity does not match the requested PDB entry")
     try:
         from Bio.PDB.MMCIF2Dict import MMCIF2Dict
     except ImportError as exc:
@@ -160,7 +164,8 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
         item["atom_selection"] = "CA" if "polypeptide" in polymer_type else "P or C4' fallback"
     if selected is not None and selected - set(chains):
         raise ValueError(f"selected label chain IDs have no polymer backbone coordinates: {sorted(selected - set(chains))}")
-    return {"schema_version": 1, "accession": accession.upper(), "assembly": assembly,
+    return {"schema_version": 1, "accession": accession, "assembly": assembly,
+            "coordinate_identity": identity,
             "source_path": str(path), "source_sha256": hashlib.sha256(data_bytes).hexdigest(),
             "metadata": metadata,
             "units": "angstrom", "chains": chains,

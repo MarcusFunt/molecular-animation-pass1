@@ -12,13 +12,12 @@ from urllib.request import Request, urlopen
 import uuid
 
 from .contracts import canonical_hash
+from .pdb_ids import cif_identity, normalize_pdb_id
 from .worker import atomic_json, sha256_file
 
 
 def _accession(value):
-    if not isinstance(value, str) or not re.fullmatch(r"[0-9][A-Za-z0-9]{3}", value):
-        raise ValueError("PDB accession must be a four-character PDB ID")
-    return value.upper()
+    return normalize_pdb_id(value).accession
 
 
 def _now():
@@ -35,12 +34,7 @@ def _basic_cif(data, accession, *, assembly=False):
     title are present. Ordinary entry files still require their accession in
     the data-block name.
     """
-    header = data.lstrip().lower()
-    if b"_atom_site." not in data:
-        return False
-    if re.match(rb"data_" + re.escape(accession.lower().encode()) + rb"(?:\s|#|$)", header):
-        return True
-    return bool(assembly and header.startswith(b"data_xxxx") and b"_struct.title" in data)
+    return cif_identity(data, accession, assembly=assembly)["status"] != "rejected"
 
 
 class RCSBClient:
@@ -101,7 +95,8 @@ class RCSBClient:
         path = self.cache_dir / "metadata" / f"{accession}.json"
         try:
             cached = json.loads(path.read_text(encoding="utf-8"))
-            if cached["metadata"].get("rcsb_id", "").upper() != accession or canonical_hash(cached["metadata"]) != cached["metadata_sha256"]:
+            if (_accession(cached["metadata"].get("rcsb_id", "")) != accession
+                    or canonical_hash(cached["metadata"]) != cached["metadata_sha256"]):
                 raise ValueError("metadata cache identity mismatch")
             age = _now() - datetime.fromisoformat(cached["retrieved_at"])
             stale = age > timedelta(days=7)
@@ -113,7 +108,7 @@ class RCSBClient:
             raise RuntimeError(f"no verified offline metadata for {accession}")
         try:
             metadata = json.loads(self._request(f"{self.data_url}/{accession}"))
-            if metadata.get("rcsb_id", "").upper() != accession:
+            if _accession(metadata.get("rcsb_id", "")) != accession:
                 raise ValueError("entry identity mismatch")
         except (ValueError, TypeError, AttributeError) as exc:
             raise RuntimeError(f"invalid metadata for {accession}") from exc
@@ -160,10 +155,13 @@ class RCSBClient:
             finally:
                 if temporary.exists():
                     temporary.unlink()
-        record = {"schema_version": 1, "accession": accession, "assembly": assembly, "url": url,
+        record = {"schema_version": 1, "accession": accession,
+                  "canonical_accession": normalize_pdb_id(accession).canonical,
+                  "coordinate_identity": cif_identity(data, accession, assembly=assembly is not None),
+                  "assembly": assembly, "url": url,
                   "retrieved_at": _now().isoformat(), "sha256": digest,
                   "relative_path": str(destination.relative_to(self.cache_dir)),
-                  "validation": "basic mmCIF coordinate markers; full parse and scientific assessment required",
+                  "validation": "mmCIF identity and coordinate markers; generated assemblies may require URL provenance",
                   "rights": "unresolved"}
         atomic_json(index, record)
         return {**record, "path": str(destination), "reused": False}

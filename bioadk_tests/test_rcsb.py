@@ -2,6 +2,7 @@ import json
 import tempfile
 import threading
 import unittest
+from unittest.mock import patch
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -124,6 +125,25 @@ class RCSBTests(unittest.TestCase):
                 client.fetch("8BAD")
             self.assertFalse(Path(temp, "records", "8BAD.json").exists())
             self.assertEqual(list(Path(temp).rglob("*.partial")), [])
+
+    def test_extended_alias_reuses_legacy_cache(self):
+        with tempfile.TemporaryDirectory() as temp:
+            client = self.client(temp)
+            first = client.fetch("4AKE")
+            alias = client.fetch("pdb_00004ake", offline=True)
+            self.assertEqual(first["sha256"], alias["sha256"])
+            self.assertEqual(first["path"], alias["path"])
+            self.assertTrue(alias["reused"])
+
+    def test_extended_only_download_preserves_identifier(self):
+        with tempfile.TemporaryDirectory() as temp:
+            client = self.client(temp)
+            data = b"data_pdb_1000abcd\n_entry.id pdb_1000abcd\n_atom_site.Cartn_x\n"
+            with patch.object(client, "_request", return_value=data) as request:
+                record = client.fetch("PDB_1000ABCD")
+            self.assertEqual(record["accession"], "pdb_1000abcd")
+            self.assertIn("pdb_1000abcd.cif", request.call_args.args[0])
+            self.assertTrue(client.fetch("pdb_1000abcd", offline=True)["reused"])
 
 
 if __name__ == "__main__":

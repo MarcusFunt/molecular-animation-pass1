@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 
 from .mmcif import prepare_mmcif
+from .pdb_ids import normalize_pdb_id
 from .rcsb import RCSBClient
 from .structure_mapping import align_trace, sequence_pairs
 from .worker import atomic_json
@@ -76,6 +77,8 @@ def source(client, key):
     accession, assembly = CATALOG[key]
     record = client.fetch(accession, assembly=assembly, offline=True)
     lock = json.loads((Path(__file__).resolve().parents[1]/"manifests"/"pass2-pdb-lock.json").read_text(encoding="utf-8"))
+    if normalize_pdb_id(record["accession"]).canonical != normalize_pdb_id(lock[key]["accession"]).canonical:
+        raise ValueError(f"{accession} does not match the pinned Pass 2 source identity")
     if record["sha256"] != lock[key]["sha256"]:
         raise ValueError(f"{accession} does not match the pinned Pass 2 source hash")
     data = prepare_mmcif(record["path"], accession=accession, assembly=assembly)
