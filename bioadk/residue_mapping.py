@@ -1,5 +1,7 @@
 """Inspectable residue mappings with explicit numbering and ambiguity."""
 
+from copy import deepcopy
+
 from .contracts import canonical_hash
 from .pdb_ids import normalize_pdb_id
 from .sequence_coordinates import verify_sequence_snapshot
@@ -164,6 +166,8 @@ def map_residues(source_chain: dict, target_chain: dict, *, reference_mapping: d
             "source_fraction": len(pairs) / len(source), "target_fraction": len(pairs) / len(target),
             "observed_in_both": observed_both, "identity_fraction": identity},
         "warnings": warnings, "biological_review": "required"}
+    if reference_mapping is not None:
+        result["reference_snapshots"] = deepcopy(reference_mapping)
     return {**result, "mapping_sha256": canonical_hash(result)}
 
 

@@ -187,24 +187,90 @@ def fetch_validation(client, accession, *, offline=False, archive=None):
     return record
 
 
+_METRIC_RANGES = {
+    "resolution": (0, None), "r_work": (0, 1), "r_free": (0, 1),
+    "clashscore": (0, None), "rama_outliers": (0, 100),
+    "rotamer_outliers": (0, 100), "q_score": (0, 1),
+}
+
+
+def validate_shot_requirements(requirements):
+    """Validate explicit, method-appropriate limits supplied for a shot."""
+    allowed = {"assembly_id", "required_entity_ids", "required_chain_ids", "required_component_ids",
+               "minimum_observed_fraction", "validation_limits", "minimum_mapped_fraction",
+               "minimum_sequence_identity", "required_residue_ranges"}
+    if not isinstance(requirements, dict) or set(requirements) - allowed:
+        raise ValueError("unsupported shot requirements")
+    for key in ("required_entity_ids", "required_chain_ids", "required_component_ids"):
+        if key in requirements and (not isinstance(requirements[key], list)
+                or any(not isinstance(v, str) or not v.strip() for v in requirements[key])
+                or len(set(requirements[key])) != len(requirements[key])):
+            raise ValueError(f"{key} must be a list of identifiers")
+    for key in ("minimum_observed_fraction", "minimum_mapped_fraction", "minimum_sequence_identity"):
+        minimum = requirements.get(key)
+        if minimum is not None and (type(minimum) not in (int, float)
+                                    or not math.isfinite(minimum) or not 0 <= minimum <= 1):
+            raise ValueError(f"{key} must be between zero and one")
+    assembly = requirements.get("assembly_id")
+    if assembly is not None and (not isinstance(assembly, str) or not re.fullmatch(r"[1-9][0-9]*", assembly)):
+        raise ValueError("assembly_id must be a positive numeric string")
+    regions = requirements.get("required_residue_ranges", {})
+    if not isinstance(regions, dict):
+        raise ValueError("required_residue_ranges must map label chains to ranges")
+    for chain, ranges in regions.items():
+        if not isinstance(chain, str) or not chain.strip() or not isinstance(ranges, list) or not 1 <= len(ranges) <= 1000:
+            raise ValueError("invalid required residue ranges")
+        previous = 0
+        for bounds in ranges:
+            if (not isinstance(bounds, list) or len(bounds) != 2 or any(type(n) is not int for n in bounds)
+                    or not previous < bounds[0] <= bounds[1] <= 1_000_000):
+                raise ValueError("residue ranges must be ordered, disjoint, positive label sequence positions")
+            previous = bounds[1]
+    limits = requirements.get("validation_limits", {})
+    if not isinstance(limits, dict) or ("validation_limits" in requirements and not limits):
+        raise ValueError("validation_limits must be a nonempty metric-to-bounds object")
+    for metric, bounds in limits.items():
+        if (metric not in _METRIC_RANGES or not isinstance(bounds, dict) or not bounds
+                or set(bounds) - {"min", "max"}):
+            raise ValueError(f"unsupported validation limit: {metric}")
+        low, high = _METRIC_RANGES[metric]
+        for value in bounds.values():
+            if (type(value) not in (int, float) or not math.isfinite(value) or value < low
+                    or (high is not None and value > high) or (metric == "resolution" and value == 0)):
+                raise ValueError(f"invalid {metric} validation bound")
+        if "min" in bounds and "max" in bounds and bounds["min"] > bounds["max"]:
+            raise ValueError(f"reversed {metric} validation bounds")
+    return requirements
+
+
+def _quality_limits(validation, limits):
+    checks = []
+    for metric, bounds in sorted(limits.items()):
+        evidence = (validation or {}).get("metrics", {}).get(metric, {})
+        value = evidence.get("value")
+        if (evidence.get("status") != "available" or type(value) not in (int, float)
+                or not math.isfinite(value)):
+            status = "unverified"
+        elif ("min" in bounds and value < bounds["min"]) or ("max" in bounds and value > bounds["max"]):
+            status = "unmet"
+        else:
+            status = "passed"
+        checks.append({"metric": metric, "bounds": bounds, "value": value,
+                       "unit": evidence.get("unit"), "status": status})
+    statuses = {check["status"] for check in checks}
+    status = ("not_requested" if not checks else "unmet" if "unmet" in statuses
+              else "unverified" if "unverified" in statuses else "passed")
+    return {"status": status, "checks": checks, "scope": "entry"}
+
+
 def assess_candidate(candidate: dict, prepared: dict | None = None, validation: dict | None = None,
                      *, requirements: dict | None = None) -> dict:
     """Assess evidence by criterion. Human scientific and visual review remain open."""
     if not verify_candidate_record(candidate):
         raise ValueError("candidate record failed its identity or hash check")
     identity = normalize_pdb_id(candidate["accession"])
-    requirements = requirements or {}
-    allowed = {"assembly_id", "required_entity_ids", "required_chain_ids", "required_component_ids",
-               "minimum_observed_fraction"}
-    if not isinstance(requirements, dict) or set(requirements) - allowed:
-        raise ValueError("unsupported shot requirements")
-    for key in ("required_entity_ids", "required_chain_ids", "required_component_ids"):
-        if key in requirements and (not isinstance(requirements[key], list)
-                or any(not isinstance(v, str) or not v for v in requirements[key])):
-            raise ValueError(f"{key} must be a list of identifiers")
+    requirements = validate_shot_requirements({} if requirements is None else requirements)
     minimum = requirements.get("minimum_observed_fraction")
-    if minimum is not None and (type(minimum) not in (int, float) or not 0 <= minimum <= 1):
-        raise ValueError("minimum_observed_fraction must be between zero and one")
     assembly_id = requirements.get("assembly_id")
     if assembly_id is not None and (not isinstance(assembly_id, str)
             or assembly_id not in {a["assembly_id"] for a in candidate.get("assemblies", [])}):
@@ -223,8 +289,9 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
                                "source_url": validation["source_url"], "raw_sha256": validation["raw_sha256"]}
     else:
         validation_criterion = {"status": "unverified", "reason": "No verified validation report supplied."}
+    quality = _quality_limits(validation, requirements.get("validation_limits", {}))
     warnings, questions, exclusions, coverage = [], [], [], {}
-    chains = {}
+    chains, observed_positions = {}, {}
     if prepared is not None:
         from .mmcif import prepared_trace_hash
         if (normalize_pdb_id(prepared.get("accession")).canonical != identity.canonical
@@ -249,10 +316,19 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
             observed = {str(r["label_seq_id"]) for r in chain.get("residues", [])
                         if r.get("label_seq_id") is not None and valid_coordinate(r)}
             valid = {s for s in observed if s.isdigit() and (length is None or 1 <= int(s) <= length)}
+            observed_positions[chain_id] = {int(s) for s in valid}
             fraction = len(valid) / length if length and len(valid) <= length else None
             coverage[chain_id] = {"entity_id": chain.get("entity_id"), "observed_residues": len(valid),
                                   "sequence_length": length, "fraction": fraction}
-    required_chains = set(requirements.get("required_chain_ids", []))
+    required_regions = requirements.get("required_residue_ranges", {})
+    regions = []
+    for chain, ranges in sorted(required_regions.items()):
+        for start, end in ranges:
+            count = sum(start <= pos <= end for pos in observed_positions.get(chain, ()))
+            status = "unverified" if prepared is None else "observed" if count == end - start + 1 else "unmet"
+            regions.append({"chain_id": chain, "start": start, "end": end, "observed_residues": count,
+                            "status": status})
+    required_chains = set(requirements.get("required_chain_ids", [])) | set(required_regions)
     required_entities = set(requirements.get("required_entity_ids", []))
     observed_entities = {str(c.get("entity_id")) for c in chains.values()}
     if prepared is None:
@@ -265,6 +341,10 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
         if required_entities - observed_entities:
             exclusions.append({"criterion": "coverage", "reason": "Required entities are absent.",
                                "identifiers": sorted(required_entities - observed_entities)})
+    elif any(region["status"] == "unmet" for region in regions):
+        coverage_status = "unmet"
+        exclusions.append({"criterion": "coverage", "reason": "Required residue ranges contain unobserved positions.",
+                           "regions": [region for region in regions if region["status"] == "unmet"]})
     elif minimum is not None and any(c["fraction"] is not None and c["fraction"] < minimum
                                       for c in coverage.values()):
         coverage_status = "unmet"
@@ -286,6 +366,14 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
                            "identifiers": sorted(required_components - observed_components)})
     if validation_criterion["status"] == "unverified":
         warnings.append("Experimental validation is unavailable.")
+    for check in quality["checks"]:
+        if check["status"] == "unverified":
+            warnings.append(f"Required validation metric {check['metric']} is unavailable or inapplicable.")
+        elif check["status"] == "unmet":
+            exclusions.append({"criterion": "quality", "reason": "A validation limit was not met.",
+                               "metric": check["metric"], "value": check["value"], "bounds": check["bounds"]})
+    if quality["status"] in ("unmet", "unverified"):
+        questions.append("Resolve the requested method-specific validation limits.")
     if coverage_status != "observed":
         questions.append("Confirm the required chains and local residue coverage for the shot.")
     if component_status in ("unverified", "unmet"):
@@ -293,6 +381,7 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
     questions.append("Review biological state and mechanism against the intended animation.")
     return _seal({"schema_version": 1, "accession": identity.accession,
         "candidate_sha256": candidate["record_sha256"], "requirements": requirements,
+        "validation_report": validation,
         "prepared_source_sha256": prepared.get("source_sha256") if prepared else None,
         "prepared_sha256": canonical_hash(prepared) if prepared else None,
         "prepared_trace_sha256": prepared_trace_hash(prepared) if prepared else None,
@@ -300,7 +389,8 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
         "prepared_assembly_id": prepared.get("assembly") if prepared else None,
         "prepared_coordinate_basis": prepared.get("coordinate_basis") if prepared else None,
         "prepared_chain_ids": sorted(chains),
-        "criteria": {"validation": validation_criterion, "coverage": {"status": coverage_status, "chains": coverage},
+        "criteria": {"validation": validation_criterion, "quality": quality,
+            "coverage": {"status": coverage_status, "chains": coverage, "required_regions": regions},
             "components": {"status": component_status, "required": sorted(required_components),
                 "observed": sorted(observed_components),
                 "missing": sorted(required_components - observed_components) if components is not None else None}},

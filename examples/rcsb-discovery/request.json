@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "intent": {
+    "molecule": "Adenylate kinase",
+    "organism": "Escherichia coli",
+    "mechanism": "open and closed domain conformations"
+  },
+  "query": {
+    "type": "group",
+    "logical_operator": "and",
+    "nodes": [
+      {
+        "type": "terminal",
+        "service": "text",
+        "parameters": {
+          "attribute": "rcsb_polymer_entity.pdbx_description",
+          "operator": "exact_match",
+          "value": "Adenylate kinase"
+        }
+      },
+      {
+        "type": "terminal",
+        "service": "text",
+        "parameters": {
+          "attribute": "rcsb_entity_source_organism.ncbi_scientific_name",
+          "operator": "exact_match",
+          "value": "Escherichia coli"
+        }
+      },
+      {
+        "type": "terminal",
+        "service": "text",
+        "parameters": {
+          "attribute": "exptl.method",
+          "operator": "exact_match",
+          "value": "X-RAY DIFFRACTION"
+        }
+      }
+    ]
+  },
+  "requirements": {
+    "minimum_observed_fraction": 0.9,
+    "minimum_mapped_fraction": 0.85,
+    "minimum_sequence_identity": 0.9,
+    "validation_limits": {
+      "resolution": {"max": 3.0},
+      "r_free": {"max": 0.3}
+    }
+  },
+  "limits": {
+    "max_candidates": 5,
+    "page_size": 5,
+    "max_assemblies_per_candidate": 3
+  }
+}
