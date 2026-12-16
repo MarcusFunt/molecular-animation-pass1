@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "search": {
+    "schema_version": 2,
+    "query": {
+      "query": {
+        "type": "group",
+        "logical_operator": "and",
+        "nodes": [
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_accession",
+              "operator": "exact_match",
+              "value": "P69441"
+            }
+          },
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_entry_info.resolution_combined",
+              "operator": "less_or_equal",
+              "value": 2.5
+            }
+          }
+        ]
+      },
+      "return_type": "polymer_entity",
+      "request_options": {
+        "paginate": {
+          "start": 0,
+          "rows": 3
+        }
+      }
+    },
+    "request_options": {
+      "paginate": {
+        "start": 0,
+        "rows": 3
+      }
+    },
+    "retrieved_at": "2026-12-16T14:46:22.748234+00:00",
+    "total_count": 25,
+    "candidate_ids": [
+      "1AKE_1",
+      "1ANK_1",
+      "1E4V_1"
+    ],
+    "identifier_type": "polymer_entity",
+    "next_offset": 3,
+    "provenance": {
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "retrieved_at": "2026-12-16T14:46:22.748234+00:00",
+      "raw_sha256": "a4e2c15a1a26b26ef09704ad45520d54ac15401a4bd2eb724b34365d541c8678",
+      "raw_relative_path": "search/raw/a4e2c15a1a26b26ef09704ad45520d54ac15401a4bd2eb724b34365d541c8678.body",
+      "request_sha256": "87ebda1040136877eab35d2fdc119820dc5f4205821ef6085b8cbb3083680b3f"
+    },
+    "warnings": [],
+    "scope_warning": "Entry-level matches may combine different entities; recheck candidate metadata.",
+    "notice": "Search hits are leads; identity, assemblies, evidence and rights require review."
+  },
+  "candidates": [
+    {
+      "schema_version": 1,
+      "accession": "4AKE",
+      "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+      "status": "partial",
+      "entry": {
+        "returned_id": "4AKE",
+        "title": "ADENYLATE KINASE",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": [
+          2.2
+        ],
+        "resolution_applicable": true,
+        "citation": {
+          "title": "Adenylate kinase motions during catalysis: an energetic counterweight balancing substrate binding.",
+          "rcsb_journal_abbrev": "Structure",
+          "year": 1996,
+          "pdbx_database_id_DOI": "10.1016/S0969-2126(96)00018-4"
+        },
+        "revision": {
+          "deposit_date": "1995-12-29T00:00:00Z",
+          "initial_release_date": "1996-06-10T00:00:00Z",
+          "revision_date": "2024-02-28T00:00:00Z"
+        }
+      },
+      "polymer_entities": [
+        {
+          "entity_id": "1",
+          "description": "ADENYLATE KINASE",
+          "polymer_type": "polypeptide(L)",
+          "sequence": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+          "sequence_length": 214,
+          "asymmetric_unit_copy_count": 2,
+          "label_asym_ids": [
+            "A",
+            "B"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B"
+          ],
+          "organisms": [
+            {
+              "name": "Escherichia coli",
+              "taxonomy_id": 562
+            }
+          ],
+          "uniprot": [
+            "P69441"
+          ]
+        }
+      ],
+      "nonpolymer_entities": [],
+      "branched_entities": [],
+      "assemblies": [
+        {
+          "assembly_id": "1",
+          "polymer_instance_count": 2,
+          "nonpolymer_instance_count": 0,
+          "composition": "homomeric protein",
+          "oligomeric_details": "dimeric",
+          "oligomeric_count": 2,
+          "generators": [
+            {
+              "assembly_id": "1",
+              "oper_expression": "1",
+              "asym_id_list": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ]
+            }
+          ],
+          "entity_copy_counts": null,
+          "known_entity_copy_counts": {
+            "1": 2
+          },
+          "polymer_entity_copy_counts": {
+            "1": 2
+          },
+          "unresolved_generator_chains": [
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "unavailable_fields": [
+        "assembly 1 entity copy counts"
+      ],
+      "errors": [],
+      "provenance": {
+        "url": "https://data.rcsb.org/graphql",
+        "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+        "raw_sha256": "64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84",
+        "raw_relative_path": "candidates/raw/64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84.json",
+        "request_sha256": "941d41f00a5cbb04aae20b273a874939828428772082e631a0c9f595be0eb603",
+        "request_ids": [
+          "4AKE",
+          "1AKE",
+          "4HHB"
+        ]
+      },
+      "canonical_accession": "pdb_00004ake",
+      "record_sha256": "a8a9df5f68ab2e3f830cb719c621d809e22c9fc11a4ec813b5537f1ca58bb4b5"
+    },
+    {
+      "schema_version": 1,
+      "accession": "1AKE",
+      "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+      "status": "partial",
+      "entry": {
+        "returned_id": "1AKE",
+        "title": "STRUCTURE OF THE COMPLEX BETWEEN ADENYLATE KINASE FROM ESCHERICHIA COLI AND THE INHIBITOR AP5A REFINED AT 1.9 ANGSTROMS RESOLUTION: A MODEL FOR A CATALYTIC TRANSITION STATE",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": [
+          2.0
+        ],
+        "resolution_applicable": true,
+        "citation": {
+          "title": "Structure of the complex between adenylate kinase from Escherichia coli and the inhibitor Ap5A refined at 1.9 A resolution. A model for a catalytic transition state.",
+          "rcsb_journal_abbrev": "J Mol Biol",
+          "year": 1992,
+          "pdbx_database_id_DOI": "10.1016/0022-2836(92)90582-5"
+        },
+        "revision": {
+          "deposit_date": "1991-11-08T00:00:00Z",
+          "initial_release_date": "1994-01-31T00:00:00Z",
+          "revision_date": "2024-12-25T00:00:00Z"
+        }
+      },
+      "polymer_entities": [
+        {
+          "entity_id": "1",
+          "description": "ADENYLATE KINASE",
+          "polymer_type": "polypeptide(L)",
+          "sequence": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+          "sequence_length": 214,
+          "asymmetric_unit_copy_count": 2,
+          "label_asym_ids": [
+            "A",
+            "B"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B"
+          ],
+          "organisms": [
+            {
+              "name": "Escherichia coli",
+              "taxonomy_id": 562
+            }
+          ],
+          "uniprot": [
+            "P69441"
+          ]
+        }
+      ],
+      "nonpolymer_entities": [
+        {
+          "entity_id": "2",
+          "component_id": "AP5",
+          "description": "BIS(ADENOSINE)-5'-PENTAPHOSPHATE",
+          "asymmetric_unit_copy_count": 2,
+          "label_asym_ids": [
+            "C",
+            "D"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B"
+          ]
+        }
+      ],
+      "branched_entities": [],
+      "assemblies": [
+        {
+          "assembly_id": "1",
+          "polymer_instance_count": 1,
+          "nonpolymer_instance_count": 1,
+          "composition": "homomeric protein",
+          "oligomeric_details": "monomeric",
+          "oligomeric_count": 1,
+          "generators": [
+            {
+              "assembly_id": "1",
+              "oper_expression": "1",
+              "asym_id_list": [
+                "A",
+                "C",
+                "E"
+              ]
+            }
+          ],
+          "entity_copy_counts": null,
+          "known_entity_copy_counts": {
+            "1": 1,
+            "2": 1
+          },
+          "polymer_entity_copy_counts": {
+            "1": 1
+          },
+          "unresolved_generator_chains": [
+            "E"
+          ]
+        },
+        {
+          "assembly_id": "2",
+          "polymer_instance_count": 1,
+          "nonpolymer_instance_count": 1,
+          "composition": "homomeric protein",
+          "oligomeric_details": "monomeric",
+          "oligomeric_count": 1,
+          "generators": [
+            {
+              "assembly_id": "2",
+              "oper_expression": "1",
+              "asym_id_list": [
+                "B",
+                "D",
+                "F"
+              ]
+            }
+          ],
+          "entity_copy_counts": null,
+          "known_entity_copy_counts": {
+            "1": 1,
+            "2": 1
+          },
+          "polymer_entity_copy_counts": {
+            "1": 1
+          },
+          "unresolved_generator_chains": [
+            "F"
+          ]
+        }
+      ],
+      "unavailable_fields": [
+        "assembly 1 entity copy counts",
+        "assembly 2 entity copy counts"
+      ],
+      "errors": [],
+      "provenance": {
+        "url": "https://data.rcsb.org/graphql",
+        "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+        "raw_sha256": "64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84",
+        "raw_relative_path": "candidates/raw/64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84.json",
+        "request_sha256": "941d41f00a5cbb04aae20b273a874939828428772082e631a0c9f595be0eb603",
+        "request_ids": [
+          "4AKE",
+          "1AKE",
+          "4HHB"
+        ]
+      },
+      "canonical_accession": "pdb_00001ake",
+      "record_sha256": "42ed7acc6a1d6324772446ebaaf1e214fdd1e8ea697006b21417878b5c3002ac"
+    },
+    {
+      "schema_version": 1,
+      "accession": "4HHB",
+      "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+      "status": "partial",
+      "entry": {
+        "returned_id": "4HHB",
+        "title": "THE CRYSTAL STRUCTURE OF HUMAN DEOXYHAEMOGLOBIN AT 1.74 ANGSTROMS RESOLUTION",
+        "methods": [
+          "X-RAY DIFFRACTION"
+        ],
+        "resolution_angstrom": [
+          1.74
+        ],
+        "resolution_applicable": true,
+        "citation": {
+          "title": "The crystal structure of human deoxyhaemoglobin at 1.74 A resolution",
+          "rcsb_journal_abbrev": "J Mol Biol",
+          "year": 1984,
+          "pdbx_database_id_DOI": "10.1016/0022-2836(84)90472-8"
+        },
+        "revision": {
+          "deposit_date": "1984-03-07T00:00:00Z",
+          "initial_release_date": "1984-07-17T00:00:00Z",
+          "revision_date": "2026-08-12T00:00:00Z"
+        }
+      },
+      "polymer_entities": [
+        {
+          "entity_id": "1",
+          "description": "Hemoglobin subunit alpha",
+          "polymer_type": "polypeptide(L)",
+          "sequence": "VLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR",
+          "sequence_length": 141,
+          "asymmetric_unit_copy_count": 2,
+          "label_asym_ids": [
+            "A",
+            "C"
+          ],
+          "author_asym_ids": [
+            "A",
+            "C"
+          ],
+          "organisms": [
+            {
+              "name": "Homo sapiens",
+              "taxonomy_id": 9606
+            }
+          ],
+          "uniprot": [
+            "P69905"
+          ]
+        },
+        {
+          "entity_id": "2",
+          "description": "Hemoglobin subunit beta",
+          "polymer_type": "polypeptide(L)",
+          "sequence": "VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH",
+          "sequence_length": 146,
+          "asymmetric_unit_copy_count": 2,
+          "label_asym_ids": [
+            "B",
+            "D"
+          ],
+          "author_asym_ids": [
+            "B",
+            "D"
+          ],
+          "organisms": [
+            {
+              "name": "Homo sapiens",
+              "taxonomy_id": 9606
+            }
+          ],
+          "uniprot": [
+            "P68871"
+          ]
+        }
+      ],
+      "nonpolymer_entities": [
+        {
+          "entity_id": "3",
+          "component_id": "HEM",
+          "description": "PROTOPORPHYRIN IX CONTAINING FE",
+          "asymmetric_unit_copy_count": 4,
+          "label_asym_ids": [
+            "E",
+            "G",
+            "H",
+            "J"
+          ],
+          "author_asym_ids": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "entity_id": "4",
+          "component_id": "PO4",
+          "description": "PHOSPHATE ION",
+          "asymmetric_unit_copy_count": 2,
+          "label_asym_ids": [
+            "F",
+            "I"
+          ],
+          "author_asym_ids": [
+            "B",
+            "D"
+          ]
+        }
+      ],
+      "branched_entities": [],
+      "assemblies": [
+        {
+          "assembly_id": "1",
+          "polymer_instance_count": 4,
+          "nonpolymer_instance_count": 6,
+          "composition": "heteromeric protein",
+          "oligomeric_details": "tetrameric",
+          "oligomeric_count": 4,
+          "generators": [
+            {
+              "assembly_id": "1",
+              "oper_expression": "1",
+              "asym_id_list": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G",
+                "H",
+                "I",
+                "J",
+                "K",
+                "L",
+                "M",
+                "N"
+              ]
+            }
+          ],
+          "entity_copy_counts": null,
+          "known_entity_copy_counts": {
+            "1": 2,
+            "2": 2,
+            "3": 4,
+            "4": 2
+          },
+          "polymer_entity_copy_counts": {
+            "1": 2,
+            "2": 2
+          },
+          "unresolved_generator_chains": [
+            "K",
+            "L",
+            "M",
+            "N"
+          ]
+        }
+      ],
+      "unavailable_fields": [
+        "assembly 1 entity copy counts"
+      ],
+      "errors": [],
+      "provenance": {
+        "url": "https://data.rcsb.org/graphql",
+        "retrieved_at": "2026-12-16T14:46:23.109780+00:00",
+        "raw_sha256": "64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84",
+        "raw_relative_path": "candidates/raw/64ec3e6d8c019a98e21e0bcb8894dae71253d17c0ef5457fde1243c50c58ba84.json",
+        "request_sha256": "941d41f00a5cbb04aae20b273a874939828428772082e631a0c9f595be0eb603",
+        "request_ids": [
+          "4AKE",
+          "1AKE",
+          "4HHB"
+        ]
+      },
+      "canonical_accession": "pdb_00004hhb",
+      "record_sha256": "62083e70fa3c203fcbc300f44cbe26e96008304064ed74aff5a205e32561a097"
+    }
+  ],
+  "offline_matches": true,
+  "status": "passed",
+  "elapsed_seconds": 0.844
+}

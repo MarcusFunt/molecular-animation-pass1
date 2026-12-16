@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "query_id": "1AKE_1",
+  "from": "PDB_ENTITY",
+  "to": "UNIPROT",
+  "query_sequence": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+  "alignment_length": 214,
+  "target_alignments": [
+    {
+      "target_id": "P69441",
+      "orientation": null,
+      "coverage": {
+        "query_coverage": 1.0,
+        "query_length": 214,
+        "target_coverage": 1.0,
+        "target_length": 214
+      },
+      "aligned_regions": [
+        {
+          "query_begin": 1,
+          "query_end": 214,
+          "target_begin": 1,
+          "target_end": 214,
+          "exon_shift": null
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "url": "https://sequence-coordinates.rcsb.org/graphql",
+    "raw_sha256": "1e4cdbb04b1c9cd1cdc5b07fc868692af0297444a30b31712dd1940dbd45899a",
+    "raw_relative_path": "sequence-coordinates/raw/1e4cdbb04b1c9cd1cdc5b07fc868692af0297444a30b31712dd1940dbd45899a.json",
+    "request_sha256": "f68aec7b975f8785a3b9bad0a984228927b6d56bd41b1e44eaed11176fbf30e1",
+    "retrieved_at": "2026-12-16T14:17:03.044380+00:00"
+  },
+  "snapshot_sha256": "00e845ae7ef4fc9a78a154c5110eb9521942f8b62cf2ba4b64a472da9123ea16"
+}

@@ -1,0 +1,5 @@
+{
+  "assembly_id": "1",
+  "required_entity_ids": ["1"],
+  "required_chain_ids": ["A"]
+}

@@ -1,6 +1,6 @@
 # RCSB discovery follow-up baseline
 
-The follow-up worktree is `D:\\projects\\molecular-animation\\bioadk-rcsb-discovery` on
+The follow-up worktree is `D:\projects\molecular-animation\bioadk-rcsb-discovery` on
 branch `bioadk-rcsb-discovery`. Its base is
 `384f3c9ea72d4216081fe737e8347e2838e960f3`, also observed at
 `origin/bioadk-pass2` on 16 December 2026. The original Pass 2 worktree was clean.

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "accession": "4AKE",
+  "retrieved_at": "2026-12-16T14:06:51.233495+00:00",
+  "status": "partial",
+  "entry": {
+    "returned_id": "4AKE",
+    "title": "ADENYLATE KINASE",
+    "methods": [
+      "X-RAY DIFFRACTION"
+    ],
+    "resolution_angstrom": [
+      2.2
+    ],
+    "resolution_applicable": true,
+    "citation": {
+      "title": "Adenylate kinase motions during catalysis: an energetic counterweight balancing substrate binding.",
+      "rcsb_journal_abbrev": "Structure",
+      "year": 1996,
+      "pdbx_database_id_DOI": "10.1016/S0969-2126(96)00018-4"
+    },
+    "revision": {
+      "deposit_date": "1995-12-29T00:00:00Z",
+      "initial_release_date": "1996-06-10T00:00:00Z",
+      "revision_date": "2024-02-28T00:00:00Z"
+    }
+  },
+  "polymer_entities": [
+    {
+      "entity_id": "1",
+      "description": "ADENYLATE KINASE",
+      "polymer_type": "polypeptide(L)",
+      "sequence": "MRIILLGAPGAGKGTQAQFIMEKYGIPQISTGDMLRAAVKSGSELGKQAKDIMDAGKLVTDELVIALVKERIAQEDCRNGFLLDGFPRTIPQADAMKEAGINVDYVLEFDVPDELIVDRIVGRRVHAPSGRVYHVKFNPPKVEGKDDVTGEELTTRKDDQEETVRKRLVEYHQMTAPLIGYYSKEAEAGNTKYAKVDGTKPVAEVRADLEKILG",
+      "sequence_length": 214,
+      "asymmetric_unit_copy_count": 2,
+      "label_asym_ids": [
+        "A",
+        "B"
+      ],
+      "author_asym_ids": [
+        "A",
+        "B"
+      ],
+      "organisms": [
+        {
+          "name": "Escherichia coli",
+          "taxonomy_id": 562
+        }
+      ],
+      "uniprot": [
+        "P69441"
+      ]
+    }
+  ],
+  "nonpolymer_entities": [],
+  "branched_entities": [],
+  "assemblies": [
+    {
+      "assembly_id": "1",
+      "polymer_instance_count": 2,
+      "nonpolymer_instance_count": 0,
+      "composition": "homomeric protein",
+      "oligomeric_details": "dimeric",
+      "oligomeric_count": 2,
+      "generators": [
+        {
+          "assembly_id": "1",
+          "oper_expression": "1",
+          "asym_id_list": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "entity_copy_counts": null,
+      "known_entity_copy_counts": {
+        "1": 2
+      },
+      "polymer_entity_copy_counts": {
+        "1": 2
+      },
+      "unresolved_generator_chains": [
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "unavailable_fields": [
+    "assembly 1 entity copy counts"
+  ],
+  "errors": [],
+  "provenance": {
+    "url": "https://data.rcsb.org/graphql",
+    "retrieved_at": "2026-12-16T14:06:51.233495+00:00",
+    "raw_sha256": "9d5bd0833077841266b3b18740415ce8957b891960415e5f766463015d5eb78b",
+    "raw_relative_path": "candidates/raw/9d5bd0833077841266b3b18740415ce8957b891960415e5f766463015d5eb78b.json",
+    "request_sha256": "dd161737f9fccd0bbe7cfb2ac8628f44c0bb0969df55ee774f6826ba175c1420",
+    "request_ids": [
+      "4AKE"
+    ]
+  },
+  "canonical_accession": "pdb_00004ake",
+  "record_sha256": "c5363705523ef276997690db7132552107404dcdc0b02e96b911eb9110547170"
+}
