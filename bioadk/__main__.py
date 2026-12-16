@@ -75,6 +75,9 @@ def main(argv=None):
     candidates.add_argument("--cache", required=True)
     candidates.add_argument("--output", required=True, help="new JSON output file")
     candidates.add_argument("--offline", action="store_true")
+    recheck = sub.add_parser("pdb-recheck", help="recheck entity-scoped conditions on pinned metadata")
+    recheck.add_argument("metadata", help="JSON array of candidate records")
+    recheck.add_argument("conditions", help="JSON array of entity-scoped AND conditions")
     validation = sub.add_parser("pdb-validation", help="retrieve or reuse a wwPDB validation report")
     validation.add_argument("accession")
     validation.add_argument("--cache", required=True)
@@ -140,6 +143,11 @@ def main(argv=None):
                 raise ValueError("selection evidence and decisions require --record")
             else:
                 result = api.select_candidates(intent,candidates,candidate_metadata=evidence)
+        elif args.command == "pdb-recheck":
+            from .rcsb_query import recheck_candidate_entities
+            metadata = json.loads(Path(args.metadata).read_text(encoding="utf-8"))
+            conditions = json.loads(Path(args.conditions).read_text(encoding="utf-8"))
+            result = recheck_candidate_entities(metadata, conditions)
         elif args.command == "pdb-compare":
             from .compare_view import build_comparison
             metadata = json.loads(Path(args.metadata).read_text(encoding="utf-8"))

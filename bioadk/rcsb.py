@@ -2,6 +2,7 @@
 
 from datetime import datetime, timedelta, timezone
 from http.client import IncompleteRead
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -124,9 +125,16 @@ class RCSBClient:
         if offset >= 10000 and offset < response["total_count"]:
             warnings.append("The local 10,000-hit pagination limit was reached.")
         next_offset = offset if ids and offset < min(response["total_count"], 10000) else None
+        from .rcsb_metadata import _write_once
+        digest = hashlib.sha256(data).hexdigest()
+        relative = f"search/raw/{digest}.body"
+        _write_once(self.cache_dir / relative, data)
+        retrieved = _now().isoformat()
         return {"schema_version": 2, "query": request, "request_options": request["request_options"],
-                "retrieved_at": _now().isoformat(), "total_count": response["total_count"],
+                "retrieved_at": retrieved, "total_count": response["total_count"],
                 "candidate_ids": ids, "identifier_type": return_type, "next_offset": next_offset,
+                "provenance": {"url": self.search_url, "retrieved_at": retrieved, "raw_sha256": digest,
+                    "raw_relative_path": relative, "request_sha256": canonical_hash(request)},
                 "warnings": warnings,
                 "scope_warning": "Entry-level matches may combine different entities; recheck candidate metadata.",
                 "notice": "Search hits are leads; identity, assemblies, evidence and rights require review."}

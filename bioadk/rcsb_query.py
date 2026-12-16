@@ -95,6 +95,8 @@ def matching_entities(entities: list[dict], conditions: list[dict]) -> list[str]
     Unknown values never match. Entry-scoped predicates must be checked at
     entry level by the caller.
     """
+    if not isinstance(entities, list) or not isinstance(conditions, list) or not conditions:
+        raise ValueError("provide entities and nonempty entity-scoped conditions")
     for condition in conditions:
         _condition(condition)
         if ATTRIBUTES[condition["attribute"]][1] != "entity":
@@ -110,7 +112,7 @@ def matching_entities(entities: list[dict], conditions: list[dict]) -> list[str]
                 a, b = value.casefold(), expected.casefold()
                 if (op == "exact_match" and a == b) or (op == "contains_phrase" and b in a):
                     return True
-                if op == "contains_words" and set(a.split()) & set(b.split()):
+                if op == "contains_words" and set(b.split()) <= set(a.split()):
                     return True
             elif op == "in" and isinstance(value, str) and value.casefold() in {v.casefold() for v in expected}:
                 return True
@@ -121,5 +123,28 @@ def matching_entities(entities: list[dict], conditions: list[dict]) -> list[str]
                     return True
         return False
 
-    return [e["entity_id"] for e in entities if all(
-        matches(e.get("attributes", {}).get(c["attribute"]), c) for c in conditions)]
+    def attributes(entity):
+        if "attributes" in entity:
+            return entity["attributes"]
+        organisms = entity.get("organisms") or []
+        return {ORGANISM: [o.get("name") for o in organisms if isinstance(o, dict)],
+                TAXONOMY: [o.get("taxonomy_id") for o in organisms if isinstance(o, dict)],
+                UNIPROT: entity.get("uniprot"), DESCRIPTION: entity.get("description")}
+
+    return [e["entity_id"] for e in entities if isinstance(e, dict) and e.get("entity_id") is not None
+            and all(matches(attributes(e).get(c["attribute"]), c) for c in conditions)]
+
+
+def recheck_candidate_entities(candidate_records, conditions):
+    """Recheck entity-scoped AND conditions against each pinned metadata record.
+
+    Local text matching is conservative and does not reproduce RCSB's text index.
+    Entry-scoped predicates remain separate.
+    """
+    from .rcsb_metadata import candidate_metadata_index
+    candidate_metadata_index(candidate_records)
+    matching_entities([], conditions)
+    return [{"accession": record["accession"], "metadata_sha256": record["record_sha256"],
+             "matching_entity_ids": matching_entities(record.get("polymer_entities", []), conditions),
+             "metadata_status": record.get("status"), "unavailable_fields": record.get("unavailable_fields", []),
+             "scope": "entity_conditions_only"} for record in candidate_records]

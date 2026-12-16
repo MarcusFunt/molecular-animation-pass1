@@ -1,4 +1,6 @@
 import json
+import hashlib
+from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -46,6 +48,11 @@ class QueryTests(unittest.TestCase):
             self.assertEqual(page["next_offset"], 3)
             self.assertEqual(page["identifier_type"], "polymer_entity")
             self.assertEqual(page["candidate_ids"], ["4AKE_1"])
+            provenance = page["provenance"]
+            self.assertEqual(provenance["url"], client.search_url)
+            raw = (Path(temp) / provenance["raw_relative_path"]).read_bytes()
+            self.assertEqual(raw, json.dumps(reply).encode())
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), provenance["raw_sha256"])
             with patch.object(client, "_request", return_value=b""):
                 self.assertIsNone(client.search_query(query)["next_offset"])
             with patch.object(client, "_request", return_value=b"[]"), self.assertRaises(RuntimeError):
@@ -69,6 +76,27 @@ class QueryTests(unittest.TestCase):
         entities = [{"entity_id": "1", "attributes": {ORGANISM: "Homo sapiens", ACCESSION: ["P00000"]}},
                     {"entity_id": "2", "attributes": {ORGANISM: "Mus musculus", ACCESSION: ["P00568"]}}]
         self.assertEqual(matching_entities(entities, conditions), [])
+
+    def test_recheck_uses_normalized_candidate_entities(self):
+        from bioadk.rcsb_query import matching_entities, recheck_candidate_entities
+        from bioadk.rcsb_metadata import seal_candidate_record
+        conditions = [{"attribute": ORGANISM, "operator": "exact_match", "value": "Homo sapiens"},
+                      {"attribute": ACCESSION, "operator": "exact_match", "value": "P00568"}]
+        entities = [{"entity_id": "1", "organisms": [{"name": "Homo sapiens", "taxonomy_id": 9606}],
+                     "uniprot": ["P00000"]},
+                    {"entity_id": "2", "organisms": [{"name": "Mus musculus", "taxonomy_id": 10090}],
+                     "uniprot": ["P00568"]}]
+        self.assertEqual(matching_entities(entities, conditions), [])
+        entities[0]["uniprot"] = ["P00568"]
+        self.assertEqual(matching_entities(entities, conditions), ["1"])
+        record = seal_candidate_record({"schema_version": 1, "accession": "4AKE",
+                                        "status": "available", "polymer_entities": entities})
+        result = recheck_candidate_entities([record], conditions)[0]
+        self.assertEqual(result["matching_entity_ids"], ["1"])
+        self.assertEqual(result["metadata_sha256"], record["record_sha256"])
+        with self.assertRaises(ValueError):
+            recheck_candidate_entities([record], [{"attribute": METHOD, "operator": "exact_match",
+                                                   "value": "X-RAY DIFFRACTION"}])
 
 
 if __name__ == "__main__":
