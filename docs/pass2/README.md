@@ -9,6 +9,7 @@ The [specification](SPECIFICATION.md) defines the seven primary shots. The [deli
 - [Folding continuity](FOLDING_CONTINUITY_REVIEW.md)
 - [Scientific evidence review](SCIENTIFIC_EVIDENCE.md)
 - [Shape state review](SHAPE_STATE_REVIEW.md)
+- [Mitochondrial flow guides](FLOW_GUIDES_REVIEW.md)
 - [ATP synthase state comparison](ATP_SYNTHASE_STATES.md)
 - [Candidate selection example](SELECTION.md)
 - [Source identities and rights](../../manifests/pass2-source-assessment.json)

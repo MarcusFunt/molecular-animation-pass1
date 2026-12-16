@@ -16,6 +16,20 @@ def png(width=2, height=2):
 
 
 class RenderRecoveryTests(unittest.TestCase):
+    def test_short_cache_paths_check_full_identity_and_preserve_completed_legacy(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            identity = "a" * 64
+            folder = rendering.render_directory(root,identity)
+            self.assertEqual(len(folder.name),len("render-")+24)
+            self.assertEqual(rendering.render_directory(root,identity),folder)
+            with self.assertRaises(ValueError):
+                rendering.render_directory(root,"a"*24+"b"*40)
+            legacy = root/("c"*64)
+            legacy.mkdir()
+            (legacy/"run.json").write_text("{}",encoding="utf-8")
+            self.assertEqual(rendering.render_directory(root,"c"*64),legacy)
+
     def test_only_one_job_can_own_a_frame_directory(self):
         lock = getattr(rendering, "exclusive_render_lock", None)
         self.assertTrue(callable(lock), "render output ownership must be implemented")

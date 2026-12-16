@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "folding-production-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex sampled video review",
+  "artifact_hash": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+  "decision": "needs work",
+  "observations": [
+    "Samples from 0 to 9.75 seconds show the extended trace forming a compact hairpin. The title and modeled-pose note remain legible."
+  ],
+  "unresolved_issues": [
+    "Independent continuous playback and visual acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T09:50:41.801466+00:00"
+}

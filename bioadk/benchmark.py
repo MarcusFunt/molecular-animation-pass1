@@ -8,7 +8,7 @@ import threading
 import time
 
 from .production import SHOT_IDS, build_shot, inspect_built_scene
-from .rendering import render_identity, render_sequence
+from .rendering import render_directory, render_identity, render_sequence
 from .resources import gpu_status
 from .worker import atomic_json
 
@@ -51,7 +51,7 @@ def benchmark(prepared, output, blender, profile, *, timeout=900, shots=SHOT_IDS
         spec = json.loads((Path(prepared)/shot/"scene-spec.json").read_text(encoding="utf-8"))
         scene = folder/"scene.blend"
         identity = render_identity(scene,profile,blender)
-        render_dir = Path(output)/shot/"renders"/identity
+        render_dir = render_directory(Path(output)/shot/"renders",identity)
         frames_dir = render_dir/"frames"
         mid = (spec["frame_end"]+1)//2
         frames = [1,mid,mid+1,mid+2]

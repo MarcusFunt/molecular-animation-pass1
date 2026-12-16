@@ -133,6 +133,27 @@ def render_identity(scene_path, profile, blender_executable):
                            "worker_sha256": sha256_file(Path(__file__).with_name("blender_worker.py"))})
 
 
+def render_directory(root, identity):
+    """Use short cache paths on Windows while checking the full identity."""
+    if not isinstance(identity,str) or not re.fullmatch(r"[0-9a-f]{64}",identity):
+        raise ValueError("invalid render identity")
+    root = Path(root)
+    legacy = root/identity
+    if legacy.is_dir() and ((legacy/"run.json").is_file() or (legacy/"benchmark.json").is_file()
+                            or len(str(legacy.resolve())) <= 150):
+        return legacy
+    folder = root/("render-"+identity[:24])
+    folder.mkdir(parents=True,exist_ok=True)
+    marker = folder/"identity.json"
+    try:
+        with marker.open("x",encoding="utf-8") as stream:
+            json.dump({"schema_version":1,"identity":identity},stream)
+    except FileExistsError:
+        if json.loads(marker.read_text(encoding="utf-8")).get("identity") != identity:
+            raise ValueError("render cache identity collision")
+    return folder
+
+
 @contextmanager
 def exclusive_render_lock(output_dir, job_id):
     """Keep one writer in a frame directory from validation through publication."""

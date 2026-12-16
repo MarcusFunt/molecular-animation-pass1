@@ -11,7 +11,7 @@ import uuid
 from .contracts import canonical_hash, validate
 from .color_check import compare as compare_color
 from .media import encode_review
-from .rendering import render_identity, render_sequence
+from .rendering import render_directory, render_identity, render_sequence
 from .worker import atomic_json, run_worker, sha256_file
 
 
@@ -102,7 +102,7 @@ def run_shot(prepared, output, *, blender, ffmpeg, ffprobe, profile, timeout=360
         return {"shot_id":spec["id"],"build_dir":str(folder),"build":build,"inspection":str(inspection)}
     frames = list(range(spec["frame_start"],spec["frame_end"]+1))
     identity = render_identity(folder/"scene.blend",profile,blender)
-    render_dir = output/"renders"/identity
+    render_dir = render_directory(output/"renders",identity)
     frame_dir = render_dir/"frames"
     render_dir.mkdir(parents=True,exist_ok=True)
     started = time.monotonic()

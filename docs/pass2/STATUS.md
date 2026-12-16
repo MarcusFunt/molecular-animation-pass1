@@ -6,6 +6,8 @@ The [invalidation report](../../manifests/pass2-invalidation.json) exercises cam
 
 A [fresh science environment](../../manifests/pass2-clean-environment.json) reproduced the six structural scene specifications from the cached, pinned inputs and completed the AdK pilot. The [selection example](SELECTION.md) records an ambiguous request and a resolved choice.
 
+The [final clean reproduction](../../manifests/pass2-final-clean-reproducibility.json) also covers the revised mitochondrial guides. The [shape state review](SHAPE_STATE_REVIEW.md) and [flow guide review](FLOW_GUIDES_REVIEW.md) record the visual defects found during production checks.
+
 | Shot | Technical evidence | Review limitations |
 |---|---|---|
 | Myosin V | Two cycles; translated seam and coarse binding proximity pass | Dimer linkage and kinetics are modeled or omitted |
