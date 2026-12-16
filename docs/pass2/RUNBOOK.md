@@ -48,6 +48,8 @@ The dense benchmark takes the built mitochondrial scene:
 
 Obtain the Iida v0.2 trajectory from [Zenodo](https://doi.org/10.5281/zenodo.6349893). Place nvt_prod_2.tpr, nvt_prod_2.xtc and 5awl.pdb together. The extractor verifies the source identities and copies inputs to a temporary directory before opening them.
 
+The [Pass 1 data release](https://github.com/MarcusFunt/molecular-animation-pass1/releases/tag/pass1-data-v1) also contains the archive in two parts and instructions for joining them. The joined `Chignolin.zip` SHA-256 is `4aa7d866af96cac0e4c76b4b55cf529aff232f1e875aee4cad7dc408b5eb190c`. The reference `5awl.pdb` is the [5AWL structure](https://www.rcsb.org/structure/5AWL).
+
     & $BioScience -m bioadk folding --output pass2_outputs/folding-new --source-dir $BioChignolin --science-python $BioScience --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
     & $BioScience -m bioadk.folding_production --source pass2_outputs/folding-new/jobs/scene.blend --prepared pass2_outputs/folding-new/display-prepared.json --output pass2_outputs/folding-look --profile visual --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
     & $BioScience -m bioadk.folding_production --source pass2_outputs/folding-new/jobs/scene.blend --prepared pass2_outputs/folding-new/display-prepared.json --output pass2_outputs/folding-look --profile candidate --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
