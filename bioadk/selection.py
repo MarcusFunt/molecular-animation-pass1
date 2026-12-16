@@ -10,7 +10,7 @@ from .contracts import canonical_hash
 from .worker import sha256_file
 
 
-def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, candidate_metadata=None):
+def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, candidate_metadata=None, assessments=None):
     source_hashes = {}
     if source_lock:
         lock = json.loads(Path(source_lock).read_text(encoding="utf-8"))
@@ -30,22 +30,31 @@ def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, c
         if set(keys.values()) != set(index):
             raise ValueError("metadata must cover exactly the supplied candidate entries")
         inputs["metadata_sha256"] = {key: index[value]["record_sha256"] for key, value in keys.items()}
+    if assessments is not None:
+        if candidate_metadata is None:
+            raise ValueError("assessments require candidate metadata")
+        from .structure_quality import assessment_index
+        assessed = assessment_index(assessments, candidate_metadata)
+        inputs["assessment_sha256"] = {key: assessed[value]["assessment_sha256"] for key, value in keys.items()}
     return inputs
 
 
-def selection_is_current(record, intent, candidates, *, source_lock=None, comparison=None, candidate_metadata=None):
+def selection_is_current(record, intent, candidates, *, source_lock=None, comparison=None, candidate_metadata=None,
+                         assessments=None):
     try:
         current = canonical_hash(selection_inputs(intent,candidates,source_lock,comparison,
-                                                 candidate_metadata=candidate_metadata))
+                                                 candidate_metadata=candidate_metadata, assessments=assessments))
         return record.get("input_identity") == canonical_hash(record.get("inputs")) == current
     except (ValueError, KeyError, TypeError, OSError):
         return False
 
 
 def record_selection(intent, candidates, output, *, source_lock=None, comparison=None,
-                     choice=None, reason=None, reviewer=None, candidate_metadata=None, chosen_assembly=None):
+                     choice=None, reason=None, reviewer=None, candidate_metadata=None, chosen_assembly=None,
+                     assessments=None):
     result = select_candidates(intent,candidates,candidate_metadata=candidate_metadata)
-    inputs = selection_inputs(intent,candidates,source_lock,comparison,candidate_metadata=candidate_metadata)
+    inputs = selection_inputs(intent,candidates,source_lock,comparison,candidate_metadata=candidate_metadata,
+                              assessments=assessments)
     decision = None
     if chosen_assembly is not None and (not choice or candidate_metadata is None):
         raise ValueError("an assembly choice requires a candidate choice and metadata")
@@ -64,6 +73,12 @@ def record_selection(intent, candidates, output, *, source_lock=None, comparison
                 raise ValueError("cannot select a candidate with unavailable metadata")
             if chosen_assembly is None or chosen_assembly not in {a["assembly_id"] for a in evidence["assemblies"]}:
                 raise ValueError("choose a documented assembly for the selected candidate")
+            if assessments is not None:
+                from .structure_quality import assessment_index
+                assessment = assessment_index(assessments, candidate_metadata)[normalize_pdb_id(choice).canonical]
+                reviewed_assembly = assessment["requirements"].get("assembly_id")
+                if reviewed_assembly is not None and reviewed_assembly != chosen_assembly:
+                    raise ValueError("assessment refers to a different assembly")
         decision = {"candidate_id":choice,"reason":reason,"reviewer":reviewer,
                     "created_at":datetime.now(timezone.utc).isoformat()}
         if chosen_assembly is not None:

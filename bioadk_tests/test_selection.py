@@ -4,6 +4,7 @@ import unittest
 
 from bioadk.selection import record_selection, selection_is_current
 from bioadk.rcsb_metadata import seal_candidate_record
+from bioadk.structure_quality import assess_candidate
 
 
 class SelectionTests(unittest.TestCase):
@@ -39,3 +40,17 @@ class SelectionTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 record_selection(intent, candidates, Path(temp) / "bad.json", candidate_metadata=[evidence],
                     choice="4AKE", chosen_assembly="2", reason="reviewed", reviewer="R")
+
+    def test_quality_evidence_invalidates_selection(self):
+        intent = {"molecule": "AdK", "organism": "E. coli", "mechanism": "domain motion"}
+        candidates = [{"id": "4AKE", **intent}]
+        evidence = seal_candidate_record({"schema_version": 1, "accession": "4AKE", "status": "available",
+            "entry": {"methods": ["X-RAY DIFFRACTION"]}, "assemblies": [{"assembly_id": "1"}]})
+        first = assess_candidate(evidence, requirements={"assembly_id": "1"})
+        second = assess_candidate(evidence, requirements={"assembly_id": "1", "required_chain_ids": ["A"]})
+        with tempfile.TemporaryDirectory() as temp:
+            record = record_selection(intent, candidates, Path(temp) / "selection.json",
+                candidate_metadata=[evidence], assessments=[first], choice="4AKE", chosen_assembly="1",
+                reason="reviewed", reviewer="R")
+            self.assertTrue(selection_is_current(record, intent, candidates, candidate_metadata=[evidence], assessments=[first]))
+            self.assertFalse(selection_is_current(record, intent, candidates, candidate_metadata=[evidence], assessments=[second]))

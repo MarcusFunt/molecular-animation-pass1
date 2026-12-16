@@ -26,6 +26,7 @@ def main(argv=None):
     select.add_argument("--reason")
     select.add_argument("--reviewer")
     select.add_argument("--metadata", help="JSON candidate metadata snapshots")
+    select.add_argument("--assessments", help="JSON scientific assessments to bind to the selection")
     select.add_argument("--assembly", help="documented assembly ID for the chosen candidate")
     prepare = sub.add_parser("prepare-transition", help="prepare a modeled multi-model PDB path")
     prepare.add_argument("source")
@@ -73,11 +74,29 @@ def main(argv=None):
     candidates.add_argument("--cache", required=True)
     candidates.add_argument("--output", required=True, help="new JSON output file")
     candidates.add_argument("--offline", action="store_true")
+    validation = sub.add_parser("pdb-validation", help="retrieve or reuse a wwPDB validation report")
+    validation.add_argument("accession")
+    validation.add_argument("--cache", required=True)
+    validation.add_argument("--offline", action="store_true")
+    validation.add_argument("--archive", choices=("current", "beta"))
+    assess = sub.add_parser("pdb-assess", help="assess candidate evidence for a requested shot")
+    assess.add_argument("candidate_file", help="JSON candidate record or array of records")
+    assess.add_argument("--prepared")
+    assess.add_argument("--validation")
+    assess.add_argument("--requirements")
+    assess.add_argument("--output", required=True, help="new JSON output file")
     fetch = sub.add_parser("pdb-fetch", help="retrieve or reuse a PDB coordinate file")
     fetch.add_argument("accession")
     fetch.add_argument("--cache", required=True)
     fetch.add_argument("--assembly")
     fetch.add_argument("--offline", action="store_true")
+    prepare_pdb = sub.add_parser("pdb-prepare", help="prepare a pinned mmCIF structure for review")
+    prepare_pdb.add_argument("accession")
+    prepare_pdb.add_argument("--cache", required=True)
+    prepare_pdb.add_argument("--assembly")
+    prepare_pdb.add_argument("--chain", action="append", dest="chains")
+    prepare_pdb.add_argument("--download", action="store_true", help="allow fetching missing coordinates")
+    prepare_pdb.add_argument("--output", required=True, help="new JSON output file")
     args = parser.parse_args(argv)
     try:
         if args.command == "validate":
@@ -86,15 +105,33 @@ def main(argv=None):
             intent = json.loads(Path(args.intent).read_text(encoding="utf-8"))
             candidates = json.loads(Path(args.candidates).read_text(encoding="utf-8"))
             evidence = json.loads(Path(args.metadata).read_text(encoding="utf-8")) if args.metadata else None
+            assessments = json.loads(Path(args.assessments).read_text(encoding="utf-8")) if args.assessments else None
             if args.record:
                 from .selection import record_selection
                 result = record_selection(intent,candidates,args.record,source_lock=args.source_lock,
                     comparison=args.comparison,choice=args.choose,reason=args.reason,reviewer=args.reviewer,
-                    candidate_metadata=evidence,chosen_assembly=args.assembly)
-            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly)):
+                    candidate_metadata=evidence,chosen_assembly=args.assembly,assessments=assessments)
+            elif any((args.source_lock,args.comparison,args.choose,args.reason,args.reviewer,args.assembly,args.assessments)):
                 raise ValueError("selection evidence and decisions require --record")
             else:
                 result = api.select_candidates(intent,candidates,candidate_metadata=evidence)
+        elif args.command == "pdb-assess":
+            from .structure_quality import assess_candidate
+            def read_json(path):
+                return json.loads(Path(path).read_text(encoding="utf-8")) if path else None
+            records = read_json(args.candidate_file)
+            records = records if isinstance(records, list) else [records]
+            prepared, validation = read_json(args.prepared), read_json(args.validation)
+            if not records or (len(records) != 1 and (prepared is not None or validation is not None)):
+                raise ValueError("prepared and validation files require exactly one candidate")
+            requirements = read_json(args.requirements)
+            assessed = [assess_candidate(c, prepared, validation, requirements=requirements) for c in records]
+            output = Path(args.output).resolve()
+            output.parent.mkdir(parents=True, exist_ok=True)
+            with output.open("x", encoding="utf-8") as stream:
+                json.dump(assessed, stream, indent=2, allow_nan=False)
+                stream.write("\n")
+            result = {"output": str(output), "count": len(assessed)}
         elif args.command == "prepare-transition":
             output = Path(args.output).resolve()
             if output.exists():
@@ -137,6 +174,25 @@ def main(argv=None):
                     json.dump(records, stream, indent=2, ensure_ascii=False, allow_nan=False)
                     stream.write("\n")
                 result = {"output": str(output), "count": len(records), "statuses": [r["status"] for r in records]}
+            elif args.command == "pdb-validation":
+                from .structure_quality import fetch_validation
+                result = fetch_validation(client, args.accession, offline=args.offline, archive=args.archive)
+            elif args.command == "pdb-prepare":
+                from .mmcif import prepare_mmcif
+                output = Path(args.output).resolve()
+                if output.exists():
+                    raise ValueError("output already exists")
+                source = client.fetch(args.accession, assembly=args.assembly, offline=not args.download)
+                prepared = prepare_mmcif(source["path"], accession=source["accession"],
+                    assembly=args.assembly, include_chains=args.chains)
+                prepared["source_record"] = {k: source.get(k) for k in
+                    ("accession", "assembly", "url", "retrieved_at", "sha256")}
+                output.parent.mkdir(parents=True, exist_ok=True)
+                with output.open("x", encoding="utf-8") as stream:
+                    json.dump(prepared, stream, indent=2, allow_nan=False)
+                    stream.write("\n")
+                result = {"output": str(output), "source_sha256": source["sha256"],
+                          "chain_ids": sorted(prepared["chains"])}
             else:
                 result = client.fetch(args.accession, assembly=args.assembly, offline=args.offline)
         print(json.dumps(result, indent=2, allow_nan=False))

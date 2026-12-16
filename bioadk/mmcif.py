@@ -76,8 +76,11 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
 
     entity_ids = _column(cif, "_entity.id")
     descriptions = _column(cif, "_entity.pdbx_description")
+    entity_kinds = _column(cif, "_entity.type")
     entity_descriptions = {str(entity): str(descriptions[i]) if i < len(descriptions) else ""
                            for i, entity in enumerate(entity_ids)}
+    entity_kinds = {str(entity): str(entity_kinds[i]).lower() for i, entity in enumerate(entity_ids)
+                    if i < len(entity_kinds)}
     polymer_entities = _column(cif, "_entity_poly.entity_id")
     polymer_types = _column(cif, "_entity_poly.type")
     entity_type = {str(entity): str(polymer_types[i]) if i < len(polymer_types) else ""
@@ -98,6 +101,7 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
         "y": _column(cif, "_atom_site.Cartn_y", required=True),
         "z": _column(cif, "_atom_site.Cartn_z", required=True),
         "group": _column(cif, "_atom_site.group_PDB"),
+        "model": _column(cif, "_atom_site.pdbx_PDB_model_num"),
     }
     lengths = {len(value) for value in columns.values() if value}
     if len(lengths) != 1:
@@ -107,13 +111,25 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
     if selected is not None and (not selected or any(not isinstance(x, str) or not x for x in selected)):
         raise ValueError("include_chains must be a nonempty collection of label chain IDs")
 
-    residues = {}
+    residues, components = {}, {}
     choices = {"polypeptide": ("CA",), "polyribonucleotide": ("P", "C4'", "C4*")}
     for i in range(row_count):
         chain = str(columns["chain"][i])
+        entity = str(columns["entity"][i])
+        if entity_kinds.get(entity) in {"non-polymer", "branched"}:
+            try:
+                xyz = [float(columns[k][i]) for k in ("x", "y", "z")]
+                if all(math.isfinite(x) for x in xyz):
+                    component = {"component_id": str(columns["comp"][i]).upper(), "entity_id": entity,
+                        "label_asym_id": chain,
+                        "author_seq_id": str(columns["auth_seq"][i]) if columns["auth_seq"] else None,
+                        "insertion_code": str(columns["insertion"][i]) if columns["insertion"] else None,
+                        "model": str(columns["model"][i]) if columns["model"] else None}
+                    components[tuple(component.values())] = component
+            except (ValueError, TypeError, IndexError):
+                pass
         if selected is not None and chain not in selected:
             continue
-        entity = str(columns["entity"][i])
         polymer_type = entity_type.get(entity, "")
         if "polypeptide" not in polymer_type and "nucleotide" not in polymer_type:
             continue
@@ -169,6 +185,7 @@ def prepare_mmcif(source, *, accession, assembly=None, include_chains=None):
             "source_path": str(path), "source_sha256": hashlib.sha256(data_bytes).hexdigest(),
             "metadata": metadata,
             "units": "angstrom", "chains": chains,
+            "observed_components": list(components.values()) if entity_kinds else None,
             "limitations": ["One-point-per-residue backbone traces only; side chains, ligands, solvent and full atomic geometry are omitted.",
                 "Generated biological assemblies must be bound to the source accession and retrieval URL in the accompanying manifest.",
                 "This preparation does not verify sequence coverage, assembly correctness, membrane orientation, or biological compatibility."]}
