@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "transcription-production-scientific-review",
+  "review_type": "scientific",
+  "reviewer": "Codex preliminary scientific review",
+  "artifact_hash": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
+  "decision": "needs work",
+  "observations": [
+    "The 1Y77 structure constrains the post translocation DNA and RNA paths. The source chain mapping and strand direction pass the recorded checks.",
+    "Sampled playback shows modeled strand movement. RNA growth and bubble kinetics are illustrative; nucleotide chemistry is omitted."
+  ],
+  "unresolved_issues": [
+    "Independent scientific review of the mapping and claim remains pending."
+  ],
+  "created_at": "2026-12-16T08:54:37.416160+00:00"
+}

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "frame_sha256": "2f6345bb2e728722c865c1e33d66c18bf68c41eb21897da9fbe2444e410be3f2",
-  "video_sha256": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
+  "frame_sha256": "0e48b5fcc2c3f4975af22bb1a89db3eb385c6a73f6eaa5fdd9f71cce0f6bf08b",
+  "video_sha256": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
   "video_frame_index": 72,
-  "mean_absolute_error_8bit": 2.06069508744856,
+  "mean_absolute_error_8bit": 2.0628247170781893,
   "p95_absolute_error_8bit": 4,
-  "psnr_db": 40.114144394170324,
+  "psnr_db": 40.10050721617507,
   "method": "RGB display PNG compared with BT.709 matrix decoded limited range video",
   "screen_passed": true,
   "limit": "Compression and chroma subsampling cause differences; visual review remains separate."

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "mitochondria-visual-review",
+  "review_type": "visual",
+  "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
+  "artifact_hash": "dd2a54a384e80588c8c10fa4aa4cf77f39a685597d37e389769ab38ec2f33e54",
+  "decision": "needs work",
+  "observations": [
+    "The overview separates respiratory complexes from the gold ATP synthase and labels the two membrane sides.",
+    "Small proton cues can be hard to follow in the wide composition."
+  ],
+  "unresolved_issues": [
+    "Independent human visual review and owner acceptance remain pending."
+  ],
+  "created_at": "2026-12-16T07:42:53.245762+00:00"
+}

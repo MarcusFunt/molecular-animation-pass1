@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scene_sha256": "1b2a838c4f9dcd43edf1bf2b9d66249776a03b69d14fec9edd0c9a24567b2110",
+  "scene_sha256": "5bf0075894355459047117fdfec56c3754acadade58e68b2acab77c2f0e07641",
   "profile": {
     "engine": "BLENDER_EEVEE_NEXT",
     "width": 960,
@@ -10,33 +10,47 @@
     "device": "AUTO",
     "master_exr": false
   },
-  "video_sha256": "062f740ff70b82fabe7df74ba105d3658730cb85612a30bc7a3d813873609e3a",
-  "render_identity": "14d055ca9e4d59db0deac082269e310371d2b385784decbd2687d86dd24a8cfb",
+  "video_sha256": "4bc09352c6afa4d693c9bbee46c7a154822981364865ae21f536d91e9b2d6f39",
+  "render_identity": "56eac2a35bf2ce1513c5e600ac5fc58d7ea1afc20498959e96e3f527ed52b728",
   "resources": {
     "resource_preflight": {
       "schema_version": 1,
       "estimated_output_bytes": 343388160,
-      "free_disk_bytes": 311362957312,
+      "free_disk_bytes": 303409041408,
       "max_output_gib": 20,
       "min_free_gib": 2,
       "min_free_vram_mib": 512,
       "memory": {
         "total_bytes": 34116288512,
-        "available_bytes": 8029638656
+        "available_bytes": 11718070272
       },
       "nvidia_gpus": [
         {
           "name": "NVIDIA GeForce RTX 3060",
           "total_mib": 12288,
-          "free_mib": 1442,
+          "free_mib": 1920,
           "driver": "610.88"
         }
       ],
       "logical_cpus": 20
     },
     "system_gpu_peak_used_mib": {
-      "NVIDIA GeForce RTX 3060": 11875
+      "NVIDIA GeForce RTX 3060": 11394
     },
-    "gpu_measurement": "system wide nvidia-smi; includes other processes"
+    "gpu_measurement": "system wide nvidia-smi; includes other processes",
+    "runtime_budget": {
+      "limits": {
+        "max_output_gib": 20,
+        "min_free_gib": 2,
+        "min_free_ram_mib": 512,
+        "min_runtime_vram_mib": 128
+      },
+      "samples": 2,
+      "min_free_disk_bytes": 303366000640,
+      "min_available_ram_mib": 10659.5,
+      "min_free_vram_mib": null,
+      "max_output_bytes": 42792440,
+      "gpu_scope": "system wide; includes other processes"
+    }
   }
 }

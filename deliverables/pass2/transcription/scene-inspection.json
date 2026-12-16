@@ -2,7 +2,7 @@
   "schema_version": 1,
   "passed": true,
   "shot_id": "transcription",
-  "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
+  "scene_sha256": "4b18a9694c5dfaf10d7f90492886b681eac10c7795d29fab762b7205ead61277",
   "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
   "sampled_frames": [
     1,
@@ -11,6 +11,20 @@
   "motion_parent_count": 2,
   "maximum_transform_error": 1.8745514140938724e-08,
   "missing_objects": [],
+  "shape_state_checks": [
+    {
+      "object": "rna_extension",
+      "frame": 1,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.062425512010634e-07
+    },
+    {
+      "object": "rna_extension",
+      "frame": 144,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.383286483720326e-07
+    }
+  ],
   "external_dependencies": [],
   "issues": [],
   "blender_version": "5.2.4 LTS"

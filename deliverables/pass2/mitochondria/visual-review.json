@@ -3,14 +3,14 @@
   "id": "mitochondria-visual-review",
   "review_type": "visual",
   "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
-  "artifact_hash": "dd2a54a384e80588c8c10fa4aa4cf77f39a685597d37e389769ab38ec2f33e54",
+  "artifact_hash": "cc8e41f9af66441a75450e9971c77ad6f7c4475025b17cb04f42cbd8743680d7",
   "decision": "needs work",
   "observations": [
     "The overview separates respiratory complexes from the gold ATP synthase and labels the two membrane sides.",
-    "Small proton cues can be hard to follow in the wide composition."
+    "Offset guides distinguish outward pump motion from inward return motion. Their placement is schematic and needs review at playback speed."
   ],
   "unresolved_issues": [
     "Independent human visual review and owner acceptance remain pending."
   ],
-  "created_at": "2026-12-16T07:42:53.245762+00:00"
+  "created_at": "2026-12-16T10:47:10.896108+00:00"
 }

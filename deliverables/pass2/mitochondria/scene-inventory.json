@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "shot_id": "mitochondria",
-  "scene_spec_sha256": "07ea1a261d3b590318db4ccd8988b708bc2a81798c58ce2584269360ed98de2b",
-  "scene_sha256": "d7c9c109115f61b41530a1367775eb7a4150d28dc40eadcbb291297eb7766bb0",
+  "scene_spec_sha256": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
+  "scene_sha256": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
   "frame_range": [
     1,
     144
   ],
   "fps": 24,
-  "object_count": 52,
+  "object_count": 61,
   "molecular_trace_count": 4,
-  "context_object_count": 34,
+  "context_object_count": 42,
   "controller_count": 1,
   "import_instance_count": 0,
   "controllers": {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "sha256": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
-  "frame_identity": "dda2f12c274afbd9ce56a5a6957ca18574c2cd27ae3c5d3e687031af45ec2a83",
+  "sha256": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
+  "frame_identity": "21f392f3001c48a833bc89bfbf67924e9551ce2d8c0a495484f706f833060c96",
   "frame_count": 144,
   "fps": "24/1",
   "duration_seconds": 6.0,

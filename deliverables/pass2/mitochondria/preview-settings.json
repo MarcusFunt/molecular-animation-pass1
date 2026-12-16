@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scene_sha256": "d7c9c109115f61b41530a1367775eb7a4150d28dc40eadcbb291297eb7766bb0",
+  "scene_sha256": "2930d8d3e63fa726ed43c097994d0287e2cbd653ecc379f710a4456c95903420",
   "profile": {
     "engine": "BLENDER_EEVEE_NEXT",
     "width": 960,
@@ -10,33 +10,47 @@
     "device": "AUTO",
     "master_exr": false
   },
-  "video_sha256": "dd2a54a384e80588c8c10fa4aa4cf77f39a685597d37e389769ab38ec2f33e54",
-  "render_identity": "aa0ca5d033f8519b888242248eff0fdea14465a9a11484302f9aaa1547f57690",
+  "video_sha256": "cc8e41f9af66441a75450e9971c77ad6f7c4475025b17cb04f42cbd8743680d7",
+  "render_identity": "525fd8ee9b30a9919ffd423e0206f37ab5dc9989170a25fd347c91644f11b2f7",
   "resources": {
     "resource_preflight": {
       "schema_version": 1,
       "estimated_output_bytes": 343388160,
-      "free_disk_bytes": 311278010368,
+      "free_disk_bytes": 301330825216,
       "max_output_gib": 20,
       "min_free_gib": 2,
       "min_free_vram_mib": 512,
       "memory": {
         "total_bytes": 34116288512,
-        "available_bytes": 8349601792
+        "available_bytes": 12165410816
       },
       "nvidia_gpus": [
         {
           "name": "NVIDIA GeForce RTX 3060",
           "total_mib": 12288,
-          "free_mib": 1442,
+          "free_mib": 1933,
           "driver": "610.88"
         }
       ],
       "logical_cpus": 20
     },
     "system_gpu_peak_used_mib": {
-      "NVIDIA GeForce RTX 3060": 11881
+      "NVIDIA GeForce RTX 3060": 11418
     },
-    "gpu_measurement": "system wide nvidia-smi; includes other processes"
+    "gpu_measurement": "system wide nvidia-smi; includes other processes",
+    "runtime_budget": {
+      "limits": {
+        "max_output_gib": 20,
+        "min_free_gib": 2,
+        "min_free_ram_mib": 512,
+        "min_runtime_vram_mib": 128
+      },
+      "samples": 2,
+      "min_free_disk_bytes": 301282107392,
+      "min_available_ram_mib": 11042.0703125,
+      "min_free_vram_mib": null,
+      "max_output_bytes": 47143771,
+      "gpu_scope": "system wide; includes other processes"
+    }
   }
 }

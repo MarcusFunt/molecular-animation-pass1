@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "shot_id": "translation",
+  "scene_sha256": "1b2a838c4f9dcd43edf1bf2b9d66249776a03b69d14fec9edd0c9a24567b2110",
+  "scene_spec_sha256": "f66d8498494c65d193d55f780bd6ca557c53131820b3a821f0b5666dedf88e72",
+  "sampled_frames": [
+    1,
+    32,
+    113,
+    144
+  ],
+  "motion_parent_count": 3,
+  "maximum_transform_error": 1.1476352490547015e-06,
+  "missing_objects": [],
+  "external_dependencies": [],
+  "issues": [],
+  "blender_version": "5.2.4 LTS"
+}

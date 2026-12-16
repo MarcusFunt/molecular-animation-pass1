@@ -2,7 +2,7 @@
   "schema_version": 1,
   "shot_id": "myosin-v",
   "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
-  "preparation_code_sha256": "ed6c4820dfab635f661a8aab95f70bf3afbedf8ec170ce2fd20adb5661ca634e",
+  "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
   "software": {
     "numpy": "2.4.6",
     "biopython": "1.88"

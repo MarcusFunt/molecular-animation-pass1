@@ -3,15 +3,16 @@
   "id": "mitochondria-scientific-review",
   "review_type": "scientific",
   "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
-  "artifact_hash": "07ea1a261d3b590318db4ccd8988b708bc2a81798c58ce2584269360ed98de2b",
+  "artifact_hash": "a89c151631d52a28479f4438bdeeb1145c58f1f69676f6a468fcb111dfb739b8",
   "decision": "needs work",
   "observations": [
     "5GUP supplies pig respiratory complexes; 8H9T supplies a human ATP synthase. The side by side layout is inferred.",
-    "The membrane normal points toward the matrix arm. Pump and return markers follow opposing schematic paths.",
+    "The membrane normal points toward the matrix arm. Gold pump guides point toward the intermembrane space; the teal return guide points toward the matrix.",
+    "The guides sit in front of the structures for visibility and do not locate proton channels.",
     "The grid and repeated dense arrangement are illustrative and do not establish measured crista density or a species matched assembly."
   ],
   "unresolved_issues": [
     "Independent human scientific review and owner acceptance remain pending."
   ],
-  "created_at": "2026-12-16T07:42:53.240094+00:00"
+  "created_at": "2026-12-16T10:47:10.892053+00:00"
 }

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "controllers": {
+    "translocate": {
+      "start": {
+        "frame": 1,
+        "cycle_index": 0,
+        "cycle_fraction": 0.0,
+        "phase": "pre",
+        "transforms": {
+          "fmet": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "pro": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          },
+          "mrna": {
+            "translation_angstrom": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "contact": true
+          }
+        }
+      },
+      "midpoint": {
+        "frame": 72,
+        "cycle_index": 0,
+        "cycle_fraction": 0.4965034965034965,
+        "phase": "translocation",
+        "transforms": {
+          "fmet": {
+            "translation_angstrom": [
+              -2.9098421703859483,
+              -18.49041323199079,
+              2.010468046044014
+            ],
+            "rotation_degrees": [
+              21.547483639655493,
+              0.6344470669649562,
+              -6.08266466927703
+            ],
+            "contact": true
+          },
+          "pro": {
+            "translation_angstrom": [
+              -1.7622307680061746,
+              -13.259867254545714,
+              5.699553017913127
+            ],
+            "rotation_degrees": [
+              9.878911972364786,
+              -3.0513536828914614,
+              -14.326842926418294
+            ],
+            "contact": true
+          },
+          "mrna": {
+            "translation_angstrom": [
+              -0.8492437425159809,
+              -3.6592593082413045,
+              1.0507280207783694
+            ],
+            "rotation_degrees": [
+              8.433200977675035,
+              2.238090746395959,
+              0.9917253435731108
+            ],
+            "contact": true
+          }
+        }
+      },
+      "end": {
+        "frame": 144,
+        "cycle_index": 0,
+        "cycle_fraction": 1.0,
+        "phase": "post",
+        "transforms": {
+          "fmet": {
+            "translation_angstrom": [
+              -5.930769401793697,
+              -37.68670965692519,
+              4.0976869783904135
+            ],
+            "rotation_degrees": [
+              43.91755606413841,
+              1.2931145510598068,
+              -12.397538900584074
+            ],
+            "contact": true
+          },
+          "pro": {
+            "translation_angstrom": [
+              -3.5917358075830634,
+              -27.02593830876927,
+              11.616690068814506
+            ],
+            "rotation_degrees": [
+              20.134957643061252,
+              -6.219194718091153,
+              -29.20062212207068
+            ],
+            "contact": true
+          },
+          "mrna": {
+            "translation_angstrom": [
+              -1.7309079007919195,
+              -7.458213149638908,
+              2.141568246779883
+            ],
+            "rotation_degrees": [
+              17.18834472418756,
+              4.561622019314615,
+              2.021310427935212
+            ],
+            "contact": true
+          }
+        }
+      }
+    }
+  },
+  "phase_transitions": {
+    "translocate": [
+      {
+        "frame": 1,
+        "phase": "pre",
+        "contacts": {
+          "fmet": true,
+          "pro": true,
+          "mrna": true
+        }
+      },
+      {
+        "frame": 33,
+        "phase": "translocation",
+        "contacts": {
+          "fmet": true,
+          "pro": true,
+          "mrna": true
+        }
+      },
+      {
+        "frame": 113,
+        "phase": "post",
+        "contacts": {
+          "fmet": true,
+          "pro": true,
+          "mrna": true
+        }
+      }
+    ]
+  }
+}

@@ -3,14 +3,14 @@
   "id": "transcription-production-visual-review",
   "review_type": "visual",
   "reviewer": "Codex sampled video review",
-  "artifact_hash": "45ff74ff52b7ce6084c193be97be4c3ee2bd97b78154387cf5323c41997d25ea",
+  "artifact_hash": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
   "decision": "needs work",
   "observations": [
-    "Samples at 0 through 5 seconds show the colored strands shifting in the polymerase cutaway. Labels stay readable.",
-    "The short RNA trace and subtle strand travel are difficult to follow at the overview scale."
+    "Production samples at 0 through 5 seconds show the orange RNA extension lengthening and the teal DNA strand traveling against the cutaway. Labels remain legible in the samples.",
+    "Strand travel is subtle in the overview and the exit path is small."
   ],
   "unresolved_issues": [
     "Independent continuous playback and visual acceptance remain pending."
   ],
-  "created_at": "2026-12-16T08:54:36.735462+00:00"
+  "created_at": "2026-12-16T10:17:39.642372+00:00"
 }

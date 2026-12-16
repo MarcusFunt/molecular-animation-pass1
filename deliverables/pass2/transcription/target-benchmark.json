@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "shot_id": "transcription",
-  "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
+  "scene_sha256": "4b18a9694c5dfaf10d7f90492886b681eac10c7795d29fab762b7205ead61277",
   "profile": {
     "engine": "CYCLES",
     "width": 1920,
@@ -18,20 +18,20 @@
     74
   ],
   "frame_seconds": [
-    7.278158100001747,
-    7.2439580999925965,
-    7.132028400010313,
-    7.14978279999923
+    7.16003530001035,
+    6.985555999999633,
+    7.158972699995502,
+    7.160463799998979
   ],
-  "warm_median_seconds": 7.14978279999923,
-  "estimated_full_seconds": 1029.568723199889,
-  "estimated_master_and_png_bytes": 547267320.0,
+  "warm_median_seconds": 7.158972699995502,
+  "estimated_full_seconds": 1030.8920687993523,
+  "estimated_master_and_png_bytes": 547828920.0,
   "process_usage": {
-    "peak_working_set_bytes": 2436837376,
-    "cpu_seconds": 175.53125
+    "peak_working_set_bytes": 2437890048,
+    "cpu_seconds": 172.5625
   },
   "system_gpu_peak_used_mib": {
-    "NVIDIA GeForce RTX 3060": 11741
+    "NVIDIA GeForce RTX 3060": 11260
   },
   "gpu_sampling": "system wide nvidia-smi, approximately one second; includes other processes",
   "elapsed_seconds": 30.75

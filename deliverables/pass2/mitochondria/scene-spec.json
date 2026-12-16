@@ -2,8 +2,8 @@
   "schema_version": 1,
   "id": "mitochondria",
   "title": "Mitochondria | respiratory membrane",
-  "subtitle": "Pumps move H+ to the intermembrane space; ATP synthase returns H+ to the matrix",
-  "display_note": "Composite context \u00b7 membrane plane and proton paths inferred",
+  "subtitle": "Pumps send H+ out; ATP synthase returns H+ to the matrix",
+  "display_note": "Composite context \u00b7 membrane and offset flow guides inferred",
   "frame_start": 1,
   "frame_end": 144,
   "fps": 24,
@@ -87261,37 +87261,65 @@
       "role": "schematic membrane"
     },
     {
-      "kind": "sphere",
-      "id": "pump_marker_0",
-      "position_angstrom": [
-        -40.902152580541845,
-        -13.28525857333217,
-        28.0
+      "kind": "polyline",
+      "id": "pump_0_shaft",
+      "coordinates_angstrom": [
+        [
+          -40.902152580541845,
+          -105.0,
+          38.0
+        ],
+        [
+          -40.902152580541845,
+          -105.0,
+          -38.0
+        ]
       ],
-      "radius_angstrom": 4,
+      "radius_angstrom": 1.5,
       "color": [
         0.98,
         0.72,
         0.28
       ],
-      "role": "illustrative marker",
-      "controller_id": "flow",
-      "component": "out",
-      "pivot_angstrom": [
-        -40.902152580541845,
-        -13.28525857333217,
-        28.0
-      ]
+      "role": "offset schematic flow guide"
+    },
+    {
+      "kind": "polyline",
+      "id": "pump_0_head",
+      "coordinates_angstrom": [
+        [
+          -47.902152580541845,
+          -105.0,
+          -29.0
+        ],
+        [
+          -40.902152580541845,
+          -105.0,
+          -38.0
+        ],
+        [
+          -33.902152580541845,
+          -105.0,
+          -29.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ],
+      "role": "offset schematic flow guide"
     },
     {
       "kind": "sphere",
-      "id": "pump_marker_1",
+      "id": "pump_0_marker",
       "position_angstrom": [
-        24.764582600659846,
-        51.34938000468621,
-        28.0
+        -40.902152580541845,
+        -105.0,
+        38.0
       ],
-      "radius_angstrom": 4,
+      "radius_angstrom": 7.5,
       "color": [
         0.98,
         0.72,
@@ -87301,20 +87329,145 @@
       "controller_id": "flow",
       "component": "out",
       "pivot_angstrom": [
-        24.764582600659846,
-        51.34938000468621,
-        28.0
+        -40.902152580541845,
+        -105.0,
+        38.0
       ]
     },
     {
+      "kind": "polyline",
+      "id": "pump_1_shaft",
+      "coordinates_angstrom": [
+        [
+          24.764582600659846,
+          -105.0,
+          38.0
+        ],
+        [
+          24.764582600659846,
+          -105.0,
+          -38.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ],
+      "role": "offset schematic flow guide"
+    },
+    {
+      "kind": "polyline",
+      "id": "pump_1_head",
+      "coordinates_angstrom": [
+        [
+          17.764582600659846,
+          -105.0,
+          -29.0
+        ],
+        [
+          24.764582600659846,
+          -105.0,
+          -38.0
+        ],
+        [
+          31.764582600659846,
+          -105.0,
+          -29.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ],
+      "role": "offset schematic flow guide"
+    },
+    {
       "kind": "sphere",
-      "id": "pump_marker_2",
+      "id": "pump_1_marker",
+      "position_angstrom": [
+        24.764582600659846,
+        -105.0,
+        38.0
+      ],
+      "radius_angstrom": 7.5,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ],
+      "role": "illustrative marker",
+      "controller_id": "flow",
+      "component": "out",
+      "pivot_angstrom": [
+        24.764582600659846,
+        -105.0,
+        38.0
+      ]
+    },
+    {
+      "kind": "polyline",
+      "id": "pump_2_shaft",
+      "coordinates_angstrom": [
+        [
+          106.30934639531672,
+          -105.0,
+          38.0
+        ],
+        [
+          106.30934639531672,
+          -105.0,
+          -38.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ],
+      "role": "offset schematic flow guide"
+    },
+    {
+      "kind": "polyline",
+      "id": "pump_2_head",
+      "coordinates_angstrom": [
+        [
+          99.30934639531672,
+          -105.0,
+          -29.0
+        ],
+        [
+          106.30934639531672,
+          -105.0,
+          -38.0
+        ],
+        [
+          113.30934639531672,
+          -105.0,
+          -29.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ],
+      "role": "offset schematic flow guide"
+    },
+    {
+      "kind": "sphere",
+      "id": "pump_2_marker",
       "position_angstrom": [
         106.30934639531672,
-        0.016789619304131108,
-        28.0
+        -105.0,
+        38.0
       ],
-      "radius_angstrom": 4,
+      "radius_angstrom": 7.5,
       "color": [
         0.98,
         0.72,
@@ -87325,31 +87478,82 @@
       "component": "out",
       "pivot_angstrom": [
         106.30934639531672,
-        0.016789619304131108,
-        28.0
+        -105.0,
+        38.0
       ]
+    },
+    {
+      "kind": "polyline",
+      "id": "return_shaft",
+      "coordinates_angstrom": [
+        [
+          316.21984601053236,
+          -105.0,
+          -38.0
+        ],
+        [
+          316.21984601053236,
+          -105.0,
+          38.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.12,
+        0.82,
+        0.74
+      ],
+      "role": "offset schematic flow guide"
+    },
+    {
+      "kind": "polyline",
+      "id": "return_head",
+      "coordinates_angstrom": [
+        [
+          309.21984601053236,
+          -105.0,
+          29.0
+        ],
+        [
+          316.21984601053236,
+          -105.0,
+          38.0
+        ],
+        [
+          323.21984601053236,
+          -105.0,
+          29.0
+        ]
+      ],
+      "radius_angstrom": 1.5,
+      "color": [
+        0.12,
+        0.82,
+        0.74
+      ],
+      "role": "offset schematic flow guide"
     },
     {
       "kind": "sphere",
       "id": "return_marker",
       "position_angstrom": [
         316.21984601053236,
-        0.0,
-        -28.0
+        -105.0,
+        -38.0
       ],
-      "radius_angstrom": 4,
+      "radius_angstrom": 7.5,
       "color": [
-        0.98,
-        0.72,
-        0.28
+        0.12,
+        0.82,
+        0.74
       ],
       "role": "illustrative marker",
       "controller_id": "flow",
       "component": "in",
       "pivot_angstrom": [
         316.21984601053236,
-        0.0,
-        -28.0
+        -105.0,
+        -38.0
       ]
     }
   ],
@@ -87386,7 +87590,7 @@
                 "translation_angstrom": [
                   0.0,
                   0.0,
-                  -55.0
+                  -76.0
                 ],
                 "rotation_degrees": [
                   0.0,
@@ -87412,7 +87616,7 @@
                 "translation_angstrom": [
                   0.0,
                   0.0,
-                  55.0
+                  76.0
                 ],
                 "rotation_degrees": [
                   0.0,
@@ -87456,7 +87660,7 @@
     },
     {
       "text": "ATP synthase",
-      "x": 0.72,
+      "x": 0.82,
       "y": 0.15,
       "size": 0.024,
       "color": [
@@ -87470,6 +87674,17 @@
       "x": 0.055,
       "y": 0.21,
       "size": 0.021,
+      "color": [
+        0.98,
+        0.72,
+        0.28
+      ]
+    },
+    {
+      "text": "Gold: H+ out  |  Teal: H+ in",
+      "x": 0.055,
+      "y": 0.105,
+      "size": 0.018,
       "color": [
         0.98,
         0.72,
@@ -87494,7 +87709,7 @@
   "claims": [
     "5GUP provides a respiratory supercomplex; 8H9T supplies a separate ATP synthase.",
     "The assemblies are placed side by side for illustration; their relative placement is not observed.",
-    "The membrane plane is estimated from selected membrane subunit centroids. Proton paths are schematic.",
+    "The membrane plane is estimated from selected membrane subunit centroids. Proton guides are schematic and offset toward the camera.",
     "This composite does not establish species matched organization, density or a proton transfer rate."
   ]
 }

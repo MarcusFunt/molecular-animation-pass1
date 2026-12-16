@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "shot_id": "transcription",
+  "scene_spec_sha256": "888e28af7f4505403904bfa0119e8edbdea04ee1bc71366e199de987cdba2439",
+  "scene_sha256": "4ad692fc711e95df92d8d3ef9c83f4ab0b9b51ec152001ea77f0a50b5527c205",
+  "frame_range": [
+    1,
+    144
+  ],
+  "fps": 24,
+  "object_count": 17,
+  "molecular_trace_count": 5,
+  "context_object_count": 0,
+  "controller_count": 1,
+  "import_instance_count": 0,
+  "controllers": {
+    "elongation": {
+      "cycle_frames": 144,
+      "cycles": 1,
+      "evidence": "illustrative",
+      "reference_frame": "polymerase fixed; displacement along observed DNA axis",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "advance",
+          "contacts": {
+            "dna": true,
+            "rna": true
+          }
+        }
+      ]
+    }
+  },
+  "source_count": 1,
+  "source_hashes": {
+    "pdb:1Y77": "d3407afca8acd086a8750bbe0ac471394cd65fad5f90b477d32941b5f82d2795"
+  },
+  "render_engine_at_build": "BLENDER_WORKBENCH",
+  "resolution": [
+    640,
+    360
+  ],
+  "external_dependencies": []
+}

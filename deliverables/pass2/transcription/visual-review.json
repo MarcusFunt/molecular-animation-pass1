@@ -3,7 +3,7 @@
   "id": "transcription-visual-review",
   "review_type": "visual",
   "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
-  "artifact_hash": "5ff311bee38c8bea76439be8d3bef529d46166fcf1f99fbf05282333362231e0",
+  "artifact_hash": "5f0a6cc8548084c3e85c5d55a51b2bb50f75928438c3e9ee58275b50a608b5da",
   "decision": "needs work",
   "observations": [
     "The foreground cutaway exposes the colored DNA and RNA paths in sampled frames.",
@@ -12,5 +12,5 @@
   "unresolved_issues": [
     "Independent human visual review and owner acceptance remain pending."
   ],
-  "created_at": "2026-12-16T07:42:52.856540+00:00"
+  "created_at": "2026-12-16T10:17:26.785276+00:00"
 }
