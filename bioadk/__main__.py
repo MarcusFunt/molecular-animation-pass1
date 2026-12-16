@@ -112,6 +112,15 @@ def main(argv=None):
     mapping.add_argument("--target-reference")
     mapping.add_argument("--fit", action="store_true")
     mapping.add_argument("--output", required=True, help="new JSON output file")
+    comparison = sub.add_parser("pdb-compare", help="build a pinned molecular comparison")
+    comparison.add_argument("metadata", help="JSON array of candidate metadata")
+    comparison.add_argument("--options", required=True, help="JSON source, assembly, chain and view choices")
+    comparison.add_argument("--output", required=True, help="new comparison directory")
+    viewer = sub.add_parser("pdb-viewer-assets", help="copy the pinned local Mol* viewer build")
+    viewer.add_argument("comparison", help="comparison directory")
+    viewer.add_argument("--molstar-package", required=True, help="local Mol* 5.13.1 package directory")
+    view_validation = sub.add_parser("pdb-validate-views", help="validate scenes with pinned MolViewSpec")
+    view_validation.add_argument("comparison", help="comparison directory")
     args = parser.parse_args(argv)
     try:
         if args.command == "validate":
@@ -131,6 +140,17 @@ def main(argv=None):
                 raise ValueError("selection evidence and decisions require --record")
             else:
                 result = api.select_candidates(intent,candidates,candidate_metadata=evidence)
+        elif args.command == "pdb-compare":
+            from .compare_view import build_comparison
+            metadata = json.loads(Path(args.metadata).read_text(encoding="utf-8"))
+            options = json.loads(Path(args.options).read_text(encoding="utf-8"))
+            result = build_comparison(metadata, Path(args.output), view_options=options)
+        elif args.command == "pdb-viewer-assets":
+            from .compare_view import install_viewer_assets
+            result = install_viewer_assets(Path(args.molstar_package), Path(args.comparison))
+        elif args.command == "pdb-validate-views":
+            from .compare_view import validate_molviewspec
+            result = validate_molviewspec(Path(args.comparison))
         elif args.command == "pdb-map":
             from .residue_mapping import map_residues
             from .structure_mapping import align_trace

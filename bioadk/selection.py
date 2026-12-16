@@ -10,6 +10,21 @@ from .contracts import canonical_hash
 from .worker import sha256_file
 
 
+def _comparison_manifest(path):
+    """Validate a generated comparison bundle, retaining legacy image support."""
+    if not path or Path(path).suffix.lower() != ".json":
+        return None
+    from .compare_view import verify_comparison
+    path = Path(path)
+    try:
+        manifest = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise ValueError("invalid comparison manifest") from exc
+    if not verify_comparison(manifest, directory=path.parent):
+        raise ValueError("comparison files failed their hash check")
+    return manifest
+
+
 def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, candidate_metadata=None,
                      assessments=None, mappings=None):
     source_hashes = {}
@@ -51,6 +66,21 @@ def selection_inputs(intent, candidates, source_lock=None, comparison=None, *, c
                     raise ValueError("residue mapping refers to an unrelated candidate")
             digests.append(mapping["mapping_sha256"])
         inputs["mapping_sha256"] = sorted(set(digests))
+    bundle = _comparison_manifest(comparison)
+    if bundle is not None:
+        if candidate_metadata is None:
+            raise ValueError("a molecular comparison requires candidate metadata")
+        from .pdb_ids import normalize_pdb_id
+        bundle_metadata = {normalize_pdb_id(c["accession"]).canonical: c["metadata_sha256"]
+                           for c in bundle["candidates"]}
+        expected = {value: index[value]["record_sha256"] for value in keys.values()}
+        if bundle_metadata != expected or bundle["mapping_sha256"] != inputs.get("mapping_sha256", []):
+            raise ValueError("comparison refers to different metadata or mappings")
+        if source_lock:
+            locked = {normalize_pdb_id(key).canonical: value for key, value in source_hashes.items()}
+            if any(locked.get(normalize_pdb_id(c["accession"]).canonical) != c["coordinate_sha256"]
+                   for c in bundle["candidates"]):
+                raise ValueError("comparison refers to different coordinate sources")
     return inputs
 
 
@@ -89,6 +119,12 @@ def record_selection(intent, candidates, output, *, source_lock=None, comparison
                 raise ValueError("cannot select a candidate with unavailable metadata")
             if chosen_assembly is None or chosen_assembly not in {a["assembly_id"] for a in evidence["assemblies"]}:
                 raise ValueError("choose a documented assembly for the selected candidate")
+            bundle = _comparison_manifest(comparison)
+            if bundle is not None:
+                selected = next(c for c in bundle["candidates"]
+                                if normalize_pdb_id(c["accession"]).canonical == normalize_pdb_id(choice).canonical)
+                if selected["assembly_id"] != chosen_assembly:
+                    raise ValueError("comparison shows a different assembly")
             if assessments is not None:
                 from .structure_quality import assessment_index
                 assessment = assessment_index(assessments, candidate_metadata)[normalize_pdb_id(choice).canonical]
