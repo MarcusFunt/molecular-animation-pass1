@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "evaluated_at": "2026-12-16T14:33:13.808677+00:00",
+  "endpoint": "https://mcp-beta.rcsb.org/mcp",
+  "conditions": [
+    {
+      "attribute": "rcsb_entry_container_identifiers.entry_id",
+      "operator": "exact_match",
+      "value": "4AKE"
+    },
+    {
+      "attribute": "exptl.method",
+      "operator": "exact_match",
+      "value": "X-RAY DIFFRACTION"
+    }
+  ],
+  "return_type": "entry",
+  "limit": 5,
+  "notice": "Public archive data. Hosted version and timings are observations only.",
+  "server": {
+    "info": {
+      "name": "rcsb_mcp",
+      "version": "0.23.0"
+    },
+    "protocol": "2025-03-26",
+    "tool_names": [
+      "rcsb_describe_data_object",
+      "rcsb_describe_seqcoord_object",
+      "rcsb_find_disease_terms",
+      "rcsb_find_enzyme_classes",
+      "rcsb_find_go_terms",
+      "rcsb_find_interpro_domains",
+      "rcsb_find_organisms",
+      "rcsb_get_assemblies",
+      "rcsb_get_branched_entities",
+      "rcsb_get_branched_entity_instances",
+      "rcsb_get_chem_comps",
+      "rcsb_get_entries",
+      "rcsb_get_entry_groups",
+      "rcsb_get_group_provenance",
+      "rcsb_get_interfaces",
+      "rcsb_get_nonpolymer_entities",
+      "rcsb_get_nonpolymer_entity_groups",
+      "rcsb_get_nonpolymer_entity_instances",
+      "rcsb_get_polymer_entities",
+      "rcsb_get_polymer_entity_groups",
+      "rcsb_get_polymer_entity_instances",
+      "rcsb_get_pubmed",
+      "rcsb_get_uniprot",
+      "rcsb_list_pdb_search_attributes",
+      "rcsb_query_attribute",
+      "rcsb_query_chemical",
+      "rcsb_query_composer",
+      "rcsb_query_fulltext",
+      "rcsb_query_seqmotif",
+      "rcsb_query_sequence",
+      "rcsb_query_strucmotif",
+      "rcsb_query_structure",
+      "rcsb_render_report",
+      "rcsb_search_request",
+      "rcsb_seqcoord_alignments",
+      "rcsb_seqcoord_annotations"
+    ],
+    "setup_seconds": 1.235
+  },
+  "mcp_query": {
+    "query": {
+      "type": "group",
+      "logical_operator": "and",
+      "nodes": [
+        {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "rcsb_entry_container_identifiers.entry_id",
+            "operator": "exact_match",
+            "value": "4AKE"
+          }
+        },
+        {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "exptl.method",
+            "operator": "exact_match",
+            "value": "X-RAY DIFFRACTION"
+          }
+        }
+      ]
+    },
+    "digest": "72cc73889a39"
+  },
+  "mcp_search": {
+    "total_count": 1,
+    "returned": 1,
+    "result_type": "entry",
+    "fetch_with": "rcsb_get_entries",
+    "offset": 0,
+    "has_more": false,
+    "next_offset": null,
+    "hits": [
+      {
+        "id": "4AKE",
+        "score": 1.0
+      }
+    ],
+    "editor": {
+      "url": "https://search.rcsb.org/query-editor.html",
+      "params": {
+        "json": {
+          "query": {
+            "type": "group",
+            "logical_operator": "and",
+            "nodes": [
+              {
+                "type": "terminal",
+                "service": "text",
+                "parameters": {
+                  "attribute": "rcsb_entry_container_identifiers.entry_id",
+                  "operator": "exact_match",
+                  "value": "4AKE"
+                }
+              },
+              {
+                "type": "terminal",
+                "service": "text",
+                "parameters": {
+                  "attribute": "exptl.method",
+                  "operator": "exact_match",
+                  "value": "X-RAY DIFFRACTION"
+                }
+              }
+            ]
+          },
+          "return_type": "entry",
+          "request_options": {
+            "results_content_type": [
+              "experimental"
+            ],
+            "sort": [
+              {
+                "sort_by": "score",
+                "direction": "desc"
+              }
+            ],
+            "paginate": {
+              "start": 0,
+              "rows": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "mcp_entry": {
+    "count": 1,
+    "entries": [
+      {
+        "rcsb_id": "4AKE",
+        "struct": {
+          "title": "ADENYLATE KINASE"
+        },
+        "exptl": [
+          {
+            "method": "X-RAY DIFFRACTION"
+          }
+        ],
+        "rcsb_entry_info": {
+          "resolution_combined": [
+            2.2
+          ]
+        }
+      }
+    ],
+    "editor": {
+      "url": "https://data.rcsb.org/graphiql/index.html",
+      "params": {
+        "query": "query Q($ids: [String!]!) { entries(entry_ids: $ids) { rcsb_id struct{title} exptl{method} rcsb_entry_info{resolution_combined} } }",
+        "variables": {
+          "ids": [
+            "4AKE"
+          ]
+        }
+      }
+    }
+  },
+  "mcp_unknown": {
+    "count": 0,
+    "entries": [],
+    "not_found": [
+      "0000"
+    ],
+    "editor": {
+      "url": "https://data.rcsb.org/graphiql/index.html",
+      "params": {
+        "query": "query Q($ids: [String!]!) { entries(entry_ids: $ids) { rcsb_id } }",
+        "variables": {
+          "ids": [
+            "0000"
+          ]
+        }
+      }
+    }
+  },
+  "mcp_events": [
+    {
+      "method": "initialize",
+      "status": 200,
+      "bytes": 1202,
+      "sha256": "f02d948f07f03882a1b61e52af1d641f78c5f388f80130c4e74ddad858073b1f",
+      "seconds": 0.36
+    },
+    {
+      "method": "notifications/initialized",
+      "status": 202,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.344
+    },
+    {
+      "method": "tools/list",
+      "status": 200,
+      "bytes": 72903,
+      "sha256": "778dc40bed0a3ca572e275433e70a7354812f22a42e379d90790eaf391bb4bbc",
+      "seconds": 0.531
+    },
+    {
+      "method": "tools/call",
+      "status": 200,
+      "bytes": 1139,
+      "sha256": "cb6be57323fa32c860598ff5d20f7676fadde2dbacbd5cebb13aa4663ec2e2ff",
+      "seconds": 0.328
+    },
+    {
+      "method": "tools/call",
+      "status": 200,
+      "bytes": 2437,
+      "sha256": "61579c26895f32841909f8ba3275f12d465c6ae9ef5cd97b1ccd98be14376394",
+      "seconds": 0.344
+    },
+    {
+      "method": "tools/call",
+      "status": 200,
+      "bytes": 1229,
+      "sha256": "6767919df1a009ba3129fc4f678c1b84074ff341d8642b748722c0e2bd2f4a17",
+      "seconds": 0.359
+    },
+    {
+      "method": "tools/call",
+      "status": 200,
+      "bytes": 697,
+      "sha256": "86731616e8372174fa1fffe70a6e72f6c6d484abed378baf602e5893f050d1d8",
+      "seconds": 0.359
+    }
+  ],
+  "direct_search": {
+    "schema_version": 2,
+    "query": {
+      "query": {
+        "type": "group",
+        "logical_operator": "and",
+        "nodes": [
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_entry_container_identifiers.entry_id",
+              "operator": "exact_match",
+              "value": "4AKE"
+            }
+          },
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "exptl.method",
+              "operator": "exact_match",
+              "value": "X-RAY DIFFRACTION"
+            }
+          }
+        ]
+      },
+      "return_type": "entry",
+      "request_options": {
+        "paginate": {
+          "start": 0,
+          "rows": 5
+        }
+      }
+    },
+    "request_options": {
+      "paginate": {
+        "start": 0,
+        "rows": 5
+      }
+    },
+    "retrieved_at": "2026-12-16T14:33:16.826518+00:00",
+    "total_count": 1,
+    "candidate_ids": [
+      "4AKE"
+    ],
+    "identifier_type": "entry",
+    "next_offset": null,
+    "warnings": [],
+    "scope_warning": "Entry-level matches may combine different entities; recheck candidate metadata.",
+    "notice": "Search hits are leads; identity, assemblies, evidence and rights require review."
+  },
+  "direct_entry": {
+    "rcsb_id": "4AKE",
+    "struct": {
+      "title": "ADENYLATE KINASE"
+    },
+    "exptl": [
+      {
+        "method": "X-RAY DIFFRACTION"
+      }
+    ],
+    "rcsb_entry_info": {
+      "resolution_combined": [
+        2.2
+      ]
+    }
+  },
+  "direct_unknown": "RCSB request failed with HTTP 404",
+  "direct_events": [
+    {
+      "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+      "bytes": 178,
+      "sha256": "f3df74f500f5c7b9b38b249f4fdfd48ff9c37d17a033a56169de433deefc0ae2",
+      "seconds": 0.375
+    },
+    {
+      "url": "https://data.rcsb.org/rest/v1/core/entry/4AKE",
+      "bytes": 11517,
+      "sha256": "077389d1d6ddafc27018e357a6f042167a0811e12100f165f2dd9fd36a1305ff",
+      "seconds": 0.359
+    },
+    {
+      "url": "https://data.rcsb.org/rest/v1/core/entry/0000",
+      "error": "RCSB request failed with HTTP 404",
+      "seconds": 0.344
+    }
+  ],
+  "unavailable_test": {
+    "error_type": "URLError",
+    "events": [
+      {
+        "method": "initialize",
+        "error": "URLError: <urlopen error timed out>",
+        "seconds": 1.0
+      }
+    ],
+    "scope": "controlled loopback failure; hosted outage not induced"
+  }
+}
