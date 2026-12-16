@@ -1,0 +1,1984 @@
+{
+  "schema_version": 1,
+  "reference": "8H9T",
+  "sources": {
+    "8H9S": {
+      "url": "https://files.rcsb.org/download/8H9S-assembly1.cif",
+      "sha256": "a1a6f67345dc77f4c5003246e2542c2c4fb4b5339661830b451726aca24dd6aa",
+      "metadata": {
+        "title": [
+          "Human ATP synthase state 1 (combined)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of the human ATP synthase."
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2023.04.029"
+        ]
+      },
+      "roles": {
+        "alpha": [
+          "D",
+          "E",
+          "F"
+        ],
+        "beta": [
+          "G",
+          "H",
+          "I"
+        ],
+        "gamma": [
+          "J"
+        ],
+        "ring": [
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "a": [
+          "W"
+        ],
+        "b": [
+          "A"
+        ]
+      },
+      "nucleotide_sites": [
+        {
+          "component": "ADP",
+          "label_asym_id": "JA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            186.2756296296297,
+            215.28518518518516,
+            147.73662962962962
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "H",
+              "nearest_ca_angstrom": 3.574545183880655
+            },
+            {
+              "role": "alpha",
+              "chain": "E",
+              "nearest_ca_angstrom": 8.346304638788201
+            },
+            {
+              "role": "alpha",
+              "chain": "F",
+              "nearest_ca_angstrom": 25.621158102119914
+            }
+          ]
+        },
+        {
+          "component": "ADP",
+          "label_asym_id": "LA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            207.28733333333332,
+            167.3117777777778,
+            150.93770370370373
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "I",
+              "nearest_ca_angstrom": 3.6011149647055287
+            },
+            {
+              "role": "alpha",
+              "chain": "F",
+              "nearest_ca_angstrom": 7.240783300433796
+            },
+            {
+              "role": "alpha",
+              "chain": "D",
+              "nearest_ca_angstrom": 26.109572344756284
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "DA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            179.92293548387102,
+            154.83993548387096,
+            146.13719354838707
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "D",
+              "nearest_ca_angstrom": 3.564158387828439
+            },
+            {
+              "role": "beta",
+              "chain": "I",
+              "nearest_ca_angstrom": 8.305270713614936
+            },
+            {
+              "role": "beta",
+              "chain": "G",
+              "nearest_ca_angstrom": 28.038431799723085
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "FA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            158.5493548387097,
+            206.62887096774196,
+            143.25622580645162
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "E",
+              "nearest_ca_angstrom": 3.6618701197876042
+            },
+            {
+              "role": "beta",
+              "chain": "G",
+              "nearest_ca_angstrom": 8.666906161910095
+            },
+            {
+              "role": "beta",
+              "chain": "H",
+              "nearest_ca_angstrom": 26.392131561411208
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "HA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            210.7912258064516,
+            197.2610967741936,
+            150.86412903225806
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "F",
+              "nearest_ca_angstrom": 3.485891052778641
+            },
+            {
+              "role": "beta",
+              "chain": "H",
+              "nearest_ca_angstrom": 8.108618901906608
+            },
+            {
+              "role": "beta",
+              "chain": "I",
+              "nearest_ca_angstrom": 26.557515417326226
+            }
+          ]
+        }
+      ]
+    },
+    "8H9T": {
+      "url": "https://files.rcsb.org/download/8H9T-assembly1.cif",
+      "sha256": "29d59f47f562d3fbac7a77a8c5f0fa0406868e125555848146c929af14136730",
+      "metadata": {
+        "title": [
+          "Human ATP synthase state 2 (combined)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of the human ATP synthase."
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2023.04.029"
+        ]
+      },
+      "roles": {
+        "alpha": [
+          "T",
+          "U",
+          "V"
+        ],
+        "beta": [
+          "AA",
+          "W",
+          "X"
+        ],
+        "gamma": [
+          "Y"
+        ],
+        "ring": [
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K"
+        ],
+        "a": [
+          "N"
+        ],
+        "b": [
+          "A"
+        ]
+      },
+      "nucleotide_sites": [
+        {
+          "component": "ADP",
+          "label_asym_id": "HA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            211.54722222222222,
+            176.03825925925926,
+            149.9761851851852
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "X",
+              "nearest_ca_angstrom": 3.5161822998397754
+            },
+            {
+              "role": "alpha",
+              "chain": "V",
+              "nearest_ca_angstrom": 7.643816312389938
+            },
+            {
+              "role": "alpha",
+              "chain": "T",
+              "nearest_ca_angstrom": 25.93833199759687
+            }
+          ]
+        },
+        {
+          "component": "ADP",
+          "label_asym_id": "JA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            160.0820740740741,
+            164.500962962963,
+            145.53774074074073
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "AA",
+              "nearest_ca_angstrom": 4.268992000894739
+            },
+            {
+              "role": "alpha",
+              "chain": "T",
+              "nearest_ca_angstrom": 6.334431653303271
+            },
+            {
+              "role": "alpha",
+              "chain": "U",
+              "nearest_ca_angstrom": 26.65386278030089
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "BA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            188.75399999999996,
+            156.49745161290323,
+            145.93464516129032
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "T",
+              "nearest_ca_angstrom": 3.4322103205810532
+            },
+            {
+              "role": "beta",
+              "chain": "X",
+              "nearest_ca_angstrom": 8.440685223341925
+            },
+            {
+              "role": "beta",
+              "chain": "AA",
+              "nearest_ca_angstrom": 26.110523322380434
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "DA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            153.41612903225806,
+            195.2011612903226,
+            147.20935483870966
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "U",
+              "nearest_ca_angstrom": 3.5075513480057494
+            },
+            {
+              "role": "beta",
+              "chain": "AA",
+              "nearest_ca_angstrom": 7.956033612673712
+            },
+            {
+              "role": "beta",
+              "chain": "W",
+              "nearest_ca_angstrom": 28.397946162233108
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "FA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            208.63919354838706,
+            205.09967741935483,
+            152.77645161290323
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "V",
+              "nearest_ca_angstrom": 3.534470338152508
+            },
+            {
+              "role": "beta",
+              "chain": "W",
+              "nearest_ca_angstrom": 8.633927775314321
+            },
+            {
+              "role": "beta",
+              "chain": "X",
+              "nearest_ca_angstrom": 25.866457293686686
+            }
+          ]
+        }
+      ]
+    },
+    "8H9U": {
+      "url": "https://files.rcsb.org/download/8H9U-assembly1.cif",
+      "sha256": "760315be56d31d9771b184619b5e5b9d355504044904beb3daba13823e132e8e",
+      "metadata": {
+        "title": [
+          "Human ATP synthase state 3a (combined)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of the human ATP synthase."
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2023.04.029"
+        ]
+      },
+      "roles": {
+        "alpha": [
+          "A",
+          "B",
+          "C"
+        ],
+        "beta": [
+          "D",
+          "E",
+          "F"
+        ],
+        "gamma": [
+          "G"
+        ],
+        "ring": [
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S"
+        ],
+        "a": [
+          "V"
+        ],
+        "b": [
+          "I"
+        ]
+      },
+      "nucleotide_sites": [
+        {
+          "component": "ADP",
+          "label_asym_id": "IA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            219.3328518518519,
+            193.08762962962962,
+            142.47329629629627
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "E",
+              "nearest_ca_angstrom": 3.6931791467347637
+            },
+            {
+              "role": "alpha",
+              "chain": "B",
+              "nearest_ca_angstrom": 8.36598342421982
+            },
+            {
+              "role": "alpha",
+              "chain": "C",
+              "nearest_ca_angstrom": 25.837004270122396
+            }
+          ]
+        },
+        {
+          "component": "ADP",
+          "label_asym_id": "KA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            182.01133333333328,
+            157.00277777777777,
+            148.91344444444445
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "F",
+              "nearest_ca_angstrom": 3.681413922548728
+            },
+            {
+              "role": "alpha",
+              "chain": "C",
+              "nearest_ca_angstrom": 6.89723036380245
+            },
+            {
+              "role": "alpha",
+              "chain": "A",
+              "nearest_ca_angstrom": 26.13316803991566
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "CA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            161.25422580645161,
+            179.09422580645165,
+            151.98532258064517
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "A",
+              "nearest_ca_angstrom": 3.5677578591489434
+            },
+            {
+              "role": "beta",
+              "chain": "F",
+              "nearest_ca_angstrom": 8.215728633555866
+            },
+            {
+              "role": "beta",
+              "chain": "D",
+              "nearest_ca_angstrom": 27.957736635619842
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "EA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            202.062064516129,
+            216.79716129032258,
+            145.08193548387098
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "B",
+              "nearest_ca_angstrom": 3.7304556889531035
+            },
+            {
+              "role": "beta",
+              "chain": "D",
+              "nearest_ca_angstrom": 8.514059503426491
+            },
+            {
+              "role": "beta",
+              "chain": "E",
+              "nearest_ca_angstrom": 26.500356199106122
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "GA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            210.58690322580642,
+            163.56477419354835,
+            143.3731612903226
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "C",
+              "nearest_ca_angstrom": 3.54103711196362
+            },
+            {
+              "role": "beta",
+              "chain": "E",
+              "nearest_ca_angstrom": 8.104485416148437
+            },
+            {
+              "role": "beta",
+              "chain": "F",
+              "nearest_ca_angstrom": 26.42510523534901
+            }
+          ]
+        }
+      ]
+    },
+    "8H9V": {
+      "url": "https://files.rcsb.org/download/8H9V-assembly1.cif",
+      "sha256": "ce15d7287245bd950be7334aa30f50e7af110023d452dc07a8d7758074cc15e1",
+      "metadata": {
+        "title": [
+          "Human ATP synthase state 3b (combined)"
+        ],
+        "methods": [
+          "ELECTRON MICROSCOPY"
+        ],
+        "organisms": [],
+        "resolution_angstrom": [],
+        "citation_title": [
+          "Structure of the human ATP synthase."
+        ],
+        "citation_doi": [
+          "10.1016/j.molcel.2023.04.029"
+        ]
+      },
+      "roles": {
+        "alpha": [
+          "T",
+          "U",
+          "V"
+        ],
+        "beta": [
+          "W",
+          "X",
+          "Y"
+        ],
+        "gamma": [
+          "Z"
+        ],
+        "ring": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "a": [
+          "M"
+        ],
+        "b": [
+          "K"
+        ]
+      },
+      "nucleotide_sites": [
+        {
+          "component": "ADP",
+          "label_asym_id": "HA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            219.93570370370375,
+            184.9603703703704,
+            231.07088888888887
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "X",
+              "nearest_ca_angstrom": 3.568655745501912
+            },
+            {
+              "role": "alpha",
+              "chain": "U",
+              "nearest_ca_angstrom": 7.7563242330167
+            },
+            {
+              "role": "alpha",
+              "chain": "V",
+              "nearest_ca_angstrom": 26.301176314636745
+            }
+          ]
+        },
+        {
+          "component": "ADP",
+          "label_asym_id": "JA",
+          "author_seq_id": "501",
+          "atom_count": 27,
+          "centroid_angstrom": [
+            175.70192592592596,
+            212.3132222222222,
+            227.04374074074076
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "beta",
+              "chain": "Y",
+              "nearest_ca_angstrom": 5.28941305396151
+            },
+            {
+              "role": "alpha",
+              "chain": "V",
+              "nearest_ca_angstrom": 10.585718531388807
+            },
+            {
+              "role": "alpha",
+              "chain": "T",
+              "nearest_ca_angstrom": 20.414303760132842
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "BA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            159.1947419354839,
+            193.51299999999998,
+            221.21338709677417
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "T",
+              "nearest_ca_angstrom": 3.582944444707486
+            },
+            {
+              "role": "beta",
+              "chain": "Y",
+              "nearest_ca_angstrom": 7.890320801176197
+            },
+            {
+              "role": "beta",
+              "chain": "W",
+              "nearest_ca_angstrom": 29.109779992580478
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "DA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            205.18748387096778,
+            159.9397741935484,
+            228.17980645161285
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "U",
+              "nearest_ca_angstrom": 3.802517447097863
+            },
+            {
+              "role": "beta",
+              "chain": "W",
+              "nearest_ca_angstrom": 8.535886087004869
+            },
+            {
+              "role": "beta",
+              "chain": "X",
+              "nearest_ca_angstrom": 25.949156792814343
+            }
+          ]
+        },
+        {
+          "component": "ATP",
+          "label_asym_id": "FA",
+          "author_seq_id": "601",
+          "atom_count": 31,
+          "centroid_angstrom": [
+            207.70141935483866,
+            212.94854838709682,
+            229.2895483870968
+          ],
+          "closest_alpha_beta_chains": [
+            {
+              "role": "alpha",
+              "chain": "V",
+              "nearest_ca_angstrom": 3.602904836543142
+            },
+            {
+              "role": "beta",
+              "chain": "X",
+              "nearest_ca_angstrom": 8.404860477621495
+            },
+            {
+              "role": "alpha",
+              "chain": "U",
+              "nearest_ca_angstrom": 30.39316976489888
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "8H9S": {
+      "stator_mapping_reference_to_state": [
+        [
+          "T",
+          "D"
+        ],
+        [
+          "U",
+          "E"
+        ],
+        [
+          "V",
+          "F"
+        ],
+        [
+          "AA",
+          "G"
+        ],
+        [
+          "W",
+          "H"
+        ],
+        [
+          "X",
+          "I"
+        ],
+        [
+          "N",
+          "W"
+        ],
+        [
+          "A",
+          "A"
+        ]
+      ],
+      "stator_rmsd_angstrom": 4.011878831213364,
+      "stator_alternative_rmsd_angstrom": [
+        23.255102346770357,
+        23.64371240213205,
+        31.79692448490369
+      ],
+      "stator_rotation_row_vector": [
+        [
+          0.9456948314533121,
+          0.31756806697047707,
+          -0.06936720120580513
+        ],
+        [
+          -0.3153319668112698,
+          0.9480781200974944,
+          0.041396001006588065
+        ],
+        [
+          0.07891157373559451,
+          -0.01727428820634679,
+          0.9967319411444261
+        ]
+      ],
+      "stator_translation_angstrom": [
+        57.68755744833237,
+        -45.449615061576054,
+        7.705365961972262
+      ],
+      "gamma_mapping": [
+        "Y",
+        "J"
+      ],
+      "gamma_axial_angle_degrees": -122.78694250739457,
+      "gamma_axial_rmsd_angstrom": 2.7515975960280703,
+      "ring_symmetry_alternatives": [
+        {
+          "mapping": [
+            [
+              "H",
+              "N"
+            ],
+            [
+              "I",
+              "O"
+            ],
+            [
+              "J",
+              "P"
+            ],
+            [
+              "K",
+              "Q"
+            ],
+            [
+              "D",
+              "R"
+            ],
+            [
+              "E",
+              "S"
+            ],
+            [
+              "F",
+              "T"
+            ],
+            [
+              "G",
+              "M"
+            ]
+          ],
+          "angle_degrees": -124.99937089058598,
+          "rmsd_angstrom": 2.6166217251520485,
+          "distance_to_gamma_degrees": 2.2124283831914227
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "O"
+            ],
+            [
+              "I",
+              "P"
+            ],
+            [
+              "J",
+              "Q"
+            ],
+            [
+              "K",
+              "R"
+            ],
+            [
+              "D",
+              "S"
+            ],
+            [
+              "E",
+              "T"
+            ],
+            [
+              "F",
+              "M"
+            ],
+            [
+              "G",
+              "N"
+            ]
+          ],
+          "angle_degrees": -80.02006412897964,
+          "rmsd_angstrom": 2.6498553031624934,
+          "distance_to_gamma_degrees": 42.76687837841493
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "M"
+            ],
+            [
+              "I",
+              "N"
+            ],
+            [
+              "J",
+              "O"
+            ],
+            [
+              "K",
+              "P"
+            ],
+            [
+              "D",
+              "Q"
+            ],
+            [
+              "E",
+              "R"
+            ],
+            [
+              "F",
+              "S"
+            ],
+            [
+              "G",
+              "T"
+            ]
+          ],
+          "angle_degrees": -169.96710077410899,
+          "rmsd_angstrom": 2.6203218497446574,
+          "distance_to_gamma_degrees": 47.180158266714415
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "P"
+            ],
+            [
+              "I",
+              "Q"
+            ],
+            [
+              "J",
+              "R"
+            ],
+            [
+              "K",
+              "S"
+            ],
+            [
+              "D",
+              "T"
+            ],
+            [
+              "E",
+              "M"
+            ],
+            [
+              "F",
+              "N"
+            ],
+            [
+              "G",
+              "O"
+            ]
+          ],
+          "angle_degrees": -35.01078211481357,
+          "rmsd_angstrom": 2.688406877505172,
+          "distance_to_gamma_degrees": 87.776160392581
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "T"
+            ],
+            [
+              "I",
+              "M"
+            ],
+            [
+              "J",
+              "N"
+            ],
+            [
+              "K",
+              "O"
+            ],
+            [
+              "D",
+              "P"
+            ],
+            [
+              "E",
+              "Q"
+            ],
+            [
+              "F",
+              "R"
+            ],
+            [
+              "G",
+              "S"
+            ]
+          ],
+          "angle_degrees": 145.05488763884426,
+          "rmsd_angstrom": 2.645718841526283,
+          "distance_to_gamma_degrees": 92.15816985376114
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "Q"
+            ],
+            [
+              "I",
+              "R"
+            ],
+            [
+              "J",
+              "S"
+            ],
+            [
+              "K",
+              "T"
+            ],
+            [
+              "D",
+              "M"
+            ],
+            [
+              "E",
+              "N"
+            ],
+            [
+              "F",
+              "O"
+            ],
+            [
+              "G",
+              "P"
+            ]
+          ],
+          "angle_degrees": 10.009027119905424,
+          "rmsd_angstrom": 2.71344810398888,
+          "distance_to_gamma_degrees": 132.7959696273
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "S"
+            ],
+            [
+              "I",
+              "T"
+            ],
+            [
+              "J",
+              "M"
+            ],
+            [
+              "K",
+              "N"
+            ],
+            [
+              "D",
+              "O"
+            ],
+            [
+              "E",
+              "P"
+            ],
+            [
+              "F",
+              "Q"
+            ],
+            [
+              "G",
+              "R"
+            ]
+          ],
+          "angle_degrees": 100.05184238764579,
+          "rmsd_angstrom": 2.705412306051865,
+          "distance_to_gamma_degrees": 137.16121510495964
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "R"
+            ],
+            [
+              "I",
+              "S"
+            ],
+            [
+              "J",
+              "T"
+            ],
+            [
+              "K",
+              "M"
+            ],
+            [
+              "D",
+              "N"
+            ],
+            [
+              "E",
+              "O"
+            ],
+            [
+              "F",
+              "P"
+            ],
+            [
+              "G",
+              "Q"
+            ]
+          ],
+          "angle_degrees": 55.033029970662426,
+          "rmsd_angstrom": 2.7302455667687258,
+          "distance_to_gamma_degrees": 177.81997247805703
+        }
+      ],
+      "ring_selection": "closest to gamma axial angle; repeated c subunits remain ambiguous",
+      "beta_chain_mapping": [
+        [
+          "AA",
+          "G"
+        ],
+        [
+          "W",
+          "H"
+        ],
+        [
+          "X",
+          "I"
+        ]
+      ]
+    },
+    "8H9U": {
+      "stator_mapping_reference_to_state": [
+        [
+          "T",
+          "B"
+        ],
+        [
+          "U",
+          "C"
+        ],
+        [
+          "V",
+          "A"
+        ],
+        [
+          "AA",
+          "E"
+        ],
+        [
+          "W",
+          "F"
+        ],
+        [
+          "X",
+          "D"
+        ],
+        [
+          "N",
+          "V"
+        ],
+        [
+          "A",
+          "I"
+        ]
+      ],
+      "stator_rmsd_angstrom": 4.192874164610128,
+      "stator_alternative_rmsd_angstrom": [
+        23.20869572032975,
+        23.862782891207196,
+        31.61215128979491
+      ],
+      "stator_rotation_row_vector": [
+        [
+          -0.8800988903693983,
+          -0.4712351486978666,
+          0.057994635978284144
+        ],
+        [
+          0.46997977440594374,
+          -0.8820020951699618,
+          -0.03451544241548717
+        ],
+        [
+          0.067416280080501,
+          -0.00312069663665047,
+          0.9977200541397423
+        ]
+      ],
+      "stator_translation_angstrom": [
+        253.8671488798438,
+        441.06631868125373,
+        -2.3885470935033766
+      ],
+      "gamma_mapping": [
+        "Y",
+        "G"
+      ],
+      "gamma_axial_angle_degrees": 117.15319554347882,
+      "gamma_axial_rmsd_angstrom": 3.9369713917015092,
+      "ring_symmetry_alternatives": [
+        {
+          "mapping": [
+            [
+              "H",
+              "S"
+            ],
+            [
+              "I",
+              "L"
+            ],
+            [
+              "J",
+              "M"
+            ],
+            [
+              "K",
+              "N"
+            ],
+            [
+              "D",
+              "O"
+            ],
+            [
+              "E",
+              "P"
+            ],
+            [
+              "F",
+              "Q"
+            ],
+            [
+              "G",
+              "R"
+            ]
+          ],
+          "angle_degrees": 125.45606474498419,
+          "rmsd_angstrom": 6.53929192859156,
+          "distance_to_gamma_degrees": 8.30286920150536
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "R"
+            ],
+            [
+              "I",
+              "S"
+            ],
+            [
+              "J",
+              "L"
+            ],
+            [
+              "K",
+              "M"
+            ],
+            [
+              "D",
+              "N"
+            ],
+            [
+              "E",
+              "O"
+            ],
+            [
+              "F",
+              "P"
+            ],
+            [
+              "G",
+              "Q"
+            ]
+          ],
+          "angle_degrees": 80.4287776843095,
+          "rmsd_angstrom": 6.549620900496312,
+          "distance_to_gamma_degrees": 36.72441785916931
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "L"
+            ],
+            [
+              "I",
+              "M"
+            ],
+            [
+              "J",
+              "N"
+            ],
+            [
+              "K",
+              "O"
+            ],
+            [
+              "D",
+              "P"
+            ],
+            [
+              "E",
+              "Q"
+            ],
+            [
+              "F",
+              "R"
+            ],
+            [
+              "G",
+              "S"
+            ]
+          ],
+          "angle_degrees": 170.4631443351805,
+          "rmsd_angstrom": 6.520532685090253,
+          "distance_to_gamma_degrees": 53.309948791701686
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "Q"
+            ],
+            [
+              "I",
+              "R"
+            ],
+            [
+              "J",
+              "S"
+            ],
+            [
+              "K",
+              "L"
+            ],
+            [
+              "D",
+              "M"
+            ],
+            [
+              "E",
+              "N"
+            ],
+            [
+              "F",
+              "O"
+            ],
+            [
+              "G",
+              "P"
+            ]
+          ],
+          "angle_degrees": 35.40830803530996,
+          "rmsd_angstrom": 6.547216297478073,
+          "distance_to_gamma_degrees": 81.74488750816886
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "M"
+            ],
+            [
+              "I",
+              "N"
+            ],
+            [
+              "J",
+              "O"
+            ],
+            [
+              "K",
+              "P"
+            ],
+            [
+              "D",
+              "Q"
+            ],
+            [
+              "E",
+              "R"
+            ],
+            [
+              "F",
+              "S"
+            ],
+            [
+              "G",
+              "L"
+            ]
+          ],
+          "angle_degrees": -144.56824852329865,
+          "rmsd_angstrom": 6.509038709576475,
+          "distance_to_gamma_degrees": 98.27855593322255
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "P"
+            ],
+            [
+              "I",
+              "Q"
+            ],
+            [
+              "J",
+              "R"
+            ],
+            [
+              "K",
+              "S"
+            ],
+            [
+              "D",
+              "L"
+            ],
+            [
+              "E",
+              "M"
+            ],
+            [
+              "F",
+              "N"
+            ],
+            [
+              "G",
+              "O"
+            ]
+          ],
+          "angle_degrees": -9.601983302595995,
+          "rmsd_angstrom": 6.5380184350948625,
+          "distance_to_gamma_degrees": 126.75517884607481
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "N"
+            ],
+            [
+              "I",
+              "O"
+            ],
+            [
+              "J",
+              "P"
+            ],
+            [
+              "K",
+              "Q"
+            ],
+            [
+              "D",
+              "R"
+            ],
+            [
+              "E",
+              "S"
+            ],
+            [
+              "F",
+              "L"
+            ],
+            [
+              "G",
+              "M"
+            ]
+          ],
+          "angle_degrees": -99.59432080908883,
+          "rmsd_angstrom": 6.51423340426261,
+          "distance_to_gamma_degrees": 143.25248364743237
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "O"
+            ],
+            [
+              "I",
+              "P"
+            ],
+            [
+              "J",
+              "Q"
+            ],
+            [
+              "K",
+              "R"
+            ],
+            [
+              "D",
+              "S"
+            ],
+            [
+              "E",
+              "L"
+            ],
+            [
+              "F",
+              "M"
+            ],
+            [
+              "G",
+              "N"
+            ]
+          ],
+          "angle_degrees": -54.60735954593692,
+          "rmsd_angstrom": 6.5271398645131535,
+          "distance_to_gamma_degrees": 171.76055508941573
+        }
+      ],
+      "ring_selection": "closest to gamma axial angle; repeated c subunits remain ambiguous",
+      "beta_chain_mapping": [
+        [
+          "AA",
+          "E"
+        ],
+        [
+          "W",
+          "F"
+        ],
+        [
+          "X",
+          "D"
+        ]
+      ]
+    },
+    "8H9V": {
+      "stator_mapping_reference_to_state": [
+        [
+          "T",
+          "U"
+        ],
+        [
+          "U",
+          "V"
+        ],
+        [
+          "V",
+          "T"
+        ],
+        [
+          "AA",
+          "X"
+        ],
+        [
+          "W",
+          "Y"
+        ],
+        [
+          "X",
+          "W"
+        ],
+        [
+          "N",
+          "M"
+        ],
+        [
+          "A",
+          "K"
+        ]
+      ],
+      "stator_rmsd_angstrom": 3.8281824880867164,
+      "stator_alternative_rmsd_angstrom": [
+        23.693849694261647,
+        24.227362034463294,
+        31.69745953960116
+      ],
+      "stator_rotation_row_vector": [
+        [
+          -0.816848724381131,
+          -0.5746799074522462,
+          0.050011653118003825
+        ],
+        [
+          -0.5737349491353145,
+          0.8183764129001276,
+          0.03298870942334604
+        ],
+        [
+          -0.0598863057602947,
+          -0.0017466480463912669,
+          -0.9982036764122773
+        ]
+      ],
+      "stator_translation_angstrom": [
+        460.53655140337185,
+        141.15454437756546,
+        358.5258744532945
+      ],
+      "gamma_mapping": [
+        "Y",
+        "Z"
+      ],
+      "gamma_axial_angle_degrees": 98.30553646072839,
+      "gamma_axial_rmsd_angstrom": 3.1871746319570535,
+      "ring_symmetry_alternatives": [
+        {
+          "mapping": [
+            [
+              "H",
+              "G"
+            ],
+            [
+              "I",
+              "H"
+            ],
+            [
+              "J",
+              "A"
+            ],
+            [
+              "K",
+              "B"
+            ],
+            [
+              "D",
+              "C"
+            ],
+            [
+              "E",
+              "D"
+            ],
+            [
+              "F",
+              "E"
+            ],
+            [
+              "G",
+              "F"
+            ]
+          ],
+          "angle_degrees": 101.34137198889462,
+          "rmsd_angstrom": 2.603727860191399,
+          "distance_to_gamma_degrees": 3.035835528166217
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "F"
+            ],
+            [
+              "I",
+              "G"
+            ],
+            [
+              "J",
+              "H"
+            ],
+            [
+              "K",
+              "A"
+            ],
+            [
+              "D",
+              "B"
+            ],
+            [
+              "E",
+              "C"
+            ],
+            [
+              "F",
+              "D"
+            ],
+            [
+              "G",
+              "E"
+            ]
+          ],
+          "angle_degrees": 56.352736904102166,
+          "rmsd_angstrom": 2.5934087359807907,
+          "distance_to_gamma_degrees": 41.95279955662622
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "H"
+            ],
+            [
+              "I",
+              "A"
+            ],
+            [
+              "J",
+              "B"
+            ],
+            [
+              "K",
+              "C"
+            ],
+            [
+              "D",
+              "D"
+            ],
+            [
+              "E",
+              "E"
+            ],
+            [
+              "F",
+              "F"
+            ],
+            [
+              "G",
+              "G"
+            ]
+          ],
+          "angle_degrees": 146.34906730935916,
+          "rmsd_angstrom": 2.6034830313990125,
+          "distance_to_gamma_degrees": 48.04353084863078
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "E"
+            ],
+            [
+              "I",
+              "F"
+            ],
+            [
+              "J",
+              "G"
+            ],
+            [
+              "K",
+              "H"
+            ],
+            [
+              "D",
+              "A"
+            ],
+            [
+              "E",
+              "B"
+            ],
+            [
+              "F",
+              "C"
+            ],
+            [
+              "G",
+              "D"
+            ]
+          ],
+          "angle_degrees": 11.387162522658551,
+          "rmsd_angstrom": 2.5969048745989762,
+          "distance_to_gamma_degrees": 86.91837393806983
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "A"
+            ],
+            [
+              "I",
+              "B"
+            ],
+            [
+              "J",
+              "C"
+            ],
+            [
+              "K",
+              "D"
+            ],
+            [
+              "D",
+              "E"
+            ],
+            [
+              "E",
+              "F"
+            ],
+            [
+              "F",
+              "G"
+            ],
+            [
+              "G",
+              "H"
+            ]
+          ],
+          "angle_degrees": -168.65077088123894,
+          "rmsd_angstrom": 2.5847668409515037,
+          "distance_to_gamma_degrees": 93.04369265803268
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "D"
+            ],
+            [
+              "I",
+              "E"
+            ],
+            [
+              "J",
+              "F"
+            ],
+            [
+              "K",
+              "G"
+            ],
+            [
+              "D",
+              "H"
+            ],
+            [
+              "E",
+              "A"
+            ],
+            [
+              "F",
+              "B"
+            ],
+            [
+              "G",
+              "C"
+            ]
+          ],
+          "angle_degrees": -33.63209113057855,
+          "rmsd_angstrom": 2.6325663791235274,
+          "distance_to_gamma_degrees": 131.93762759130695
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "B"
+            ],
+            [
+              "I",
+              "C"
+            ],
+            [
+              "J",
+              "D"
+            ],
+            [
+              "K",
+              "E"
+            ],
+            [
+              "D",
+              "F"
+            ],
+            [
+              "E",
+              "G"
+            ],
+            [
+              "F",
+              "H"
+            ],
+            [
+              "G",
+              "A"
+            ]
+          ],
+          "angle_degrees": -123.66698700296699,
+          "rmsd_angstrom": 2.5860605403884254,
+          "distance_to_gamma_degrees": 138.02747653630462
+        },
+        {
+          "mapping": [
+            [
+              "H",
+              "C"
+            ],
+            [
+              "I",
+              "D"
+            ],
+            [
+              "J",
+              "E"
+            ],
+            [
+              "K",
+              "F"
+            ],
+            [
+              "D",
+              "G"
+            ],
+            [
+              "E",
+              "H"
+            ],
+            [
+              "F",
+              "A"
+            ],
+            [
+              "G",
+              "B"
+            ]
+          ],
+          "angle_degrees": -78.6641800144022,
+          "rmsd_angstrom": 2.630522077167074,
+          "distance_to_gamma_degrees": 176.9697164751306
+        }
+      ],
+      "ring_selection": "closest to gamma axial angle; repeated c subunits remain ambiguous",
+      "beta_chain_mapping": [
+        [
+          "AA",
+          "X"
+        ],
+        [
+          "W",
+          "Y"
+        ],
+        [
+          "X",
+          "W"
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "C-alpha fits use modeled residues and a fixed stator frame from alpha, beta, a and b.",
+    "Threefold and eightfold symmetry leave alternative mappings; c-ring choices use gamma as a guide.",
+    "Axial angles describe differences between snapshots, not observed rotation, direction or timing.",
+    "The production shot uses the single 8H9T structure with illustrative motion.",
+    "Nucleotide proximity uses deposited ligand centroids and nearest C-alpha atoms; it does not establish catalysis."
+  ]
+}

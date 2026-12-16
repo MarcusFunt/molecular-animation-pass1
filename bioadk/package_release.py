@@ -92,7 +92,7 @@ def master_index(render_dir, run):
         "storage_note":"Full linear EXR and display PNG frames are retained in the local render cache; regenerate with the recorded profile."}
 
 
-def copy_render(folder, render_dir, run, prefix, *, masters=False):
+def copy_render(folder, render_dir, run, prefix, *, masters=False, include_masters=False):
     media = read(render_dir/"media-validation.json")
     if media["sha256"]!=run["video_sha256"] or not media["decoded_without_error"]:
         raise ValueError("video validation mismatch")
@@ -108,19 +108,29 @@ def copy_render(folder, render_dir, run, prefix, *, masters=False):
         "video_sha256":media["sha256"],"render_identity":run["render"]["identity"]}
     if "resource_preflight" in run["render"]:
         summary["resources"] = {k:v for k,v in run["render"].items()
-                                if k in ("resource_preflight","system_gpu_peak_used_mib","gpu_measurement")}
+                                if k in ("resource_preflight","system_gpu_peak_used_mib","gpu_measurement","runtime_budget")}
     json_once(folder/(prefix+"-settings.json"),summary)
     if masters:
-        json_once(folder/"master-index.json",master_index(render_dir,run))
+        index = master_index(render_dir,run)
+        json_once(folder/"master-index.json",index)
+        if include_masters:
+            for frame in index["frames"]:
+                copy_checked(render_dir/"frames"/frame["master_exr"],folder/"masters"/frame["master_exr"],
+                             frame["master_sha256"])
+            json_once(folder/"master-storage.json",{"schema_version":1,"directory":"masters",
+                "storage":"Git LFS","master_index_sha256":sha256_file(folder/"master-index.json"),
+                "frame_count":len(index["frames"]),"bytes":sum(f["master_bytes"] for f in index["frames"])})
         report = run["render"].get("render_report")
         if report:
             json_once(folder/"render-report.json",read(report))
 
 
-def package(prepared, release, folding, folding_look, output, *, production=False, folding_benchmark=None):
+def package(prepared, release, folding, folding_look, output, *, production=False,
+            production_shots=(), folding_benchmark=None, include_masters=False):
     prepared,release,folding,folding_look,output = map(Path,(prepared,release,folding,folding_look,output))
     profiles = read(ROOT/"manifests/pass2-render-profiles.json")["profiles"]
     notes = read(ROOT/"docs/pass2/REVIEW_NOTES.json")
+    production_ids = set((*SHOT_IDS, "folding") if production else production_shots)
     for shot in SHOT_IDS:
         source, root, folder = prepared/shot, release/shot, output/shot
         spec_hash = sha256_file(source/"scene-spec.json")
@@ -149,11 +159,11 @@ def package(prepared, release, folding, folding_look, output, *, production=Fals
         copy_render(folder,preview_dir,preview,"preview")
         review(folder,shot,"scientific",spec_hash,notes[shot]["scientific"])
         review(folder,shot,"visual",preview["video_sha256"],notes[shot]["visual"])
-        if production:
+        if shot in production_ids:
             render_dir,run = find_render(root,spec_hash,profiles["candidate"])
             if run["scene_sha256"]!=build["scene_sha256"]:
                 raise ValueError("production uses a different scene")
-            copy_render(folder,render_dir,run,"production",masters=True)
+            copy_render(folder,render_dir,run,"production",masters=True,include_masters=include_masters)
     folder = output/"folding"
     look_worker_hash = sha256_file(Path(__file__).with_name("folding_look_worker.py"))
     builds = [p for p in folding_look.glob("*/build.json") if read(p).get("worker_sha256")==look_worker_hash]
@@ -172,14 +182,14 @@ def package(prepared, release, folding, folding_look, output, *, production=Fals
     copy_checked(look/"scene.blend",folder/"scene.blend",build["scene_sha256"])
     copy_checked(look/"inspection.json",folder/"scene-inspection.json")
     for key,prefix in (("visual","preview"),("candidate","production")):
-        if key=="candidate" and not production:
+        if key=="candidate" and "folding" not in production_ids:
             continue
         matches = [(p.parent,read(p)) for p in folding_look.glob("render-*/run.json")
                    if read(p)["profile"]==profiles[key] and read(p)["scene_sha256"]==build["scene_sha256"]]
         if len(matches)!=1:
             raise ValueError("expected one folding render")
         path,run = matches[0]
-        copy_render(folder,path,run,prefix,masters=(key=="candidate"))
+        copy_render(folder,path,run,prefix,masters=(key=="candidate"),include_masters=include_masters)
         if key=="visual":
             review(folder,"folding","scientific",build["prepared_sha256"],notes["folding"]["scientific"])
             review(folder,"folding","visual",run["video_sha256"],notes["folding"]["visual"])
@@ -191,10 +201,14 @@ def main(argv=None):
     for name in ("prepared","release","folding","folding-look","output"):
         p.add_argument("--"+name,required=True)
     p.add_argument("--production",action="store_true",help="also package full production candidates")
+    p.add_argument("--production-shot",action="append",default=[],choices=(*SHOT_IDS,"folding"),
+                   help="package one completed production candidate; repeat for multiple shots")
+    p.add_argument("--include-masters",action="store_true",help="copy verified EXRs for Git LFS storage")
     p.add_argument("--folding-benchmark",help="target profile folding benchmark to include")
     a = p.parse_args(argv)
     print(package(a.prepared,a.release,a.folding,a.folding_look,a.output,
-                  production=a.production,folding_benchmark=a.folding_benchmark))
+                  production=a.production,production_shots=a.production_shot,
+                  folding_benchmark=a.folding_benchmark,include_masters=a.include_masters))
 
 
 if __name__=="__main__":

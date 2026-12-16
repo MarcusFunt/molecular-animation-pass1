@@ -91,7 +91,8 @@ def inspect_built_scene(folder, prepared, blender):
 
 
 def run_shot(prepared, output, *, blender, ffmpeg, ffprobe, profile, timeout=3600, build_only=False,
-             max_output_gib=20, min_free_gib=2, min_free_vram_mib=512):
+             max_output_gib=20, min_free_gib=2, min_free_vram_mib=512,
+             min_free_ram_mib=512, min_runtime_vram_mib=128):
     prepared, output = Path(prepared).resolve(), Path(output).resolve()
     spec = json.loads((prepared/"scene-spec.json").read_text(encoding="utf-8"))
     output.mkdir(parents=True,exist_ok=True)
@@ -106,7 +107,8 @@ def run_shot(prepared, output, *, blender, ffmpeg, ffprobe, profile, timeout=360
     render_dir.mkdir(parents=True,exist_ok=True)
     started = time.monotonic()
     render = render_sequence(folder/"scene.blend",frame_dir,frames,profile,blender,"native-review-1",timeout=timeout,
-        max_output_gib=max_output_gib,min_free_gib=min_free_gib,min_free_vram_mib=min_free_vram_mib)
+        max_output_gib=max_output_gib,min_free_gib=min_free_gib,min_free_vram_mib=min_free_vram_mib,
+        min_free_ram_mib=min_free_ram_mib,min_runtime_vram_mib=min_runtime_vram_mib)
     video_path = render_dir/"review.mp4"
     if not video_path.exists():
         video = encode_review(frame_dir,video_path,frames=frames,identity=identity,
@@ -174,6 +176,8 @@ def main(argv=None):
     parser.add_argument("--max-output-gib",type=float,default=20)
     parser.add_argument("--min-free-gib",type=float,default=2)
     parser.add_argument("--min-free-vram-mib",type=int,default=512)
+    parser.add_argument("--min-free-ram-mib",type=int,default=512)
+    parser.add_argument("--min-runtime-vram-mib",type=int,default=128)
     parser.add_argument("--build-only",action="store_true")
     args = parser.parse_args(argv)
     profile = {"engine":args.engine,"width":args.width,"height":args.height,"fps":24}
@@ -187,7 +191,8 @@ def main(argv=None):
         print("Processing",shot,flush=True)
         results[shot] = run_shot(Path(args.prepared)/shot,Path(args.output)/shot,blender=args.blender,
             ffmpeg=args.ffmpeg,ffprobe=args.ffprobe,profile=profile,timeout=args.timeout,build_only=args.build_only,
-            max_output_gib=args.max_output_gib,min_free_gib=args.min_free_gib,min_free_vram_mib=args.min_free_vram_mib)
+            max_output_gib=args.max_output_gib,min_free_gib=args.min_free_gib,min_free_vram_mib=args.min_free_vram_mib,
+            min_free_ram_mib=args.min_free_ram_mib,min_runtime_vram_mib=args.min_runtime_vram_mib)
         print("Completed",shot,flush=True)
     print(json.dumps(results,indent=2))
 

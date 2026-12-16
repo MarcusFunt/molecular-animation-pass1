@@ -11,8 +11,11 @@
       "preview_sha256": "fd6588de5b304ad2477a68112b2598c97bfce01fe6d52b0a70b9eaf7074a4edd",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "unreviewed",
+      "visual_production_review": "needs work",
+      "production_sha256": "60fe95561a91c4e7f1c4c291e2b6efb36fb705e11b36fc77fb5477dc238d3878",
+      "master_frames": 144
     },
     {
       "id": "myosin-ii",
@@ -21,8 +24,11 @@
       "preview_sha256": "294e2fe15df662fb00b8f67ed45bc03f8a327f4b09cb0ff2054569e7e81c69c7",
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
-      "production": "pending",
-      "visual_production_review": "unreviewed"
+      "production": "passed",
+      "scientific_production_review": "unreviewed",
+      "visual_production_review": "needs work",
+      "production_sha256": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+      "master_frames": 144
     },
     {
       "id": "atp-synthase",
@@ -32,6 +38,7 @@
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "pending",
+      "scientific_production_review": "unreviewed",
       "visual_production_review": "unreviewed"
     },
     {
@@ -42,6 +49,7 @@
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "pending",
+      "scientific_production_review": "unreviewed",
       "visual_production_review": "unreviewed"
     },
     {
@@ -52,6 +60,7 @@
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "pending",
+      "scientific_production_review": "unreviewed",
       "visual_production_review": "unreviewed"
     },
     {
@@ -62,6 +71,7 @@
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "pending",
+      "scientific_production_review": "unreviewed",
       "visual_production_review": "unreviewed"
     },
     {
@@ -72,6 +82,7 @@
       "scientific_review": "needs work",
       "visual_preview_review": "needs work",
       "production": "pending",
+      "scientific_production_review": "unreviewed",
       "visual_production_review": "unreviewed"
     }
   ]

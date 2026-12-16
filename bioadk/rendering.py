@@ -10,8 +10,9 @@ import uuid
 import zlib
 
 from .contracts import canonical_hash
-from .worker import atomic_json, run_worker, sha256_file
-from .resources import GpuSampler, preflight
+from .worker import atomic_json, sha256_file
+from .guarded_worker import run_render_worker
+from .resources import GpuSampler, RenderBudget, preflight
 
 
 def validate_profile(profile):
@@ -153,7 +154,8 @@ def exclusive_render_lock(output_dir, job_id):
 
 
 def render_sequence(scene_path, output_dir, frames, profile, blender_executable, profile_id,
-                    *, timeout=600, max_output_gib=20, min_free_gib=2, min_free_vram_mib=512):
+                    *, timeout=600, max_output_gib=20, min_free_gib=2, min_free_vram_mib=512,
+                    min_free_ram_mib=512, min_runtime_vram_mib=128):
     """Render only missing or invalid PNGs for this exact scene and profile."""
     scene_path, output_dir = Path(scene_path).resolve(), Path(output_dir).resolve()
     executable = Path(blender_executable).resolve()
@@ -166,14 +168,16 @@ def render_sequence(scene_path, output_dir, frames, profile, blender_executable,
     output_dir.mkdir(parents=True, exist_ok=True)
     resources = preflight(output_dir,profile,len(frames),max_output_gib=max_output_gib,min_free_gib=min_free_gib,
                           min_free_vram_mib=min_free_vram_mib)
+    budget = RenderBudget(output_dir,profile,max_output_gib=max_output_gib,min_free_gib=min_free_gib,
+                          min_free_ram_mib=min_free_ram_mib,min_runtime_vram_mib=min_runtime_vram_mib)
     job_id = "render-" + uuid.uuid4().hex
     with exclusive_render_lock(output_dir, job_id), GpuSampler() as gpu:
-        result = _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout)
+        result = _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout, budget)
         return {**result,"resource_preflight":resources,"system_gpu_peak_used_mib":gpu.peaks(),
-                "gpu_measurement":"system wide nvidia-smi; includes other processes"}
+                "gpu_measurement":"system wide nvidia-smi; includes other processes","runtime_budget":budget.report()}
 
 
-def _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout):
+def _render_sequence_locked(scene_path, output_dir, frames, profile, executable, profile_id, job_id, timeout, budget):
     scene_hash = sha256_file(scene_path)
     identity = render_identity(scene_path, profile, executable)
     kwargs = {"identity": identity, "width": profile["width"], "height": profile["height"],
@@ -190,7 +194,7 @@ def _render_sequence_locked(scene_path, output_dir, frames, profile, executable,
         request = {"schema_version": 1, "job_id": job_id, "operation": "render",
                    "input_manifest": str(manifest_path), "output_dir": str(output_dir),
                    "required_artifacts": [report_name], "profile_id": profile_id}
-        run_worker(request, executable, timeout=timeout)
+        run_render_worker(request, executable, budget, timeout=timeout)
         report_path = str(output_dir / report_name)
     invalid = [f for f in frames if not frame_reusable(output_dir / f"frame_{f:04d}.png", frame_number=f, **kwargs)]
     if invalid:

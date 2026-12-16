@@ -7,6 +7,7 @@ The [specification](SPECIFICATION.md) defines the seven primary shots. The [deli
 - [Schemas and interfaces](SCHEMAS.md)
 - [Source integrations](SOURCE_IMPORTS.md)
 - [Folding continuity](FOLDING_CONTINUITY_REVIEW.md)
+- [ATP synthase state comparison](ATP_SYNTHASE_STATES.md)
 - [Source identities and rights](../../manifests/pass2-source-assessment.json)
 - [Preliminary review notes](REVIEW_NOTES.json)
 

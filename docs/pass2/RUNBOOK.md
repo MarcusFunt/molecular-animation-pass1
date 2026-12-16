@@ -28,6 +28,10 @@ For each of myosin-v, myosin-ii, atp-synthase, transcription, translation and mi
     & $BioScience -m bioadk.shot_validation --spec "pass2_outputs/prepared/$BioShot/scene-spec.json" --output "pass2_outputs/prepared/$BioShot/scientific-checks.json"
     & $BioScience -m bioadk.benchmark --prepared pass2_outputs/prepared --output pass2_outputs/release --blender $BioBlender --shot $BioShot
 
+Compare the four ATP synthase snapshots using the pinned source hashes:
+
+    & $BioScience -m bioadk.atp_states --cache pass2_outputs/pdb-cache --output pass2_outputs/atp-states.json --download
+
 Render and resume the six shots:
 
     & $BioScience -m bioadk.release_render --prepared pass2_outputs/prepared --output pass2_outputs/release --profile visual --blender $BioBlender --ffmpeg $BioFfmpeg --ffprobe $BioFfprobe
@@ -52,13 +56,20 @@ The original folding command requires a new output directory. Folding production
 
 ## Package and verify
 
-After the visual renders and target benchmarks, package the seven scenes and previews. Add `--production` after both candidate render commands finish. The package checks frame and master hashes and refuses to replace changed artifacts or review records.
+After the visual renders and target benchmarks, package the seven scenes and previews. Add `--production --include-masters` after both candidate render commands finish. The package checks frame and master hashes and refuses to replace changed artifacts or review records.
 
     & $BioScience -m bioadk.folding_benchmark --scene pass2_outputs/folding-look/BUILD_ID/scene.blend --output pass2_outputs/folding-bench --blender $BioBlender
-    & $BioScience -m bioadk.package_release --prepared pass2_outputs/prepared --release pass2_outputs/release --folding pass2_outputs/folding-new --folding-look pass2_outputs/folding-look --folding-benchmark pass2_outputs/folding-bench/benchmark.json --output deliverables/pass2 --production
-    .\.venv\Scripts\python.exe -m bioadk.release_status
+    & $BioScience -m bioadk.package_release --prepared pass2_outputs/prepared --release pass2_outputs/release --folding pass2_outputs/folding-new --folding-look pass2_outputs/folding-look --folding-benchmark pass2_outputs/folding-bench/benchmark.json --output deliverables/pass2 --production --include-masters
+    .\.venv\Scripts\python.exe -m bioadk.release_status --verify-masters
+    .\.venv\Scripts\python.exe -m bioadk.invalidation_check --output pass2_outputs/invalidation.json
 
-Use the directory containing the folding look's `build.json` in place of `BUILD_ID`. The package records hashes for the local EXR masters; retain the render cache for those files. Review each exact video and record scientific and visual decisions separately before owner acceptance.
+Use the directory containing the folding look's `build.json` in place of `BUILD_ID`. The package copies linear EXRs to each shot's `masters` directory and records their hashes. Git LFS stores these files. Run `git lfs pull` after cloning, and `git lfs push origin bioadk-pass2` before pushing the branch. Review each exact video and record scientific and visual decisions separately before owner acceptance.
+
+For each completed human review, record the reviewer, decision and observations with a unique revision. For example:
+
+    .\.venv\Scripts\python.exe -m bioadk.production_review --shot myosin-v --type scientific --reviewer 'Reviewer name' --revision review-1 --decision approved --observation 'Reviewed the source mapping and complete shot.'
+
+Use `--type visual` for playback review and `--decision 'needs work'` with `--unresolved` for findings. Existing records are preserved. Run `bioadk.release_status` after recording decisions.
 
 ## Recovery
 

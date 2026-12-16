@@ -2,6 +2,8 @@
 
 The seven primary scenes, source preparation, motion controllers and previews are available in [deliverables](../../deliverables/pass2/). Each folder includes a scientific check, a scene inspection, separate preliminary reviews and source evidence. The [reproduction report](../../manifests/pass2-reproducibility.json) compares two fresh preparations by hash.
 
+The [invalidation report](../../manifests/pass2-invalidation.json) exercises camera and chain mapping changes using each structural shot. The [ATP state comparison](ATP_SYNTHASE_STATES.md) was reproduced with an identical output hash.
+
 | Shot | Technical evidence | Review limitations |
 |---|---|---|
 | Myosin V | Two cycles; translated seam and coarse binding proximity pass | Dimer linkage and kinetics are modeled or omitted |
@@ -12,7 +14,9 @@ The seven primary scenes, source preparation, motion controllers and previews ar
 | Translation | 16S alignment, tRNA identities and displacement checked | Rigid paths and peptide cue omit EF-G and chemistry |
 | Mitochondria | Opposed proton paths and membrane context checked | Mixed-species layout and density are inferred |
 
-The production profile is 1080p, 24 fps, Cycles OptiX, 32 samples with linear EXR masters. The 128 sample target remains available. A production package includes a master index; the full EXRs remain in the local render cache. Target-profile segment benchmarks are recorded per shot. The denser mitochondrial benchmark is documented in [resources](RESOURCES.md).
+The [ATP state comparison](ATP_SYNTHASE_STATES.md) records the common frame, symmetry alternatives and deposited nucleotide proximity for four structures.
+
+The production profile is 1080p, 24 fps, Cycles OptiX, 32 samples with linear EXR masters. The 128 sample target remains available. Completed packages include a master index and EXRs in Git LFS. Run `git lfs pull` after cloning. Target-profile segment benchmarks are recorded per shot. The denser mitochondrial benchmark is documented in [resources](RESOURCES.md).
 
 ## Remaining acceptance
 

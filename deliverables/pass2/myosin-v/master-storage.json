@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "directory": "masters",
+  "storage": "Git LFS",
+  "master_index_sha256": "ea8e8bd00947691af67c01490227241edbd2a3cfdd55a545ce42f9cddfb09f2a",
+  "frame_count": 144,
+  "bytes": 251945411
+}

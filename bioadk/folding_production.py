@@ -48,7 +48,9 @@ def build(source, prepared, output, blender):
     return folder
 
 
-def render(source, prepared, output, blender, ffmpeg, ffprobe, profile, *, build_only=False):
+def render(source, prepared, output, blender, ffmpeg, ffprobe, profile, *, build_only=False,
+           timeout=7200,max_output_gib=20,min_free_gib=2,min_free_vram_mib=512,
+           min_free_ram_mib=512,min_runtime_vram_mib=128):
     profile = validate_profile(profile)
     folder = build(source,prepared,output,blender)
     if build_only:
@@ -62,7 +64,9 @@ def render(source, prepared, output, blender, ffmpeg, ffprobe, profile, *, build
     target = Path(output).resolve()/("render-"+identity[:12])
     target.mkdir(exist_ok=True)
     result = render_sequence(folder/"scene.blend",target/"frames",frames,profile,blender,
-                             "native-review-1",timeout=7200)
+                             "native-review-1",timeout=timeout,max_output_gib=max_output_gib,
+                             min_free_gib=min_free_gib,min_free_vram_mib=min_free_vram_mib,
+                             min_free_ram_mib=min_free_ram_mib,min_runtime_vram_mib=min_runtime_vram_mib)
     video_path = target/"review.mp4"
     if video_path.exists():
         video = json.loads((target/"media-validation.json").read_text(encoding="utf-8"))
@@ -91,11 +95,19 @@ def main(argv=None):
         p.add_argument("--"+name,required=True)
     p.add_argument("--profile",choices=["visual","candidate","target"],default="candidate")
     p.add_argument("--build-only",action="store_true")
+    p.add_argument("--timeout",type=int,default=7200)
+    p.add_argument("--max-output-gib",type=float,default=20)
+    p.add_argument("--min-free-gib",type=float,default=2)
+    p.add_argument("--min-free-vram-mib",type=int,default=512)
+    p.add_argument("--min-free-ram-mib",type=int,default=512)
+    p.add_argument("--min-runtime-vram-mib",type=int,default=128)
     a = p.parse_args(argv)
     profiles = json.loads((Path(__file__).resolve().parents[1]/"manifests/pass2-render-profiles.json")
                           .read_text(encoding="utf-8"))["profiles"]
     print(render(a.source,a.prepared,a.output,a.blender,a.ffmpeg,a.ffprobe,profiles[a.profile],
-                 build_only=a.build_only))
+                 build_only=a.build_only,timeout=a.timeout,max_output_gib=a.max_output_gib,
+                 min_free_gib=a.min_free_gib,min_free_vram_mib=a.min_free_vram_mib,
+                 min_free_ram_mib=a.min_free_ram_mib,min_runtime_vram_mib=a.min_runtime_vram_mib))
 
 
 if __name__=="__main__":

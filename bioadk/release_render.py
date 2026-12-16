@@ -19,6 +19,8 @@ def main(argv=None):
     p.add_argument("--max-output-gib",type=float,default=20)
     p.add_argument("--min-free-gib",type=float,default=2)
     p.add_argument("--min-free-vram-mib",type=int,default=512)
+    p.add_argument("--min-free-ram-mib",type=int,default=512)
+    p.add_argument("--min-runtime-vram-mib",type=int,default=128)
     a = p.parse_args(argv)
     profiles = json.loads(Path(a.profiles).read_text(encoding="utf-8"))
     if profiles["schema_version"] != 1:
@@ -29,7 +31,8 @@ def main(argv=None):
         result = run_shot(Path(a.prepared)/shot,Path(a.output)/shot,blender=a.blender,
             ffmpeg=a.ffmpeg,ffprobe=a.ffprobe,profile=profile,timeout=a.timeout,
             max_output_gib=a.max_output_gib,min_free_gib=a.min_free_gib,
-            min_free_vram_mib=a.min_free_vram_mib)
+            min_free_vram_mib=a.min_free_vram_mib,min_free_ram_mib=a.min_free_ram_mib,
+            min_runtime_vram_mib=a.min_runtime_vram_mib)
         print("Completed",shot,result["render_dir"],flush=True)
 
 

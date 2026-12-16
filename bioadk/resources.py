@@ -100,6 +100,51 @@ class GpuSampler:
         return peaks
 
 
+class RenderBudget:
+    """Check system headroom and the job's output while its worker is running."""
+
+    def __init__(self, directory, profile, *, max_output_gib, min_free_gib,
+                 min_free_ram_mib=512, min_runtime_vram_mib=128):
+        if min_free_ram_mib < 0 or min_runtime_vram_mib < 0:
+            raise ValueError("runtime resource limits must be nonnegative")
+        self.directory = Path(directory)
+        self.optix = profile.get("device") == "OPTIX"
+        self.limits = {"max_output_gib":max_output_gib,"min_free_gib":min_free_gib,
+                       "min_free_ram_mib":min_free_ram_mib,"min_runtime_vram_mib":min_runtime_vram_mib}
+        self.samples = 0
+        self.min_disk_bytes = self.min_ram_mib = self.min_vram_mib = self.max_output_bytes = None
+
+    def check(self):
+        disk = shutil.disk_usage(self.directory).free
+        ram = memory_status()["available_bytes"]
+        ram_mib = ram / 1024**2 if ram is not None else None
+        gpu = gpu_status() if self.optix else []
+        vram = max((row["free_mib"] for row in gpu),default=None)
+        size = sum(p.stat().st_size for p in self.directory.iterdir() if p.is_file())
+        self.samples += 1
+        self.min_disk_bytes = disk if self.min_disk_bytes is None else min(self.min_disk_bytes,disk)
+        self.max_output_bytes = size if self.max_output_bytes is None else max(self.max_output_bytes,size)
+        if ram_mib is not None:
+            self.min_ram_mib = ram_mib if self.min_ram_mib is None else min(self.min_ram_mib,ram_mib)
+        if vram is not None:
+            self.min_vram_mib = vram if self.min_vram_mib is None else min(self.min_vram_mib,vram)
+        if disk < self.limits["min_free_gib"]*1024**3:
+            raise RuntimeError("free disk fell below the configured reserve")
+        if size > self.limits["max_output_gib"]*1024**3:
+            raise RuntimeError("job output exceeded the configured limit")
+        if ram_mib is not None and ram_mib < self.limits["min_free_ram_mib"]:
+            raise RuntimeError("available RAM fell below the configured reserve")
+        if self.optix and vram is None:
+            raise RuntimeError("GPU telemetry became unavailable")
+        if self.optix and vram < self.limits["min_runtime_vram_mib"]:
+            raise RuntimeError("free GPU memory fell below the configured reserve")
+
+    def report(self):
+        return {"limits":self.limits,"samples":self.samples,"min_free_disk_bytes":self.min_disk_bytes,
+                "min_available_ram_mib":self.min_ram_mib,"min_free_vram_mib":self.min_vram_mib,
+                "max_output_bytes":self.max_output_bytes,"gpu_scope":"system wide; includes other processes"}
+
+
 def process_usage():
     """Peak resident working set when available; CPU seconds for this process."""
     peak = None
