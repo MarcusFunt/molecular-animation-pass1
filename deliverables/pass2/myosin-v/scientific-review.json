@@ -3,15 +3,15 @@
   "id": "myosin-v-scientific-review",
   "review_type": "scientific",
   "reviewer": "Codex preliminary review of sampled imagery and scientific checks",
-  "artifact_hash": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+  "artifact_hash": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
   "decision": "needs work",
   "observations": [
-    "7PLT supplies a bound Va head; 7PMD provides a comparison state. The two-head gait and helical track extension are modeled.",
+    "7PLT supplies a bound Va head; 7PMD provides a comparison state. The two-head gait, helical track extension and Y linkage are modeled.",
     "The controller advances two cycles with a continuous translated seam. Bound backbone traces pass the coarse proximity screen.",
-    "The connecting lever and dimer linkage are omitted; binding kinetics and atomic contacts are not established."
+    "The Y linkage maintains its modeled arm lengths and follows the motor tips; binding kinetics and atomic contacts are not established."
   ],
   "unresolved_issues": [
     "Independent human scientific review and owner acceptance remain pending."
   ],
-  "created_at": "2026-12-16T07:42:52.308205+00:00"
+  "created_at": "2026-12-16T11:03:25.575927+00:00"
 }

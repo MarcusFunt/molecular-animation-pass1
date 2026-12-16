@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "shot_id": "myosin-v",
-  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
-  "preparation_code_sha256": "29ead6693898b669c58cea6add97f3b12886406505fdc76bdb0bff1ae3221998",
+  "scene_spec_sha256": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
+  "preparation_code_sha256": "4183a7bac4b7e96420f0f1c89998347fb5002df39ad16844ba9a129be478d43a",
   "software": {
     "numpy": "2.4.6",
     "biopython": "1.88"
@@ -196,7 +196,7 @@
     "limits": [
       "Two-head hand-over-hand gait and track polarity are schematic.",
       "7PLT supplies a bound motor and light chain; 7PMD is a post-rigor comparison, not a timed step.",
-      "The second head and track extension are modeled; linker geometry is omitted.",
+      "The second head, track extension and constant length Y linkage are illustrative.",
       "Bound endpoints follow the fitted actin screw repeat; the swing path is illustrative."
     ]
   }

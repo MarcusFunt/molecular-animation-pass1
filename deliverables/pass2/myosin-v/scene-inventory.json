@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "shot_id": "myosin-v",
-  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
-  "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
+  "scene_spec_sha256": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
+  "scene_sha256": "a39197a3aea403e8cde97a209270adf402d736876211603bdeebebca70d58dc5",
   "frame_range": [
     1,
     144
   ],
   "fps": 24,
-  "object_count": 16,
-  "molecular_trace_count": 5,
+  "object_count": 17,
+  "molecular_trace_count": 6,
   "context_object_count": 0,
   "controller_count": 1,
   "import_instance_count": 0,

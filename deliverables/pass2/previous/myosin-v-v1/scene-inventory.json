@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-v",
+  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+  "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
+  "frame_range": [
+    1,
+    144
+  ],
+  "fps": 24,
+  "object_count": 16,
+  "molecular_trace_count": 5,
+  "context_object_count": 0,
+  "controller_count": 1,
+  "import_instance_count": 0,
+  "controllers": {
+    "gait": {
+      "cycle_frames": 72,
+      "cycles": 2,
+      "evidence": "illustrative",
+      "reference_frame": "actin filament screw axis; \u00c5",
+      "phase_transitions": [
+        {
+          "frame": 1,
+          "phase": "both_bound",
+          "contacts": {
+            "lead": true,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 9,
+          "phase": "trail_release",
+          "contacts": {
+            "lead": true,
+            "trail": false,
+            "camera": false
+          }
+        },
+        {
+          "frame": 14,
+          "phase": "trail_swing",
+          "contacts": {
+            "lead": true,
+            "trail": false,
+            "camera": false
+          }
+        },
+        {
+          "frame": 27,
+          "phase": "trail_rebind",
+          "contacts": {
+            "lead": true,
+            "trail": false,
+            "camera": false
+          }
+        },
+        {
+          "frame": 32,
+          "phase": "both_bound_2",
+          "contacts": {
+            "lead": true,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 37,
+          "phase": "lead_release",
+          "contacts": {
+            "lead": false,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 42,
+          "phase": "lead_swing",
+          "contacts": {
+            "lead": false,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 57,
+          "phase": "lead_rebind",
+          "contacts": {
+            "lead": false,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 63,
+          "phase": "settle",
+          "contacts": {
+            "lead": true,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 73,
+          "phase": "both_bound",
+          "contacts": {
+            "lead": true,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 81,
+          "phase": "trail_release",
+          "contacts": {
+            "lead": true,
+            "trail": false,
+            "camera": false
+          }
+        },
+        {
+          "frame": 86,
+          "phase": "trail_swing",
+          "contacts": {
+            "lead": true,
+            "trail": false,
+            "camera": false
+          }
+        },
+        {
+          "frame": 99,
+          "phase": "trail_rebind",
+          "contacts": {
+            "lead": true,
+            "trail": false,
+            "camera": false
+          }
+        },
+        {
+          "frame": 104,
+          "phase": "both_bound_2",
+          "contacts": {
+            "lead": true,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 109,
+          "phase": "lead_release",
+          "contacts": {
+            "lead": false,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 114,
+          "phase": "lead_swing",
+          "contacts": {
+            "lead": false,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 129,
+          "phase": "lead_rebind",
+          "contacts": {
+            "lead": false,
+            "trail": true,
+            "camera": false
+          }
+        },
+        {
+          "frame": 135,
+          "phase": "settle",
+          "contacts": {
+            "lead": true,
+            "trail": true,
+            "camera": false
+          }
+        }
+      ]
+    }
+  },
+  "source_count": 3,
+  "source_hashes": {
+    "pdb:7PLT": "5db94d7d84ab12b5436d81876d2e074a5cc4223c7169dc84107a5dc191507699",
+    "pdb:7PMD": "fbfb2b32a83ecb8f4114da9eb0f25b7af4c3ee373db9fc209aad2e081ad163e8",
+    "pdb:6C1D": "ff9ce9221fa2ed6597e385588ec6de67e633b61c89fc9f45b3c9aae92f930a1c"
+  },
+  "render_engine_at_build": "BLENDER_WORKBENCH",
+  "resolution": [
+    640,
+    360
+  ],
+  "external_dependencies": []
+}

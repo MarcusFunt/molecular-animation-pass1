@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "shot_id": "myosin-v",
-  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+  "scene_spec_sha256": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
   "passed": true,
   "issues": [],
   "warnings": [],
@@ -26,9 +26,23 @@
       "passed": true,
       "max_transform_difference": 0.0,
       "tolerance": 1e-06
+    },
+    "head_clearance": {
+      "passed": true,
+      "minimum_display_trace_distance_angstrom": 52.89392595327107,
+      "threshold_angstrom": 20.0
+    },
+    "dimer_linkage": {
+      "passed": true,
+      "maximum_anchor_error_angstrom": 0.0,
+      "maximum_length_error_angstrom": 2.2737367544323206e-13,
+      "maximum_joint_error_angstrom": 0.0,
+      "minimum_track_distance_angstrom": 71.69119807102864,
+      "track_threshold_angstrom": 12.0,
+      "evidence": "illustrative constant length linkage"
     }
   },
-  "object_count": 5,
+  "object_count": 6,
   "controller_count": 1,
   "limits": [
     "Distances use smoothed backbone display traces, not atomic contacts or force fields.",

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "passed": true,
   "shot_id": "myosin-v",
-  "scene_sha256": "66fda528c438311b4fdd0e0a288504f67ceab8bc5b0fdda7dcf44f4fcab63c97",
-  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+  "scene_sha256": "a39197a3aea403e8cde97a209270adf402d736876211603bdeebebca70d58dc5",
+  "scene_spec_sha256": "212c68c18df3bb6f6fee534e1111ef5fe5569718a9344adc19bf15c125227cb8",
   "sampled_frames": [
     1,
     8,
@@ -29,6 +29,872 @@
   "motion_parent_count": 2,
   "maximum_transform_error": 5.189268989624907e-06,
   "missing_objects": [],
+  "shape_state_checks": [
+    {
+      "object": "dimer_linkage",
+      "frame": 1,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 2,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 3,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 4,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 5,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 6,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 7,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 8,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 9,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 10,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 11,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 12,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 13,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.509431606602448e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 14,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.534075893213867e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 15,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.200356849703439e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 16,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 8.378008153897554e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 17,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.153704615348033e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 18,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.230107869787389e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 19,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.394635895887404e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 20,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.232861799546299e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 21,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.897870624162806e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 22,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.416991275656983e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 23,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.2772132791383228e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 24,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 9.192150507431052e-07
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 25,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8301441571111354e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 26,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.1460307192123764e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 27,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8986242835694611e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 28,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 29,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8645710326836706e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 30,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.696534134509875e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 31,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.7774264691183816e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 32,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 33,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 34,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 35,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 36,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 37,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 38,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 39,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.6603070349674454e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 40,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 41,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 42,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8896620233022077e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 43,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.643691341257636e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 44,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8550279534679248e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 45,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8719552485890745e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 46,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.6484207847611287e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 47,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.7182666240955768e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 48,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.880009961041651e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 49,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.85458247869974e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 50,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8319712182801595e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 51,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 1.8870186337949235e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 52,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.624709040333073e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 53,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.424650529382234e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 54,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.028386785786097e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 55,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.7334023517132664e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 56,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.5737902663868226e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 57,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.9410086312964268e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 58,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6719923599548565e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 59,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.9410086312964268e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 60,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.9410086312964268e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 61,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.1191979843470108e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 62,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.683945863031113e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 63,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 64,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 65,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 66,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 67,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 68,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 69,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 70,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 71,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 72,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 73,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 74,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 75,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 76,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 77,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 78,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 79,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 80,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6779041323597994e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 81,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.9410086312964268e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 82,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.2382521766294303e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 83,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.2679250665523796e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 84,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.9410086312964268e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 85,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 2.9975845023955117e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 86,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.387977471902559e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 87,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6181087352815666e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 88,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.702421295770364e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 89,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.7428387713589473e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 90,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.5474795367917977e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 91,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.643903596639575e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 92,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.2587450959908892e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 93,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3502218741432443e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 94,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.531424596303623e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 95,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.7551314875372555e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 96,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6358819670567755e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 97,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.5849733137638395e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 98,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.740665221130257e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 99,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 100,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.804573154297941e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 101,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6246658794425457e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 102,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.4284655470173675e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 103,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.5177895369997714e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 104,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 105,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 106,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 107,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 108,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 109,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.804221819336817e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 110,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 111,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 112,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 113,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6218384593666997e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 114,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.678868282008807e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 115,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.4389849048466203e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 116,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.634794822460208e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 117,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.654008793319008e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 118,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.3910686738636286e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 119,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.6657666981909642e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 120,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.813336746816276e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 121,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.523788393522409e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 122,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 3.5702292962014326e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 123,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.411123959855104e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 124,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.16233662956256e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 125,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.138975973930428e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 126,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.299759573697884e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 127,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.603103000519695e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 128,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.417688522082244e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 129,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.017104564965848e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 130,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.134901977678965e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 131,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.816515650598376e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 132,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.398035052119667e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 133,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.562426733580651e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 134,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 7.424049044857384e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 135,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 136,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 137,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 138,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 139,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 140,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 141,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 142,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 143,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    },
+    {
+      "object": "dimer_linkage",
+      "frame": 144,
+      "key_time_error": 0.0,
+      "coordinate_error_scene_units": 6.838714256218736e-06
+    }
+  ],
   "external_dependencies": [],
   "issues": [],
   "blender_version": "5.2.4 LTS"

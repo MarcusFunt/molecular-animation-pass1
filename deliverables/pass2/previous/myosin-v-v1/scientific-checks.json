@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "shot_id": "myosin-v",
+  "scene_spec_sha256": "e4b7a8e211e5dbfceb52b4ab0e8bf2a60ae06222eaee03ca17d0fc40b9f84125",
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "contact_screens": {
+    "lead_motor": {
+      "bound_frames": 92,
+      "minimum_display_trace_distance_angstrom": 7.195623800557962,
+      "maximum_display_trace_distance_angstrom": 7.195623800558854,
+      "screen_threshold_angstrom": 18,
+      "screen_passed": true
+    },
+    "trail_motor": {
+      "bound_frames": 98,
+      "minimum_display_trace_distance_angstrom": 7.19562380055872,
+      "maximum_display_trace_distance_angstrom": 7.195623800559027,
+      "screen_threshold_angstrom": 18,
+      "screen_passed": true
+    }
+  },
+  "mechanism_screens": {
+    "gait_seam": {
+      "passed": true,
+      "max_transform_difference": 0.0,
+      "tolerance": 1e-06
+    }
+  },
+  "object_count": 5,
+  "controller_count": 1,
+  "limits": [
+    "Distances use smoothed backbone display traces, not atomic contacts or force fields.",
+    "Passing structural checks does not establish a biological mechanism."
+  ]
+}
