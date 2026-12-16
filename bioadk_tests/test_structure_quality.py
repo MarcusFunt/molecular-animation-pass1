@@ -70,6 +70,17 @@ class QualityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_validation_report(b"<!DOCTYPE x><x/>", "4AKE", source_url="fixture")
 
+    def test_explicit_requirements_report_exclusions(self):
+        prepared = {"accession": "4AKE", "source_sha256": "a" * 64, "assembly": "1",
+                    "model_id": "1", "coordinate_basis": "deposited_asu_assembly_chains",
+                    "observed_components": [], "chains": {"A": {"entity_id": "1", "residues": [
+                        {"label_seq_id": "1", "coordinate_angstrom": [0, 0, 0]}]}}}
+        result = assess_candidate(candidate(), prepared, requirements={
+            "minimum_observed_fraction": 0.75, "required_component_ids": ["ATP"]})
+        self.assertEqual(result["criteria"]["coverage"]["status"], "unmet")
+        self.assertEqual(result["criteria"]["components"]["status"], "unmet")
+        self.assertEqual([x["criterion"] for x in result["exclusions"]], ["coverage", "components"])
+
     def test_cached_report_and_changed_assessment(self):
         with tempfile.TemporaryDirectory() as temp:
             client = RCSBClient(temp)

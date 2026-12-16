@@ -180,6 +180,8 @@ def record_selection(intent, candidates, output, *, source_lock=None, comparison
             if assessments is not None:
                 from .structure_quality import assessment_index
                 assessment = assessment_index(assessments, candidate_metadata)[normalize_pdb_id(choice).canonical]
+                if any(assessment["criteria"][name]["status"] == "unmet" for name in ("coverage", "components")):
+                    raise ValueError("the candidate has an unmet shot requirement")
                 reviewed_assembly = assessment["requirements"].get("assembly_id")
                 if reviewed_assembly is not None and reviewed_assembly != chosen_assembly:
                     raise ValueError("assessment refers to a different assembly")

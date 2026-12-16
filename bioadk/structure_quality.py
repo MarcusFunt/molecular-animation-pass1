@@ -223,7 +223,7 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
                                "source_url": validation["source_url"], "raw_sha256": validation["raw_sha256"]}
     else:
         validation_criterion = {"status": "unverified", "reason": "No verified validation report supplied."}
-    warnings, questions, coverage = [], [], {}
+    warnings, questions, exclusions, coverage = [], [], [], {}
     chains = {}
     if prepared is not None:
         from .mmcif import prepared_trace_hash
@@ -259,8 +259,20 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
         coverage_status = "unverified"
     elif required_chains - set(chains) or required_entities - observed_entities:
         coverage_status = "unmet"
+        if required_chains - set(chains):
+            exclusions.append({"criterion": "coverage", "reason": "Required chains are absent.",
+                               "identifiers": sorted(required_chains - set(chains))})
+        if required_entities - observed_entities:
+            exclusions.append({"criterion": "coverage", "reason": "Required entities are absent.",
+                               "identifiers": sorted(required_entities - observed_entities)})
+    elif minimum is not None and any(c["fraction"] is not None and c["fraction"] < minimum
+                                      for c in coverage.values()):
+        coverage_status = "unmet"
+        exclusions.append({"criterion": "coverage", "reason": "Observed coverage is below the requested minimum.",
+                           "chains": sorted(k for k, c in coverage.items()
+                                            if c["fraction"] is not None and c["fraction"] < minimum)})
     elif any(c["fraction"] is None or c["observed_residues"] == 0
-             or (minimum is not None and c["fraction"] < minimum) for c in coverage.values()):
+             for c in coverage.values()):
         coverage_status = "review"
     else:
         coverage_status = "observed" if coverage else "unverified"
@@ -269,6 +281,9 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
     observed_components = {str(c.get("component_id")) for c in components} if isinstance(components, list) else set()
     component_status = ("not_requested" if not required_components else "unverified" if components is None
                         else "unmet" if required_components - observed_components else "observed")
+    if component_status == "unmet":
+        exclusions.append({"criterion": "components", "reason": "Required components were not observed.",
+                           "identifiers": sorted(required_components - observed_components)})
     if validation_criterion["status"] == "unverified":
         warnings.append("Experimental validation is unavailable.")
     if coverage_status != "observed":
@@ -289,5 +304,5 @@ def assess_candidate(candidate: dict, prepared: dict | None = None, validation: 
             "components": {"status": component_status, "required": sorted(required_components),
                 "observed": sorted(observed_components),
                 "missing": sorted(required_components - observed_components) if components is not None else None}},
-        "warnings": warnings, "unresolved_questions": questions, "scientific_review": "required",
+        "exclusions": exclusions, "warnings": warnings, "unresolved_questions": questions, "scientific_review": "required",
         "visual_review": "required"}, "assessment_sha256")

@@ -113,6 +113,22 @@ class SelectionProvenanceTests(unittest.TestCase):
                     chosen_assembly="1", reason="reviewed", reviewer="R")
 
     @unittest.skipUnless(importlib.util.find_spec("Bio"), "Biopython is required")
+    def test_explicitly_unmet_shot_requirement_blocks_selection(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            metadata, sources = long_fixture(root)
+            candidate = metadata[0]
+            prepared = prepare_mmcif(sources["4AKE"]["coordinate"]["path"], accession="4AKE",
+                                     assembly="1", assembly_from_deposited=True)
+            assessment = assess_candidate(candidate, prepared,
+                requirements={"assembly_id": "1", "required_chain_ids": ["Z"]})
+            intent = {"molecule": "Alpha", "organism": "Homo sapiens", "mechanism": "reviewed state"}
+            with self.assertRaisesRegex(ValueError, "requirement|unmet"):
+                record_selection(intent, [{"id": "4AKE", **intent}], root / "selection.json",
+                    candidate_metadata=[candidate], assessments=[assessment], choice="4AKE",
+                    chosen_assembly="1", reason="reviewed", reviewer="R")
+
+    @unittest.skipUnless(importlib.util.find_spec("Bio"), "Biopython is required")
     def test_selection_rechecks_assessment_trace_against_pinned_coordinates(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
