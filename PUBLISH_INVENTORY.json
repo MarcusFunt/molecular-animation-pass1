@@ -4,8 +4,8 @@
   "hash_basis": "SHA-256 of canonical Git blob bytes; symlinks use link text",
   "self_excluded": "PUBLISH_INVENTORY.json",
   "file_count": 4522,
-  "total_bytes": 615054684,
-  "inventory_sha256": "bfb1e57331e1f45f8fef042c9b977d5f07164755aa2a82e930d89e916196e360",
+  "total_bytes": 615054963,
+  "inventory_sha256": "4f692d3f2ca00a1334033c02c322f8328e2dd3575fd0f81379a38b8714304735",
   "files": [
     {
       "path": ".gitattributes",
@@ -51,8 +51,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6823,
-      "sha256": "5e327bb2762471f3932898b7d3ede91c51b2f38427b0239c6520460b13828f73",
+      "bytes": 7102,
+      "sha256": "c4cee4e5219cd40da2e3a38c3f642156fc845ea4911f55dc988427930e4382df",
       "git_mode": "100644"
     },
     {

@@ -10,7 +10,7 @@ BioADK builds and documents molecular animation scenes from pinned structural an
 - [RCSB scientific discovery](docs/rcsb/SCIENTIFIC_DISCOVERY.md)
 - [CPU checks](https://github.com/MarcusFunt/molecular-animation-pass1/actions/workflows/bioadk-cpu.yml)
 
-The evidence review records open scientific and visual findings for all seven candidates. Qualified human reviews and owner acceptance remain pending. Retrieve the masters with `git lfs pull` and verify them with `python -B -m bioadk.release_status --verify-masters --output STATUS.json`. Owner acceptance verifies every master and requires approved human reviews for every shot.
+Merged main includes the release hardening in [PR #4](https://github.com/MarcusFunt/molecular-animation-pass1/pull/4) and source notices in [PR #5](https://github.com/MarcusFunt/molecular-animation-pass1/pull/5). The seven 1080p, 24 fps production candidates include 1,104 linear EXR masters in Git LFS. The evidence review records open scientific and visual findings. Qualified human reviews and owner acceptance remain pending. Retrieve the masters with `git lfs pull` and verify them with `python -B -m bioadk.release_status --verify-masters --output STATUS.json`. Owner acceptance verifies every master and requires approved human reviews for every shot.
 
 The publication inventory covers canonical Git blobs, including LFS pointers. Run `python -B tools/generate_publication_inventory.py --check` to verify it. Stage intended changes before regenerating it.
 
