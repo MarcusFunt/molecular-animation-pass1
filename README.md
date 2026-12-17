@@ -1,8 +1,24 @@
-# Molecular Machinery Animation — Pass 1
+# BioADK — Biological Animation Development Kit
 
-> Pass 2 scenes, previews and reviews are in [deliverables](deliverables/pass2/). See the [BioADK guide](docs/pass2/README.md) and [current status](docs/pass2/STATUS.md). Independent review and owner acceptance remain open.
+BioADK builds and documents molecular animation scenes from pinned structural and trajectory sources. Main includes the seven Pass 2 production candidates, editable scenes, source mappings, previews, production videos and linear EXR masters in Git LFS.
 
-Independent tests of molecular animation, structural analysis, simulation and rendering tools on a Windows RTX 3060 workstation. The final targeted run passed 25 steps and 19 unit tests. The earlier 143-pass catalogue is historical. Continuous human playback and artistic approval remain unverified. The rest of this page describes the historical Pass 1 publication.
+- [Pass 2 deliverables](deliverables/pass2/) and [guide](docs/pass2/README.md)
+- [Current status](docs/pass2/STATUS.md) and [verified shot status](docs/pass2/shot-status.json)
+- [Independent evidence and continuous playback review](docs/pass2/INDEPENDENT_REVIEW_20261217.md)
+- [Source permissions and attribution](docs/pass2/DISTRIBUTION.md)
+- [Reproduction and acceptance runbook](docs/pass2/RUNBOOK.md)
+- [RCSB scientific discovery](docs/rcsb/SCIENTIFIC_DISCOVERY.md)
+- [CPU checks](https://github.com/MarcusFunt/molecular-animation-pass1/actions/workflows/bioadk-cpu.yml)
+
+The evidence review records open scientific and visual findings for all seven candidates. Qualified human reviews and owner acceptance remain pending. Retrieve the masters with `git lfs pull` and verify them with `python -B -m bioadk.release_status --verify-masters --output STATUS.json`. Owner acceptance verifies every master and requires approved human reviews for every shot.
+
+The publication inventory covers canonical Git blobs, including LFS pointers. Run `python -B tools/generate_publication_inventory.py --check` to verify it. Stage intended changes before regenerating it.
+
+## Historical Pass 1
+
+The following describes the earlier workstation tests and publication. Historical third-party material has the distribution limitations documented in the [permissions register](docs/pass2/DISTRIBUTION.md).
+
+Independent tests of molecular animation, structural analysis, simulation and rendering tools on a Windows RTX 3060 workstation. The final targeted run passed 25 steps and 19 unit tests. The earlier 143-pass catalogue is historical.
 
 ## Start here
 

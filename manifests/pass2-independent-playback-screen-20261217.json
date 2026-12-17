@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "method": "Mean absolute grayscale pixel change between decoded frames at 160x90; reference measures compare with frame 1 in 16x15 tiles.",
+  "thresholds": {
+    "static_8bit": 0.02,
+    "cut_8bit": 20.0,
+    "minimum_static_transitions": 12
+  },
+  "limit": "Flags suggest inspection; intentional dwells and small motions can trigger them.",
+  "shots": {
+    "myosin-v": {
+      "video_sha256": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
+      "frame_count": 144,
+      "mean_change_8bit": 1.8392123154623155,
+      "median_change_8bit": 1.1120138888888889,
+      "p95_change_8bit": 4.131805555555555,
+      "max_change_8bit": 4.3575,
+      "max_change_from_first_8bit": 5.335972222222222,
+      "peak_reference_frame": 122,
+      "peak_reference_tile_change_8bit": 42.416666666666664,
+      "near_static_spans": [],
+      "abrupt_transitions": []
+    },
+    "myosin-ii": {
+      "video_sha256": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+      "frame_count": 144,
+      "mean_change_8bit": 0.4565166083916084,
+      "median_change_8bit": 0.475625,
+      "p95_change_8bit": 1.0834722222222222,
+      "max_change_8bit": 1.169861111111111,
+      "max_change_from_first_8bit": 6.623958333333333,
+      "peak_reference_frame": 92,
+      "peak_reference_tile_change_8bit": 98.10833333333333,
+      "near_static_spans": [
+        {
+          "first_frame": 1,
+          "last_frame": 21,
+          "transitions": 20
+        },
+        {
+          "first_frame": 62,
+          "last_frame": 77,
+          "transitions": 15
+        }
+      ],
+      "abrupt_transitions": []
+    },
+    "atp-synthase": {
+      "video_sha256": "02e1cb95115a79d6209fe1ca2bcd442875d910c2b88f500cf7442a232471ab94",
+      "frame_count": 144,
+      "mean_change_8bit": 0.10003205128205128,
+      "median_change_8bit": 0.11125,
+      "p95_change_8bit": 0.1782638888888889,
+      "max_change_8bit": 0.19652777777777777,
+      "max_change_from_first_8bit": 0.786875,
+      "peak_reference_frame": 121,
+      "peak_reference_tile_change_8bit": 17.525,
+      "near_static_spans": [],
+      "abrupt_transitions": []
+    },
+    "folding": {
+      "video_sha256": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+      "frame_count": 240,
+      "mean_change_8bit": 2.164080660158066,
+      "median_change_8bit": 2.132152777777778,
+      "p95_change_8bit": 3.531388888888889,
+      "max_change_8bit": 5.162152777777778,
+      "max_change_from_first_8bit": 7.562986111111111,
+      "peak_reference_frame": 130,
+      "peak_reference_tile_change_8bit": 112.025,
+      "near_static_spans": [],
+      "abrupt_transitions": []
+    },
+    "transcription": {
+      "video_sha256": "fc8a82f997140202138ddcd3a0bd1a46a0862934c43497f405c1f6e85d247c8a",
+      "frame_count": 144,
+      "mean_change_8bit": 0.011416569541569542,
+      "median_change_8bit": 0.012361111111111111,
+      "p95_change_8bit": 0.017638888888888888,
+      "max_change_8bit": 0.020069444444444445,
+      "max_change_from_first_8bit": 0.8354861111111112,
+      "peak_reference_frame": 144,
+      "peak_reference_tile_change_8bit": 33.020833333333336,
+      "near_static_spans": [
+        {
+          "first_frame": 1,
+          "last_frame": 77,
+          "transitions": 76
+        },
+        {
+          "first_frame": 78,
+          "last_frame": 144,
+          "transitions": 66
+        }
+      ],
+      "abrupt_transitions": []
+    },
+    "translation": {
+      "video_sha256": "7734d96a857dfd30160c59ef965cb3707872f49f231432dfbfa3c9439fd2bada",
+      "frame_count": 144,
+      "mean_change_8bit": 0.02860576923076923,
+      "median_change_8bit": 0.020833333333333332,
+      "p95_change_8bit": 0.07430555555555556,
+      "max_change_8bit": 0.07979166666666666,
+      "max_change_from_first_8bit": 1.0669444444444445,
+      "peak_reference_frame": 89,
+      "peak_reference_tile_change_8bit": 31.025,
+      "near_static_spans": [
+        {
+          "first_frame": 1,
+          "last_frame": 37,
+          "transitions": 36
+        },
+        {
+          "first_frame": 109,
+          "last_frame": 144,
+          "transitions": 35
+        }
+      ],
+      "abrupt_transitions": []
+    },
+    "mitochondria": {
+      "video_sha256": "d46048916cbd8e1d185e41a25ccd31b58e102dffa6bba8dad0cf23da7fcb7266",
+      "frame_count": 144,
+      "mean_change_8bit": 0.02270639083139083,
+      "median_change_8bit": 0.02388888888888889,
+      "p95_change_8bit": 0.03611111111111111,
+      "max_change_8bit": 0.03923611111111111,
+      "max_change_from_first_8bit": 0.4859027777777778,
+      "peak_reference_frame": 90,
+      "peak_reference_tile_change_8bit": 7.275,
+      "near_static_spans": [
+        {
+          "first_frame": 1,
+          "last_frame": 24,
+          "transitions": 23
+        },
+        {
+          "first_frame": 121,
+          "last_frame": 144,
+          "transitions": 23
+        }
+      ],
+      "abrupt_transitions": []
+    }
+  }
+}

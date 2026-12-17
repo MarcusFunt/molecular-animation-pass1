@@ -10,9 +10,9 @@ from .release_status import SHOTS, latest_production_review, summarize
 from .worker import sha256_file
 
 
-def evidence(root):
+def evidence(root, *, verify_masters=False):
     root = Path(root)
-    status = summarize(root)
+    status = summarize(root, verify_masters=verify_masters)
     subjects = {}
     for shot in status["shots"]:
         folder = root/shot["id"]
@@ -30,7 +30,7 @@ def evidence(root):
 
 def can_accept(subjects):
     return set(subjects) == set(SHOTS) and all(row["production"] == "passed" and "master_index_sha256" in row
-               and row["master_storage"] == "Git LFS size checked"
+               and row["master_storage"] == "Git LFS verified"
                and all(row[kind+"_review"] and row[kind+"_review"]["decision"] == "approved"
                        and row[kind+"_review"]["reviewer"].casefold() not in ("", "unassigned")
                        and not row[kind+"_review"]["reviewer"].casefold().startswith("codex")
@@ -40,7 +40,7 @@ def can_accept(subjects):
 def write_decision(root, output, owner, decision, notes):
     if not owner.strip() or decision not in ("accepted","needs work","unreviewed") or not notes:
         raise ValueError("owner, decision and notes are required")
-    subjects = evidence(root)
+    subjects = evidence(root, verify_masters=decision == "accepted")
     if decision == "accepted" and not can_accept(subjects):
         raise ValueError("full acceptance requires production and approved human scientific and visual reviews for every shot")
     record = {"schema_version":1,"owner":owner,"decision":decision,"notes":notes,
@@ -59,7 +59,7 @@ def check_decision(root, path):
     if (record.get("schema_version") != 1 or record.get("decision") not in ("accepted","needs work","unreviewed")
             or not record.get("owner") or not record.get("notes")):
         raise ValueError("invalid owner decision")
-    subjects = evidence(root)
+    subjects = evidence(root, verify_masters=record["decision"] == "accepted")
     if (record["release_identity"] != canonical_hash(subjects) or record["subjects"] != subjects
             or record["decision"] == "accepted" and not can_accept(subjects)):
         raise ValueError("owner decision is stale or lacks required reviews")

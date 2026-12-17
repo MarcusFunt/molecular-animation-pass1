@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-v-production-scientific-review-independent-20261217",
+  "review_type": "scientific",
+  "reviewer": "Codex independent evidence review",
+  "artifact_hash": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
+  "decision": "needs work",
+  "observations": [
+    "7PLT supplies a rigor-bound Va head and 7PMD a post-rigor comparison. The actin reference 6C1D comes from a different myosin study.",
+    "The two-head gait, track extension and Y linkage are modeled. The recorded minimum head-trace separation is 52.89 angstrom and does not establish atomic clearance or kinetics."
+  ],
+  "unresolved_issues": [
+    "Have a qualified reviewer assess the modeled gait, cross-source mapping and limitations."
+  ],
+  "created_at": "2026-12-17T12:25:53.728176+00:00"
+}

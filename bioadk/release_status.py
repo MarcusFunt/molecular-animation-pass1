@@ -5,6 +5,7 @@ from datetime import datetime
 import json
 from pathlib import Path
 
+from .contracts import validate
 from .worker import atomic_json, sha256_file
 
 SHOTS = ("myosin-v", "myosin-ii", "atp-synthase", "folding", "transcription", "translation", "mitochondria")
@@ -15,13 +16,61 @@ def read(path):
 
 
 def latest_production_review(folder, kind, video_hash):
+    """Return the latest valid review for this video, preserving older records."""
     reviews = []
-    for path in folder.glob(f"production-{kind}-review*.json"):
+    for path in sorted(folder.glob(f"production-{kind}-review*.json")):
         review = read(path)
-        if review["artifact_hash"] != video_hash or review["review_type"] != kind:
-            raise ValueError(f"production review hash mismatch: {path.name}")
-        reviews.append((review,path))
-    return max(reviews,key=lambda item:datetime.fromisoformat(item[0]["created_at"])) if reviews else None
+        if not isinstance(review, dict) or review.get("review_type") != kind:
+            raise ValueError(f"production review type mismatch: {path.name}")
+        artifact_hash = review.get("artifact_hash")
+        if (not isinstance(artifact_hash, str) or len(artifact_hash) != 64
+                or any(c not in "0123456789abcdef" for c in artifact_hash)):
+            raise ValueError(f"invalid production review hash: {path.name}")
+        if artifact_hash != video_hash:
+            continue
+        validate("review", review)
+        try:
+            created = datetime.fromisoformat(review["created_at"])
+            if created.utcoffset() is None:
+                raise ValueError("timezone required")
+        except ValueError as exc:
+            raise ValueError(f"invalid production review timestamp: {path.name}") from exc
+        reviews.append((created, review, path))
+    if not reviews:
+        return None
+    latest = max(item[0] for item in reviews)
+    matches = [item for item in reviews if item[0] == latest]
+    if len(matches) > 1:
+        raise ValueError("multiple production reviews have the latest timestamp")
+    _, review, path = matches[0]
+    return review, path
+
+
+def verify_master_index(folder, index, storage, media, *, verify_hashes=False):
+    """Check every expected master, including the index's frame coverage."""
+    frames = index["frames"]
+    count = media["frame_count"]
+    if (type(count) is not int or count < 1 or len(frames) != count
+            or storage["frame_count"] != count or storage["directory"] != "masters"
+            or storage["storage"] != "Git LFS"):
+        raise ValueError(f"{folder.name}: master frame coverage mismatch")
+    total = 0
+    for number, frame in enumerate(frames, 1):
+        name = f"frame_{number:04d}.exr"
+        digest, size = frame["master_sha256"], frame["master_bytes"]
+        if (type(frame["frame"]) is not int or frame["frame"] != number
+                or frame["master_exr"] != name or type(size) is not int or size < 1
+                or not isinstance(digest, str) or len(digest) != 64
+                or any(c not in "0123456789abcdef" for c in digest)):
+            raise ValueError(f"{folder.name}: invalid master index entry {number}")
+        master = folder / "masters" / name
+        if not master.is_file() or master.stat().st_size != size:
+            raise ValueError(f"{folder.name}: missing master; run git lfs pull")
+        if verify_hashes and sha256_file(master) != digest:
+            raise ValueError(f"{folder.name}: master hash mismatch: {name}")
+        total += size
+    if storage["bytes"] != total:
+        raise ValueError(f"{folder.name}: master storage byte count mismatch")
 
 
 def summarize(root, *, verify_masters=False):
@@ -73,12 +122,7 @@ def summarize(root, *, verify_masters=False):
                 if (storage["master_index_sha256"] != sha256_file(folder/"master-index.json")
                         or storage["frame_count"] != len(index["frames"])):
                     raise ValueError(f"{shot}: master storage index mismatch")
-                for frame in index["frames"]:
-                    master = folder/"masters"/frame["master_exr"]
-                    if not master.is_file() or master.stat().st_size != frame["master_bytes"]:
-                        raise ValueError(f"{shot}: missing master; run git lfs pull")
-                    if verify_masters and sha256_file(master) != frame["master_sha256"]:
-                        raise ValueError(f"{shot}: master hash mismatch: {master.name}")
+                verify_master_index(folder, index, storage, media, verify_hashes=verify_masters)
                 row["master_storage"] = "Git LFS verified" if verify_masters else "Git LFS size checked"
             for kind in ("scientific","visual"):
                 latest = latest_production_review(folder,kind,video_hash)

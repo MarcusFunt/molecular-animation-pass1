@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-ii-production-scientific-review-independent-20261217",
+  "review_type": "scientific",
+  "reviewer": "Codex independent evidence review",
+  "artifact_hash": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+  "decision": "needs work",
+  "observations": [
+    "The 8EFH cardiac complex provides the bound reference and the 9I8P pre-powerstroke motor provides a lever comparison.",
+    "The fitted pivot, stroke distance and detached reset are illustrative. Light-chain and chemical detail are omitted."
+  ],
+  "unresolved_issues": [
+    "A qualified reviewer should assess the fitted comparison and the representation of the reset."
+  ],
+  "created_at": "2026-12-17T12:25:53.734317+00:00"
+}

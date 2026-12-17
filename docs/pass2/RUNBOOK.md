@@ -83,7 +83,9 @@ For each completed human review, record the reviewer, decision and observations 
 
 Use `--type visual` for playback review and `--decision 'needs work'` with `--unresolved` for findings. Existing records are preserved. Run `bioadk.release_status` after recording decisions.
 
-After every production shot has approved scientific and visual reviews, the owner can record a decision with `python -m bioadk.owner_decision --owner NAME --decision accepted --note TEXT --output NEW.json`. Apply it with `python -m bioadk.release_status --owner-decision NEW.json`. Changes to the reviewed artifacts or decisions invalidate that owner record.
+After every production shot has approved human scientific and visual reviews, the owner can record a decision with `python -m bioadk.owner_decision --owner NAME --decision accepted --note TEXT --output NEW.json`. The command hashes every packaged master before recording acceptance. Apply it with `python -m bioadk.release_status --owner-decision NEW.json`. Checking an accepted decision also hashes every master. Changes to the reviewed artifacts or decisions invalidate that owner record.
+
+Review records are append-only. Status selects the latest timezone-aware review for the current video hash, ignores reviews of earlier video hashes and rejects ambiguous timestamps. Keep earlier records when a video changes. Run `python -m bioadk.release_status --verify-masters --output STATUS.json` to hash every master. Omit `--verify-masters` for a size-only status.
 
 ## Recovery
 
