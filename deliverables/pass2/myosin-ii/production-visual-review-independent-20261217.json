@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-ii-production-visual-review-independent-20261217",
+  "review_type": "visual",
+  "reviewer": "Codex independent evidence review",
+  "artifact_hash": "4e19482b6fd370634e00b18677f506b77eb89f5eeaf1c61ab5fffed2294731da",
+  "decision": "needs work",
+  "observations": [
+    "All 144 frames were inspected in sequence. The orange motor changes angle against the cyan track during the stroke and reset.",
+    "The lever is short in the overview and the initial dwell makes the change hard to perceive."
+  ],
+  "unresolved_issues": [
+    "Check whether a close view or a clearer timing cue improves the stroke at normal speed."
+  ],
+  "created_at": "2026-12-17T12:25:53.737390+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "folding-production-scientific-review-independent-20261217",
+  "review_type": "scientific",
+  "reviewer": "Codex independent evidence review",
+  "artifact_hash": "a7b84e99ca638043e8c3069b0c5d1c36d0dee8f7d2365074701f0550b70f30c2",
+  "decision": "needs work",
+  "observations": [
+    "The Iida deposit supplies the selected 0 to 11.9 ns interval. The package retains 120 source samples and inserts modeled display poses into 240 frames.",
+    "The reported endpoints change from 8.35 to 1.81 angstrom C-alpha RMSD and from 0 to 0.833 native-contact fraction. The coarse geometry screen cannot establish all-atom validity or general folding rates."
+  ],
+  "unresolved_issues": [
+    "Have a qualified reviewer assess the selected interval, contact definition and display interpolation."
+  ],
+  "created_at": "2026-12-17T12:25:53.750650+00:00"
+}

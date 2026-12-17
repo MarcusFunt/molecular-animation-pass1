@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "myosin-v-production-visual-review-independent-20261217",
+  "review_type": "visual",
+  "reviewer": "Codex independent evidence review",
+  "artifact_hash": "8796ff864372d16d31c6480210378a27e18072662f56c5a2fbaed506f7b9ed2d",
+  "decision": "needs work",
+  "observations": [
+    "All 144 frames were inspected in sequence and the encoded clip was sampled at playback scale. Alternating colored heads and the gold linkage remain visible along the track.",
+    "The heads overlap in projection during crossover and the thin linkage is difficult to follow at those phases."
+  ],
+  "unresolved_issues": [
+    "Review crossover legibility at normal playback speed and consider a closer or offset view."
+  ],
+  "created_at": "2026-12-17T12:25:53.731266+00:00"
+}

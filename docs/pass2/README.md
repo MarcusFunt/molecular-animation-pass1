@@ -9,6 +9,8 @@ The [specification](SPECIFICATION.md) defines the seven primary shots. The [deli
 - [Folding continuity](FOLDING_CONTINUITY_REVIEW.md)
 - [Myosin V swing and linkage](MYOSIN_LINKAGE_REVIEW.md)
 - [Scientific evidence review](SCIENTIFIC_EVIDENCE.md)
+- [Independent evidence and continuous playback review](INDEPENDENT_REVIEW_20261217.md)
+- [Distribution permissions and attribution](DISTRIBUTION.md)
 - [Shape state review](SHAPE_STATE_REVIEW.md)
 - [Mitochondrial flow guides](FLOW_GUIDES_REVIEW.md)
 - [ATP synthase state comparison](ATP_SYNTHASE_STATES.md)
@@ -16,4 +18,4 @@ The [specification](SPECIFICATION.md) defines the seven primary shots. The [deli
 - [Source identities and rights](../../manifests/pass2-source-assessment.json)
 - [Preliminary review notes](REVIEW_NOTES.json)
 
-The scientific and visual records are separate and refer to specific hashes. Codex's sampled reviews are preliminary. Independent human review and owner acceptance remain open.
+The scientific and visual records are separate and refer to specific hashes. The latest Codex reviews cover the complete decoded videos and record remaining findings. Qualified human review and owner acceptance remain open.
