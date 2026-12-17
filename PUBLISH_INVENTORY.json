@@ -3,9 +3,9 @@
   "scope": "All stage-zero Git index entries except this manifest",
   "hash_basis": "SHA-256 of canonical Git blob bytes; symlinks use link text",
   "self_excluded": "PUBLISH_INVENTORY.json",
-  "file_count": 4521,
-  "total_bytes": 615052133,
-  "inventory_sha256": "bee6a6a7286ff83dab6569caa2005d3a82e4cec1e3a1faedc53f3cf36e28211c",
+  "file_count": 4522,
+  "total_bytes": 615054684,
+  "inventory_sha256": "bfb1e57331e1f45f8fef042c9b977d5f07164755aa2a82e930d89e916196e360",
   "files": [
     {
       "path": ".gitattributes",
@@ -10809,8 +10809,8 @@
     },
     {
       "path": "docs/pass2/DISTRIBUTION.md",
-      "bytes": 3314,
-      "sha256": "93502e569e06a12aae23dc1aaea986cb6675a1c0b8f4b26d12dc05ccc1b71306",
+      "bytes": 4782,
+      "sha256": "077b81fe95dabfbb1433acba49db0c5a7cf11c9a292e905a52b9539d28130ba5",
       "git_mode": "100644"
     },
     {
@@ -23027,6 +23027,12 @@
       "path": "third_party_notices/MDAnalysis_LICENSE",
       "bytes": 82409,
       "sha256": "7614dd55e5b9851e0a2d197abc0e319dd10034f5a729aa7e698193aa7a8779e9",
+      "git_mode": "100644"
+    },
+    {
+      "path": "third_party_notices/ProteinMotion_LICENSE.txt",
+      "bytes": 1083,
+      "sha256": "444c892b01a80b3871b44896810b26acfb8808f4de26016adb47017005e3592d",
       "git_mode": "100644"
     },
     {
